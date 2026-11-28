@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T13:32:58.264Z",
+  "generated_at": "2026-11-28T13:33:52.838Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -7395,6 +7395,19 @@
       "last_pushed_at": "2026-11-28T13:32:58.061Z",
       "language": "python",
       "lines": 83
+    },
+    "problem:2581": {
+      "kind": "problem",
+      "id": "2581",
+      "title": "One AEVB Step: Gradients Through the Sample, the N/M Estimator and Adagrad",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2581",
+      "path": "problems/2581-one-aevb-step-gradients-through-the-sample-the-n-m-estimator-and-adagrad",
+      "first_solved_at": "2026-11-28T13:33:52.623Z",
+      "last_pushed_at": "2026-11-28T13:33:52.623Z",
+      "language": "python",
+      "lines": 135
     }
   }
 }

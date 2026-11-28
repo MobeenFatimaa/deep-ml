@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**571** solved · 554 problems · 3 labs · 14 math
+**572** solved · 555 problems · 3 labs · 14 math
 
 ![Coverage](./coverage.svg)
 
@@ -460,6 +460,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Off-Policy n-Step Sarsa with Importance Sampling](https://www.deep-ml.com/problems/563) | hard | 2026-10-19 | [solution](problems/0563-off-policy-n-step-sarsa-with-importance-sampling) |
 | [Off-Policy n-Step TD Prediction with Importance Sampling](https://www.deep-ml.com/problems/549) | hard | 2026-09-12 | [solution](problems/0549-off-policy-n-step-td-prediction-with-importance-sampling) |
 | [Off-Policy TD(lambda) with Importance-Weighted Eligibility Traces](https://www.deep-ml.com/problems/580) | hard | 2026-10-25 | [solution](problems/0580-off-policy-td-lambda-with-importance-weighted-eligibility-traces) |
+| [One AEVB Step: Gradients Through the Sample, the N/M Estimator and Adagrad](https://www.deep-ml.com/problems/2581) | hard | 2026-11-28 | [solution](problems/2581-one-aevb-step-gradients-through-the-sample-the-n-m-estimator-and-adagrad) |
 | [Overlapping Look-Back KV Compression](https://www.deep-ml.com/problems/760) | hard | 2026-10-22 | [solution](problems/0760-overlapping-look-back-kv-compression) |
 | [Overlapping Weighted KV Compression](https://www.deep-ml.com/problems/735) | hard | 2026-10-29 | [solution](problems/0735-overlapping-weighted-kv-compression) |
 | [Pairwise Token Validity and the Valid Covering Tree](https://www.deep-ml.com/problems/1934) | hard | 2026-11-10 | [solution](problems/1934-pairwise-token-validity-and-the-valid-covering-tree) |
