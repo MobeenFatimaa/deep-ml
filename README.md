@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**566** solved · 549 problems · 3 labs · 14 math
+**567** solved · 550 problems · 3 labs · 14 math
 
 ![Coverage](./coverage.svg)
 
@@ -543,6 +543,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Train Softmax Regression with Gradient Descent](https://www.deep-ml.com/problems/105) | hard | 2026-10-11 | [solution](problems/0105-train-softmax-regression-with-gradient-descent) |
 | [Train the makemore MLP Without loss.backward()](https://www.deep-ml.com/problems/1999) | hard | 2026-11-10 | [solution](problems/1999-train-the-makemore-mlp-without-loss-backward) |
 | [Training a Rectified Flow Diffusion Model](https://www.deep-ml.com/problems/500) | hard | 2026-10-13 | [solution](problems/0500-training-a-rectified-flow-diffusion-model) |
+| [TransE: Knowledge Graph Embeddings with a Margin Loss](https://www.deep-ml.com/problems/1486) | hard | 2026-11-28 | [solution](problems/1486-transe-knowledge-graph-embeddings-with-a-margin-loss) |
 | [Transformer Policy for Behavioral Cloning from Latent Actions](https://www.deep-ml.com/problems/727) | hard | 2026-10-23 | [solution](problems/0727-transformer-policy-for-behavioral-cloning-from-latent-actions) |
 | [Tree Speculative Verification](https://www.deep-ml.com/problems/1304) | hard | 2026-11-03 | [solution](problems/1304-tree-speculative-verification) |
 | [Triton: Block Matrix Multiplication](https://www.deep-ml.com/problems/975) | hard | 2026-11-02 | [solution](problems/0975-triton-block-matrix-multiplication) |

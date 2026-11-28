@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T13:26:29.331Z",
+  "generated_at": "2026-11-28T13:27:23.273Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -7330,6 +7330,19 @@
       "last_pushed_at": "2026-11-28T13:26:29.339Z",
       "language": "sql",
       "lines": 42
+    },
+    "problem:1486": {
+      "kind": "problem",
+      "id": "1486",
+      "title": "TransE: Knowledge Graph Embeddings with a Margin Loss",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1486",
+      "path": "problems/1486-transe-knowledge-graph-embeddings-with-a-margin-loss",
+      "first_solved_at": "2026-11-28T13:27:23.098Z",
+      "last_pushed_at": "2026-11-28T13:27:23.098Z",
+      "language": "python",
+      "lines": 110
     }
   }
 }
