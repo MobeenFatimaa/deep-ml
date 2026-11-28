@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T13:36:10.324Z",
+  "generated_at": "2026-11-28T13:36:59.455Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -7434,6 +7434,19 @@
       "last_pushed_at": "2026-11-28T13:36:10.050Z",
       "language": "python",
       "lines": 148
+    },
+    "problem:2841": {
+      "kind": "problem",
+      "id": "2841",
+      "title": "Stable Diffusion 3: One MM-DiT Block With Separate Text and Image Weights and Joint Attention",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2841",
+      "path": "problems/2841-stable-diffusion-3-one-mm-dit-block-with-separate-text-and-image-weights-and-joint-attention",
+      "first_solved_at": "2026-11-28T13:36:59.424Z",
+      "last_pushed_at": "2026-11-28T13:36:59.424Z",
+      "language": "python",
+      "lines": 172
     }
   }
 }

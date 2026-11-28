@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**574** solved · 557 problems · 3 labs · 14 math
+**575** solved · 558 problems · 3 labs · 14 math
 
 ![Coverage](./coverage.svg)
 
@@ -522,6 +522,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Sparse Distributed Memory](https://www.deep-ml.com/problems/646) | hard | 2026-10-28 | [solution](problems/0646-sparse-distributed-memory) |
 | [Spatial vs. Spatiotemporal Video Tokenizer Ablation](https://www.deep-ml.com/problems/718) | hard | 2026-10-29 | [solution](problems/0718-spatial-vs-spatiotemporal-video-tokenizer-ablation) |
 | [Speculative Decoding End-to-End Simulation](https://www.deep-ml.com/problems/410) | hard | 2026-10-12 | [solution](problems/0410-speculative-decoding-end-to-end-simulation) |
+| [Stable Diffusion 3: One MM-DiT Block With Separate Text and Image Weights and Joint Attention](https://www.deep-ml.com/problems/2841) | hard | 2026-11-28 | [solution](problems/2841-stable-diffusion-3-one-mm-dit-block-with-separate-text-and-image-weights-and-joint-attention) |
 | [Step an H-Net One Byte at a Time](https://www.deep-ml.com/problems/1922) | hard | 2026-11-10 | [solution](problems/1922-step-an-h-net-one-byte-at-a-time) |
 | [Streaming Output Parser with UTF-8 Buffering and Incremental Delimiter Matching](https://www.deep-ml.com/problems/1642) | hard | 2026-10-23 | [solution](problems/1642-streaming-output-parser-with-utf-8-buffering-and-incremental-delimiter-matching) |
 | [Successor Representation Learning](https://www.deep-ml.com/problems/597) | hard | 2026-10-25 | [solution](problems/0597-successor-representation-learning) |
