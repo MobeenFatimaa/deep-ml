@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**567** solved · 550 problems · 3 labs · 14 math
+**568** solved · 551 problems · 3 labs · 14 math
 
 ![Coverage](./coverage.svg)
 
@@ -489,6 +489,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Rainbow DQN Implementation](https://www.deep-ml.com/problems/593) | hard | 2026-10-22 | [solution](problems/0593-rainbow-dqn-implementation) |
 | [Rangeify: Push an Output Index Back Through Movement Ops](https://www.deep-ml.com/problems/1516) | hard | 2026-11-16 | [solution](problems/1516-rangeify-push-an-output-index-back-through-movement-ops) |
 | [RANSAC Homography with Inlier Counting and Refit](https://www.deep-ml.com/problems/1954) | hard | 2026-11-09 | [solution](problems/1954-ransac-homography-with-inlier-counting-and-refit) |
+| [Recurrent Lattice Transformer: Multi-Hot Input, Iterated Stack and Per-Iteration Heads](https://www.deep-ml.com/problems/1494) | hard | 2026-11-28 | [solution](problems/1494-recurrent-lattice-transformer-multi-hot-input-iterated-stack-and-per-iteration-heads) |
 | [REINFORCE with Baseline: Episode Update](https://www.deep-ml.com/problems/481) | hard | 2026-10-13 | [solution](problems/0481-reinforce-with-baseline-episode-update) |
 | [REINFORCE with Value Baseline](https://www.deep-ml.com/problems/552) | hard | 2026-10-18 | [solution](problems/0552-reinforce-with-value-baseline) |
 | [Relevance Vector Machine Regression by Type-II Maximum Likelihood](https://www.deep-ml.com/problems/1857) | hard | 2026-11-08 | [solution](problems/1857-relevance-vector-machine-regression-by-type-ii-maximum-likelihood) |

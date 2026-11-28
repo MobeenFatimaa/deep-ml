@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T13:27:23.273Z",
+  "generated_at": "2026-11-28T13:28:55.459Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -7343,6 +7343,19 @@
       "last_pushed_at": "2026-11-28T13:27:23.098Z",
       "language": "python",
       "lines": 110
+    },
+    "problem:1494": {
+      "kind": "problem",
+      "id": "1494",
+      "title": "Recurrent Lattice Transformer: Multi-Hot Input, Iterated Stack and Per-Iteration Heads",
+      "difficulty": "hard",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1494",
+      "path": "problems/1494-recurrent-lattice-transformer-multi-hot-input-iterated-stack-and-per-iteration-heads",
+      "first_solved_at": "2026-11-28T13:28:54.941Z",
+      "last_pushed_at": "2026-11-28T13:28:54.941Z",
+      "language": "python",
+      "lines": 72
     }
   }
 }
