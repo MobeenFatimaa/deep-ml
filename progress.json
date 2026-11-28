@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T13:30:40.653Z",
+  "generated_at": "2026-11-28T13:32:58.264Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -7382,6 +7382,19 @@
       "last_pushed_at": "2026-11-28T13:30:40.264Z",
       "language": "python",
       "lines": 147
+    },
+    "problem:2757": {
+      "kind": "problem",
+      "id": "2757",
+      "title": "The Smallest Tiling: A Row-by-Row Search and a Counter That Needs 2^(2^N) Rows",
+      "difficulty": "hard",
+      "category": "Algorithms",
+      "url": "https://www.deep-ml.com/problems/2757",
+      "path": "problems/2757-the-smallest-tiling-a-row-by-row-search-and-a-counter-that-needs-2-2-n-rows",
+      "first_solved_at": "2026-11-28T13:32:58.061Z",
+      "last_pushed_at": "2026-11-28T13:32:58.061Z",
+      "language": "python",
+      "lines": 83
     }
   }
 }
