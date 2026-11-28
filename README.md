@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**572** solved · 555 problems · 3 labs · 14 math
+**573** solved · 556 problems · 3 labs · 14 math
 
 ![Coverage](./coverage.svg)
 
@@ -415,6 +415,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Job-Shop Scheduling with TD Learning](https://www.deep-ml.com/problems/622) | hard | 2026-10-27 | [solution](problems/0622-job-shop-scheduling-with-td-learning) |
 | [Kanerva Coding for High-Dimensional Spaces](https://www.deep-ml.com/problems/600) | hard | 2026-10-25 | [solution](problems/0600-kanerva-coding-for-high-dimensional-spaces) |
 | [Kronecker Products Without Forming Them](https://www.deep-ml.com/problems/1779) | hard | 2026-11-05 | [solution](problems/1779-kronecker-products-without-forming-them) |
+| [Labeler Agreement and Held-Out Labelers: Cross-Validating an InstructGPT-Style Reward Model Over People](https://www.deep-ml.com/problems/2657) | hard | 2026-11-28 | [solution](problems/2657-labeler-agreement-and-held-out-labelers-cross-validating-an-instructgpt-style-reward-model-over-people) |
 | [Lambda-Return Computation](https://www.deep-ml.com/problems/519) | hard | 2026-10-14 | [solution](problems/0519-lambda-return-computation) |
 | [Laplace-Approximate Bayesian Logistic Regression: Monte Carlo and Probit Predictives](https://www.deep-ml.com/problems/1809) | hard | 2026-11-07 | [solution](problems/1809-laplace-approximate-bayesian-logistic-regression-monte-carlo-and-probit-predictives) |
 | [Laplacian Positional Encodings](https://www.deep-ml.com/problems/1485) | hard | 2026-11-11 | [solution](problems/1485-laplacian-positional-encodings) |

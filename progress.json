@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T13:33:52.838Z",
+  "generated_at": "2026-11-28T13:34:42.203Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -7408,6 +7408,19 @@
       "last_pushed_at": "2026-11-28T13:33:52.623Z",
       "language": "python",
       "lines": 135
+    },
+    "problem:2657": {
+      "kind": "problem",
+      "id": "2657",
+      "title": "Labeler Agreement and Held-Out Labelers: Cross-Validating an InstructGPT-Style Reward Model Over People",
+      "difficulty": "hard",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/2657",
+      "path": "problems/2657-labeler-agreement-and-held-out-labelers-cross-validating-an-instructgpt-style-reward-model-over-people",
+      "first_solved_at": "2026-11-28T13:34:42.219Z",
+      "last_pushed_at": "2026-11-28T13:34:42.219Z",
+      "language": "python",
+      "lines": 142
     }
   }
 }
