@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T13:34:42.203Z",
+  "generated_at": "2026-11-28T13:36:10.324Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -7421,6 +7421,19 @@
       "last_pushed_at": "2026-11-28T13:34:42.219Z",
       "language": "python",
       "lines": 142
+    },
+    "problem:2817": {
+      "kind": "problem",
+      "id": "2817",
+      "title": "DeepSeek-V3 Multi-Head Latent Attention: the Decoupled Rotary Key and Decoding from the Latent Cache",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2817",
+      "path": "problems/2817-deepseek-v3-multi-head-latent-attention-the-decoupled-rotary-key-and-decoding-from-the-latent-cache",
+      "first_solved_at": "2026-11-28T13:36:10.050Z",
+      "last_pushed_at": "2026-11-28T13:36:10.050Z",
+      "language": "python",
+      "lines": 148
     }
   }
 }

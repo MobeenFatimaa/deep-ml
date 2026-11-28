@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**573** solved · 556 problems · 3 labs · 14 math
+**574** solved · 557 problems · 3 labs · 14 math
 
 ![Coverage](./coverage.svg)
 
@@ -345,6 +345,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [DDPM Posterior and the Per-Step KL](https://www.deep-ml.com/problems/1556) | hard | 2026-11-16 | [solution](problems/1556-ddpm-posterior-and-the-per-step-kl) |
 | [Decision Tree Learning](https://www.deep-ml.com/problems/20) | hard | 2026-09-27 | [solution](problems/0020-decision-tree-learning) |
 | [Deep Q-Network Implementation](https://www.deep-ml.com/problems/551) | hard | 2026-10-18 | [solution](problems/0551-deep-q-network-implementation) |
+| [DeepSeek-V3 Multi-Head Latent Attention: the Decoupled Rotary Key and Decoding from the Latent Cache](https://www.deep-ml.com/problems/2817) | hard | 2026-11-28 | [solution](problems/2817-deepseek-v3-multi-head-latent-attention-the-decoupled-rotary-key-and-decoding-from-the-latent-cache) |
 | [Determinant of a 4x4 Matrix using Laplace's Expansion (hard)](https://www.deep-ml.com/problems/13) | hard | 2026-09-25 | [solution](problems/0013-determinant-of-a-4x4-matrix-using-laplace-s-expansion-hard) |
 | [Deterministic MoE Backward with Buffer Isolation](https://www.deep-ml.com/problems/749) | hard | 2026-10-29 | [solution](problems/0749-deterministic-moe-backward-with-buffer-isolation) |
 | [Deterministic Policy Gradient](https://www.deep-ml.com/problems/589) | hard | 2026-10-25 | [solution](problems/0589-deterministic-policy-gradient) |
