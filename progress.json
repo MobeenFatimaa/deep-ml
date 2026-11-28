@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T13:36:59.455Z",
+  "generated_at": "2026-11-28T13:38:17.399Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -7447,6 +7447,19 @@
       "last_pushed_at": "2026-11-28T13:36:59.424Z",
       "language": "python",
       "lines": 172
+    },
+    "problem:2835": {
+      "kind": "problem",
+      "id": "2835",
+      "title": "Feature Attribution Against Feature Ablation for a Logit Difference",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2835",
+      "path": "problems/2835-feature-attribution-against-feature-ablation-for-a-logit-difference",
+      "first_solved_at": "2026-11-28T13:38:17.175Z",
+      "last_pushed_at": "2026-11-28T13:38:17.175Z",
+      "language": "python",
+      "lines": 127
     }
   }
 }
