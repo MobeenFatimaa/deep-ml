@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**569** solved · 552 problems · 3 labs · 14 math
+**570** solved · 553 problems · 3 labs · 14 math
 
 ![Coverage](./coverage.svg)
 
@@ -330,6 +330,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Causal and Padding Masks with scaled_dot_product_attention](https://www.deep-ml.com/problems/1346) | hard | 2026-10-30 | [solution](problems/1346-causal-and-padding-masks-with-scaled-dot-product-attention) |
 | [Certainty-Equivalence in TD Learning](https://www.deep-ml.com/problems/516) | hard | 2026-10-14 | [solution](problems/0516-certainty-equivalence-in-td-learning) |
 | [Chebyshev Spectral Graph Filters](https://www.deep-ml.com/problems/1484) | hard | 2026-11-08 | [solution](problems/1484-chebyshev-spectral-graph-filters) |
+| [Chinchilla Approach 3: Fit E + A/N^alpha + B/D^beta With a Huber Loss on Log Loss](https://www.deep-ml.com/problems/2633) | hard | 2026-11-28 | [solution](problems/2633-chinchilla-approach-3-fit-e-a-n-alpha-b-d-beta-with-a-huber-loss-on-log-loss) |
 | [Chunked Linear Scan with a Carried State](https://www.deep-ml.com/problems/1650) | hard | 2026-11-11 | [solution](problems/1650-chunked-linear-scan-with-a-carried-state) |
 | [Codeforces Elo Estimation from Sampled Submissions](https://www.deep-ml.com/problems/1548) | hard | 2026-11-16 | [solution](problems/1548-codeforces-elo-estimation-from-sampled-submissions) |
 | [Coefficient Standard Errors, t-Statistics and p-Values](https://www.deep-ml.com/problems/1360) | hard | 2026-11-02 | [solution](problems/1360-coefficient-standard-errors-t-statistics-and-p-values) |
