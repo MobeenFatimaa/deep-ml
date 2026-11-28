@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-20T02:33:29.514Z",
+  "generated_at": "2026-11-28T13:26:29.331Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -7317,6 +7317,19 @@
       "last_pushed_at": "2026-11-20T02:33:30.867Z",
       "language": "python",
       "lines": 157
+    },
+    "problem:2224": {
+      "kind": "problem",
+      "id": "2224",
+      "title": "Peak Number of Overlapping Sessions per Server",
+      "difficulty": "hard",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/2224",
+      "path": "problems/2224-peak-number-of-overlapping-sessions-per-server",
+      "first_solved_at": "2026-11-28T13:26:29.339Z",
+      "last_pushed_at": "2026-11-28T13:26:29.339Z",
+      "language": "sql",
+      "lines": 42
     }
   }
 }
