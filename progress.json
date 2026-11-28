@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T13:28:55.459Z",
+  "generated_at": "2026-11-28T13:29:45.729Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -7356,6 +7356,19 @@
       "last_pushed_at": "2026-11-28T13:28:54.941Z",
       "language": "python",
       "lines": 72
+    },
+    "problem:2730": {
+      "kind": "problem",
+      "id": "2730",
+      "title": "Read the Logic Off a Minimal DFA: Definite, Past-Plus-Yesterday, or Neither",
+      "difficulty": "hard",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/2730",
+      "path": "problems/2730-read-the-logic-off-a-minimal-dfa-definite-past-plus-yesterday-or-neither",
+      "first_solved_at": "2026-11-28T13:29:45.584Z",
+      "last_pushed_at": "2026-11-28T13:29:45.584Z",
+      "language": "python",
+      "lines": 109
     }
   }
 }
