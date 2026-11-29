@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**587** solved · 569 problems · 3 labs · 15 math
+**588** solved · 569 problems · 4 labs · 15 math
 
 ![Coverage](./coverage.svg)
 
@@ -588,6 +588,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Design Your Own Activation Function](https://www.deep-ml.com/labs/9) | easy | 2026-09-15 | [solution](labs/0009-design-your-own-activation-function) |
 | [Train a Binary Classifier](https://www.deep-ml.com/labs/23) | easy | 2026-09-20 | [solution](labs/0023-train-a-binary-classifier) |
+| [Build a Tokenizer for Language Modeling](https://www.deep-ml.com/labs/19) | medium | 2026-11-29 | [solution](labs/0019-build-a-tokenizer-for-language-modeling) |
 | [Design Your Own PTQ](https://www.deep-ml.com/labs/36) | medium | 2026-10-16 | [solution](labs/0036-design-your-own-ptq) |
 
 ## Math

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T11:27:01.446Z",
+  "generated_at": "2026-11-29T11:28:49.946Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -7601,6 +7601,19 @@
       "last_pushed_at": "2026-11-29T11:27:01.355Z",
       "language": "python",
       "lines": 20
+    },
+    "lab:19": {
+      "kind": "lab",
+      "id": "19",
+      "title": "Build a Tokenizer for Language Modeling",
+      "difficulty": "medium",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/labs/19",
+      "path": "labs/0019-build-a-tokenizer-for-language-modeling",
+      "first_solved_at": "2026-11-29T11:28:49.929Z",
+      "last_pushed_at": "2026-11-29T11:28:49.929Z",
+      "language": "python",
+      "lines": 138
     }
   }
 }
