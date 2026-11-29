@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**593** solved · 574 problems · 4 labs · 15 math
+**594** solved · 575 problems · 4 labs · 15 math
 
 ![Coverage](./coverage.svg)
 
@@ -507,6 +507,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Rainbow DQN Implementation](https://www.deep-ml.com/problems/593) | hard | 2026-10-22 | [solution](problems/0593-rainbow-dqn-implementation) |
 | [Rangeify: Push an Output Index Back Through Movement Ops](https://www.deep-ml.com/problems/1516) | hard | 2026-11-16 | [solution](problems/1516-rangeify-push-an-output-index-back-through-movement-ops) |
 | [RANSAC Homography with Inlier Counting and Refit](https://www.deep-ml.com/problems/1954) | hard | 2026-11-09 | [solution](problems/1954-ransac-homography-with-inlier-counting-and-refit) |
+| [Ratio Metrics: Delta-Method Variance and the Unit of Analysis](https://www.deep-ml.com/problems/1454) | hard | 2026-11-29 | [solution](problems/1454-ratio-metrics-delta-method-variance-and-the-unit-of-analysis) |
 | [Read the Logic Off a Minimal DFA: Definite, Past-Plus-Yesterday, or Neither](https://www.deep-ml.com/problems/2730) | hard | 2026-11-28 | [solution](problems/2730-read-the-logic-off-a-minimal-dfa-definite-past-plus-yesterday-or-neither) |
 | [Recurrent Lattice Transformer: Multi-Hot Input, Iterated Stack and Per-Iteration Heads](https://www.deep-ml.com/problems/1494) | hard | 2026-11-28 | [solution](problems/1494-recurrent-lattice-transformer-multi-hot-input-iterated-stack-and-per-iteration-heads) |
 | [REINFORCE with Baseline: Episode Update](https://www.deep-ml.com/problems/481) | hard | 2026-10-13 | [solution](problems/0481-reinforce-with-baseline-episode-update) |

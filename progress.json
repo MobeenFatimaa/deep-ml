@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T11:35:56.706Z",
+  "generated_at": "2026-11-29T11:36:57.870Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -7679,6 +7679,19 @@
       "last_pushed_at": "2026-11-29T11:35:56.828Z",
       "language": "python",
       "lines": 147
+    },
+    "problem:1454": {
+      "kind": "problem",
+      "id": "1454",
+      "title": "Ratio Metrics: Delta-Method Variance and the Unit of Analysis",
+      "difficulty": "hard",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/1454",
+      "path": "problems/1454-ratio-metrics-delta-method-variance-and-the-unit-of-analysis",
+      "first_solved_at": "2026-11-29T11:36:57.749Z",
+      "last_pushed_at": "2026-11-29T11:36:57.749Z",
+      "language": "python",
+      "lines": 73
     }
   }
 }
