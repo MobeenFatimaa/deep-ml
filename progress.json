@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T11:02:12.669Z",
+  "generated_at": "2026-11-29T11:17:31.048Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -7473,6 +7473,19 @@
       "last_pushed_at": "2026-11-29T11:02:12.449Z",
       "language": "python",
       "lines": 70
+    },
+    "problem:2112": {
+      "kind": "problem",
+      "id": "2112",
+      "title": "Free Time Slots of a Minimum Length in a Booked Calendar",
+      "difficulty": "easy",
+      "category": "Algorithms",
+      "url": "https://www.deep-ml.com/problems/2112",
+      "path": "problems/2112-free-time-slots-of-a-minimum-length-in-a-booked-calendar",
+      "first_solved_at": "2026-11-29T11:17:31.099Z",
+      "last_pushed_at": "2026-11-29T11:17:31.099Z",
+      "language": "python",
+      "lines": 34
     }
   }
 }
