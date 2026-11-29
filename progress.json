@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T11:19:10.047Z",
+  "generated_at": "2026-11-29T11:21:22.948Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -7497,6 +7497,19 @@
       "path": "math/0024-information-theory-entropy",
       "first_solved_at": "2026-11-29T11:19:10.062Z",
       "last_pushed_at": "2026-11-29T11:19:10.062Z"
+    },
+    "problem:940": {
+      "kind": "problem",
+      "id": "940",
+      "title": "Regex-Based Text Tokenizer",
+      "difficulty": "easy",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/940",
+      "path": "problems/0940-regex-based-text-tokenizer",
+      "first_solved_at": "2026-11-29T11:21:22.868Z",
+      "last_pushed_at": "2026-11-29T11:21:22.868Z",
+      "language": "python",
+      "lines": 19
     }
   }
 }
