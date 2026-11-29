@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T11:26:13.766Z",
+  "generated_at": "2026-11-29T11:27:01.446Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -7588,6 +7588,19 @@
       "last_pushed_at": "2026-11-29T11:26:13.645Z",
       "language": "python",
       "lines": 37
+    },
+    "problem:951": {
+      "kind": "problem",
+      "id": "951",
+      "title": "BPE Decode Token IDs to Text",
+      "difficulty": "easy",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/951",
+      "path": "problems/0951-bpe-decode-token-ids-to-text",
+      "first_solved_at": "2026-11-29T11:27:01.355Z",
+      "last_pushed_at": "2026-11-29T11:27:01.355Z",
+      "language": "python",
+      "lines": 20
     }
   }
 }
