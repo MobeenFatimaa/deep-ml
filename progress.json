@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T11:25:33.252Z",
+  "generated_at": "2026-11-29T11:26:13.766Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -7575,6 +7575,19 @@
       "last_pushed_at": "2026-11-29T11:25:33.330Z",
       "language": "python",
       "lines": 24
+    },
+    "problem:950": {
+      "kind": "problem",
+      "id": "950",
+      "title": "BPE Encode Text Using Merge Table",
+      "difficulty": "medium",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/950",
+      "path": "problems/0950-bpe-encode-text-using-merge-table",
+      "first_solved_at": "2026-11-29T11:26:13.645Z",
+      "last_pushed_at": "2026-11-29T11:26:13.645Z",
+      "language": "python",
+      "lines": 37
     }
   }
 }

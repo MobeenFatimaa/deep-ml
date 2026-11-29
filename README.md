@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**585** solved · 567 problems · 3 labs · 15 math
+**586** solved · 568 problems · 3 labs · 15 math
 
 ![Coverage](./coverage.svg)
 
@@ -140,6 +140,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Block-wise FP8 Quantization](https://www.deep-ml.com/problems/234) | medium | 2026-10-16 | [solution](problems/0234-block-wise-fp8-quantization) |
 | [BLT-Like Entropy Chunking: Bisect the Threshold to a Target Compression](https://www.deep-ml.com/problems/1938) | medium | 2026-11-18 | [solution](problems/1938-blt-like-entropy-chunking-bisect-the-threshold-to-a-target-compression) |
 | [BM25 Ranking ](https://www.deep-ml.com/problems/90) | medium | 2026-11-01 | [solution](problems/0090-bm25-ranking) |
+| [BPE Encode Text Using Merge Table](https://www.deep-ml.com/problems/950) | medium | 2026-11-29 | [solution](problems/0950-bpe-encode-text-using-merge-table) |
 | [Budget-Constrained RL Loss](https://www.deep-ml.com/problems/228) | medium | 2026-11-20 | [solution](problems/0228-budget-constrained-rl-loss) |
 | [Build a Simple ETL Pipeline (MLOps)](https://www.deep-ml.com/problems/187) | medium | 2026-10-01 | [solution](problems/0187-build-a-simple-etl-pipeline-mlops) |
 | [Build AlphaZero Training Targets from Self-Play](https://www.deep-ml.com/problems/979) | medium | 2026-10-01 | [solution](problems/0979-build-alphazero-training-targets-from-self-play) |
