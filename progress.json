@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T11:36:57.870Z",
+  "generated_at": "2026-11-29T11:38:04.122Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -7692,6 +7692,19 @@
       "last_pushed_at": "2026-11-29T11:36:57.749Z",
       "language": "python",
       "lines": 73
+    },
+    "problem:1641": {
+      "kind": "problem",
+      "id": "1641",
+      "title": "Regex to DFA Token Masks for Structured Output",
+      "difficulty": "hard",
+      "category": "Inference",
+      "url": "https://www.deep-ml.com/problems/1641",
+      "path": "problems/1641-regex-to-dfa-token-masks-for-structured-output",
+      "first_solved_at": "2026-11-29T11:38:04.168Z",
+      "last_pushed_at": "2026-11-29T11:38:04.168Z",
+      "language": "python",
+      "lines": 228
     }
   }
 }

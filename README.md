@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**594** solved · 575 problems · 4 labs · 15 math
+**595** solved · 576 problems · 4 labs · 15 math
 
 ![Coverage](./coverage.svg)
 
@@ -510,6 +510,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Ratio Metrics: Delta-Method Variance and the Unit of Analysis](https://www.deep-ml.com/problems/1454) | hard | 2026-11-29 | [solution](problems/1454-ratio-metrics-delta-method-variance-and-the-unit-of-analysis) |
 | [Read the Logic Off a Minimal DFA: Definite, Past-Plus-Yesterday, or Neither](https://www.deep-ml.com/problems/2730) | hard | 2026-11-28 | [solution](problems/2730-read-the-logic-off-a-minimal-dfa-definite-past-plus-yesterday-or-neither) |
 | [Recurrent Lattice Transformer: Multi-Hot Input, Iterated Stack and Per-Iteration Heads](https://www.deep-ml.com/problems/1494) | hard | 2026-11-28 | [solution](problems/1494-recurrent-lattice-transformer-multi-hot-input-iterated-stack-and-per-iteration-heads) |
+| [Regex to DFA Token Masks for Structured Output](https://www.deep-ml.com/problems/1641) | hard | 2026-11-29 | [solution](problems/1641-regex-to-dfa-token-masks-for-structured-output) |
 | [REINFORCE with Baseline: Episode Update](https://www.deep-ml.com/problems/481) | hard | 2026-10-13 | [solution](problems/0481-reinforce-with-baseline-episode-update) |
 | [REINFORCE with Value Baseline](https://www.deep-ml.com/problems/552) | hard | 2026-10-18 | [solution](problems/0552-reinforce-with-value-baseline) |
 | [Relevance Vector Machine Regression by Type-II Maximum Likelihood](https://www.deep-ml.com/problems/1857) | hard | 2026-11-08 | [solution](problems/1857-relevance-vector-machine-regression-by-type-ii-maximum-likelihood) |
