@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**592** solved · 573 problems · 4 labs · 15 math
+**593** solved · 574 problems · 4 labs · 15 math
 
 ![Coverage](./coverage.svg)
 
@@ -574,6 +574,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [True Online TD(λ) with Linear Function Approximation](https://www.deep-ml.com/problems/561) | hard | 2026-10-19 | [solution](problems/0561-true-online-td-with-linear-function-approximation) |
 | [Trust Region Policy Optimization (TRPO)](https://www.deep-ml.com/problems/595) | hard | 2026-10-10 | [solution](problems/0595-trust-region-policy-optimization-trpo) |
 | [Two-Sample T-Test Implementation](https://www.deep-ml.com/problems/211) | hard | 2026-10-22 | [solution](problems/0211-two-sample-t-test-implementation) |
+| [Two-Stage Context Parallelism for Compressed KV](https://www.deep-ml.com/problems/1538) | hard | 2026-11-29 | [solution](problems/1538-two-stage-context-parallelism-for-compressed-kv) |
 | [Unsupervised Latent Action Discovery](https://www.deep-ml.com/problems/701) | hard | 2026-10-28 | [solution](problems/0701-unsupervised-latent-action-discovery) |
 | [Upcycle a Dense FFN into Fine-Grained Experts and Check Parity at Initialization](https://www.deep-ml.com/problems/1986) | hard | 2026-11-10 | [solution](problems/1986-upcycle-a-dense-ffn-into-fine-grained-experts-and-check-parity-at-initialization) |
 | [Value Functions for Options](https://www.deep-ml.com/problems/588) | hard | 2026-10-22 | [solution](problems/0588-value-functions-for-options) |

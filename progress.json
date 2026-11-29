@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T11:34:01.548Z",
+  "generated_at": "2026-11-29T11:35:56.706Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -7666,6 +7666,19 @@
       "last_pushed_at": "2026-11-29T11:34:01.447Z",
       "language": "python",
       "lines": 124
+    },
+    "problem:1538": {
+      "kind": "problem",
+      "id": "1538",
+      "title": "Two-Stage Context Parallelism for Compressed KV",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1538",
+      "path": "problems/1538-two-stage-context-parallelism-for-compressed-kv",
+      "first_solved_at": "2026-11-29T11:35:56.828Z",
+      "last_pushed_at": "2026-11-29T11:35:56.828Z",
+      "language": "python",
+      "lines": 147
     }
   }
 }
