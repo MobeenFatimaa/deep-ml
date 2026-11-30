@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T09:31:24.999Z",
+  "generated_at": "2026-11-30T10:03:05.280Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -7822,6 +7822,19 @@
       "last_pushed_at": "2026-11-30T09:31:24.860Z",
       "language": "python",
       "lines": 39
+    },
+    "problem:221": {
+      "kind": "problem",
+      "id": "221",
+      "title": "Newton's Method for Optimization",
+      "difficulty": "medium",
+      "category": "Calculus",
+      "url": "https://www.deep-ml.com/problems/221",
+      "path": "problems/0221-newton-s-method-for-optimization",
+      "first_solved_at": "2026-11-30T10:03:05.297Z",
+      "last_pushed_at": "2026-11-30T10:03:05.297Z",
+      "language": "python",
+      "lines": 36
     }
   }
 }
