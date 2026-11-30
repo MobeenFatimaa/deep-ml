@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T07:49:56.767Z",
+  "generated_at": "2026-11-30T09:22:43.704Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -7757,6 +7757,19 @@
       "last_pushed_at": "2026-11-30T07:49:56.862Z",
       "language": "sql",
       "lines": 133
+    },
+    "problem:1920": {
+      "kind": "problem",
+      "id": "1920",
+      "title": "Implement a Warmup-Stable-Decay Schedule with Inverse-Square-Root Decay",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1920",
+      "path": "problems/1920-implement-a-warmup-stable-decay-schedule-with-inverse-square-root-decay",
+      "first_solved_at": "2026-11-30T09:22:43.589Z",
+      "last_pushed_at": "2026-11-30T09:22:43.589Z",
+      "language": "python",
+      "lines": 37
     }
   }
 }
