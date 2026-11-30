@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T10:18:38.132Z",
+  "generated_at": "2026-11-30T10:19:34.212Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -7887,6 +7887,19 @@
       "last_pushed_at": "2026-11-30T10:18:38.119Z",
       "language": "python",
       "lines": 43
+    },
+    "problem:231": {
+      "kind": "problem",
+      "id": "231",
+      "title": "Temperature Decay Scheduler",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/231",
+      "path": "problems/0231-temperature-decay-scheduler",
+      "first_solved_at": "2026-11-30T10:19:33.929Z",
+      "last_pushed_at": "2026-11-30T10:19:33.929Z",
+      "language": "python",
+      "lines": 55
     }
   }
 }
