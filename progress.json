@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T10:04:53.212Z",
+  "generated_at": "2026-11-30T10:16:49.667Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -7848,6 +7848,19 @@
       "last_pushed_at": "2026-11-30T10:04:52.720Z",
       "language": "python",
       "lines": 19
+    },
+    "problem:177": {
+      "kind": "problem",
+      "id": "177",
+      "title": "Implement MuonClip (qk-clip) for Stabilizing Attention",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/177",
+      "path": "problems/0177-implement-muonclip-qk-clip-for-stabilizing-attention",
+      "first_solved_at": "2026-11-30T10:16:49.748Z",
+      "last_pushed_at": "2026-11-30T10:16:49.748Z",
+      "language": "python",
+      "lines": 63
     }
   }
 }
