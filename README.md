@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**598** solved · 579 problems · 4 labs · 15 math
+**599** solved · 580 problems · 4 labs · 15 math
 
 ![Coverage](./coverage.svg)
 
@@ -464,6 +464,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [MoE Run-Health Monitor: Spikes, Loss Alarm, Routing Collapse and Rogue Experts](https://www.deep-ml.com/problems/1990) | hard | 2026-11-10 | [solution](problems/1990-moe-run-health-monitor-spikes-loss-alarm-routing-collapse-and-rogue-experts) |
 | [Monte Carlo Tree Search](https://www.deep-ml.com/problems/207) | hard | 2026-10-21 | [solution](problems/0207-monte-carlo-tree-search) |
 | [Monte Carlo Tree Search with Neural Policy and Value](https://www.deep-ml.com/problems/978) | hard | 2026-10-01 | [solution](problems/0978-monte-carlo-tree-search-with-neural-policy-and-value) |
+| [Monthly Churn, Reactivation and Repeat Churners](https://www.deep-ml.com/problems/2304) | hard | 2026-11-30 | [solution](problems/2304-monthly-churn-reactivation-and-repeat-churners) |
 | [Monthly-Cohort Retention Rate by Plan](https://www.deep-ml.com/problems/1133) | hard | 2026-10-30 | [solution](problems/1133-monthly-cohort-retention-rate-by-plan) |
 | [Multi-Class Fisher LDA Projection](https://www.deep-ml.com/problems/1804) | hard | 2026-11-07 | [solution](problems/1804-multi-class-fisher-lda-projection) |
 | [Multi-Head Latent Attention (MLA)](https://www.deep-ml.com/problems/405) | hard | 2026-10-10 | [solution](problems/0405-multi-head-latent-attention-mla) |

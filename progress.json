@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T07:43:02.491Z",
+  "generated_at": "2026-11-30T07:49:56.767Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -7744,6 +7744,19 @@
       "last_pushed_at": "2026-11-30T07:43:02.603Z",
       "language": "python",
       "lines": 118
+    },
+    "problem:2304": {
+      "kind": "problem",
+      "id": "2304",
+      "title": "Monthly Churn, Reactivation and Repeat Churners",
+      "difficulty": "hard",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/2304",
+      "path": "problems/2304-monthly-churn-reactivation-and-repeat-churners",
+      "first_solved_at": "2026-11-30T07:49:56.862Z",
+      "last_pushed_at": "2026-11-30T07:49:56.862Z",
+      "language": "sql",
+      "lines": 133
     }
   }
 }
