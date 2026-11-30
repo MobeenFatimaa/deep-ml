@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**596** solved · 577 problems · 4 labs · 15 math
+**597** solved · 578 problems · 4 labs · 15 math
 
 ![Coverage](./coverage.svg)
 
@@ -486,6 +486,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Pattern Matching and Graph Rewrite to a Fixed Point](https://www.deep-ml.com/problems/1510) | hard | 2026-10-15 | [solution](problems/1510-pattern-matching-and-graph-rewrite-to-a-fixed-point) |
 | [Peak Number of Overlapping Sessions per Server](https://www.deep-ml.com/problems/2224) | hard | 2026-11-28 | [solution](problems/2224-peak-number-of-overlapping-sessions-per-server) |
 | [Per-Layer Embedding Projection (PLE)](https://www.deep-ml.com/problems/1050) | hard | 2026-10-29 | [solution](problems/1050-per-layer-embedding-projection-ple) |
+| [Plan Parallel Training: Tensor x Pipeline x Data Parallel Sizes and a ZeRO Stage](https://www.deep-ml.com/problems/2380) | hard | 2026-11-30 | [solution](problems/2380-plan-parallel-training-tensor-x-pipeline-x-data-parallel-sizes-and-a-zero-stage) |
 | [Poincare Embeddings: Distance, Riemannian Gradient and Projection](https://www.deep-ml.com/problems/1903) | hard | 2026-11-08 | [solution](problems/1903-poincare-embeddings-distance-riemannian-gradient-and-projection) |
 | [Poisson Regression by Iteratively Reweighted Least Squares](https://www.deep-ml.com/problems/1365) | hard | 2026-11-07 | [solution](problems/1365-poisson-regression-by-iteratively-reweighted-least-squares) |
 | [Policy Gradient with REINFORCE](https://www.deep-ml.com/problems/122) | hard | 2026-10-11 | [solution](problems/0122-policy-gradient-with-reinforce) |
