@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T07:42:13.106Z",
+  "generated_at": "2026-11-30T07:43:02.491Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -7731,6 +7731,19 @@
       "last_pushed_at": "2026-11-30T07:42:12.949Z",
       "language": "python",
       "lines": 141
+    },
+    "problem:2295": {
+      "kind": "problem",
+      "id": "2295",
+      "title": "ARIMA(p,d,q) from Scratch: Hannan-Rissanen Fit, Forecast and Psi-Weight Prediction Intervals",
+      "difficulty": "hard",
+      "category": "Financial Engineering",
+      "url": "https://www.deep-ml.com/problems/2295",
+      "path": "problems/2295-arima-p-d-q-from-scratch-hannan-rissanen-fit-forecast-and-psi-weight-prediction-intervals",
+      "first_solved_at": "2026-11-30T07:43:02.603Z",
+      "last_pushed_at": "2026-11-30T07:43:02.603Z",
+      "language": "python",
+      "lines": 118
     }
   }
 }

@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**597** solved · 578 problems · 4 labs · 15 math
+**598** solved · 579 problems · 4 labs · 15 math
 
 ![Coverage](./coverage.svg)
 
@@ -320,6 +320,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Alien Dictionary via Topological Sort](https://www.deep-ml.com/problems/1168) | hard | 2026-10-10 | [solution](problems/1168-alien-dictionary-via-topological-sort) |
 | [Anticipatory Routing for MoE Training Stability](https://www.deep-ml.com/problems/744) | hard | 2026-10-23 | [solution](problems/0744-anticipatory-routing-for-moe-training-stability) |
 | [Approximate Nearest-Neighbour Search: Inverted File Index with Product Quantization (IVF-PQ)](https://www.deep-ml.com/problems/1606) | hard | 2026-10-17 | [solution](problems/1606-approximate-nearest-neighbour-search-inverted-file-index-with-product-quantization-ivf-pq) |
+| [ARIMA(p,d,q) from Scratch: Hannan-Rissanen Fit, Forecast and Psi-Weight Prediction Intervals](https://www.deep-ml.com/problems/2295) | hard | 2026-11-30 | [solution](problems/2295-arima-p-d-q-from-scratch-hannan-rissanen-fit-forecast-and-psi-weight-prediction-intervals) |
 | [Assemble One Dynamic Chunking Stage](https://www.deep-ml.com/problems/1912) | hard | 2026-11-10 | [solution](problems/1912-assemble-one-dynamic-chunking-stage) |
 | [Asynchronous Advantage Actor-Critic (A3C)](https://www.deep-ml.com/problems/594) | hard | 2026-10-22 | [solution](problems/0594-asynchronous-advantage-actor-critic-a3c) |
 | [Asynchronous PPO Training Pipeline](https://www.deep-ml.com/problems/664) | hard | 2026-10-29 | [solution](problems/0664-asynchronous-ppo-training-pipeline) |
