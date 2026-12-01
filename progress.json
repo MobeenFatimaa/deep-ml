@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T14:12:28.558Z",
+  "generated_at": "2026-12-01T14:13:57.644Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8015,6 +8015,19 @@
       "last_pushed_at": "2026-12-01T14:12:27.065Z",
       "language": "python",
       "lines": 86
+    },
+    "problem:393": {
+      "kind": "problem",
+      "id": "393",
+      "title": "Implement Variational Autoencoder (VAE) Loss (ELBO)",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/393",
+      "path": "problems/0393-implement-variational-autoencoder-vae-loss-elbo",
+      "first_solved_at": "2026-12-01T14:13:56.165Z",
+      "last_pushed_at": "2026-12-01T14:13:56.165Z",
+      "language": "python",
+      "lines": 38
     }
   }
 }
