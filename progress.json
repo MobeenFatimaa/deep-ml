@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T13:35:25.323Z",
+  "generated_at": "2026-12-01T13:36:27.821Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -7952,6 +7952,19 @@
       "last_pushed_at": "2026-12-01T13:35:22.618Z",
       "language": "python",
       "lines": 39
+    },
+    "problem:2811": {
+      "kind": "problem",
+      "id": "2811",
+      "title": "Mining Math Pages From Common Crawl: Top-Scored Pages, Math Domains and New Seed Pages",
+      "difficulty": "medium",
+      "category": "Data Structures",
+      "url": "https://www.deep-ml.com/problems/2811",
+      "path": "problems/2811-mining-math-pages-from-common-crawl-top-scored-pages-math-domains-and-new-seed-pages",
+      "first_solved_at": "2026-12-01T13:36:26.364Z",
+      "last_pushed_at": "2026-12-01T13:36:26.364Z",
+      "language": "python",
+      "lines": 65
     }
   }
 }

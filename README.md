@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**614** solved · 595 problems · 4 labs · 15 math · 0 intuition
+**615** solved · 596 problems · 4 labs · 15 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -263,6 +263,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Memory Complexity: Full Space-Time vs. ST-Factorized Attention](https://www.deep-ml.com/problems/725) | medium | 2026-11-11 | [solution](problems/0725-memory-complexity-full-space-time-vs-st-factorized-attention) |
 | [Merge Multiple DataFrames](https://www.deep-ml.com/problems/1129) | medium | 2026-09-28 | [solution](problems/1129-merge-multiple-dataframes) |
 | [Minimax Algorithm for Tic-Tac-Toe](https://www.deep-ml.com/problems/171) | medium | 2026-11-13 | [solution](problems/0171-minimax-algorithm-for-tic-tac-toe) |
+| [Mining Math Pages From Common Crawl: Top-Scored Pages, Math Domains and New Seed Pages](https://www.deep-ml.com/problems/2811) | medium | 2026-12-01 | [solution](problems/2811-mining-math-pages-from-common-crawl-top-scored-pages-math-domains-and-new-seed-pages) |
 | [Mixed Precision Training](https://www.deep-ml.com/problems/160) | medium | 2026-11-13 | [solution](problems/0160-mixed-precision-training) |
 | [MMLU Log-Probability Scoring](https://www.deep-ml.com/problems/316) | medium | 2026-11-12 | [solution](problems/0316-mmlu-log-probability-scoring) |
 | [Month-over-Month Percentage Change with LAG](https://www.deep-ml.com/problems/1115) | medium | 2026-10-09 | [solution](problems/1115-month-over-month-percentage-change-with-lag) |
