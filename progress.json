@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T13:36:27.821Z",
+  "generated_at": "2026-12-01T13:37:27.437Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -7965,6 +7965,19 @@
       "last_pushed_at": "2026-12-01T13:36:26.364Z",
       "language": "python",
       "lines": 65
+    },
+    "problem:2813": {
+      "kind": "problem",
+      "id": "2813",
+      "title": "The GRPO Objective: Clipped Ratios, a Group of Outputs and the KL Term in the Loss",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/2813",
+      "path": "problems/2813-the-grpo-objective-clipped-ratios-a-group-of-outputs-and-the-kl-term-in-the-loss",
+      "first_solved_at": "2026-12-01T13:37:25.690Z",
+      "last_pushed_at": "2026-12-01T13:37:25.690Z",
+      "language": "python",
+      "lines": 49
     }
   }
 }
