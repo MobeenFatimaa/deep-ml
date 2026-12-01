@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T14:13:57.644Z",
+  "generated_at": "2026-12-01T14:16:43.302Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8028,6 +8028,19 @@
       "last_pushed_at": "2026-12-01T14:13:56.165Z",
       "language": "python",
       "lines": 38
+    },
+    "problem:921": {
+      "kind": "problem",
+      "id": "921",
+      "title": "Tinygrad: Implement Conv2d from Python Loops",
+      "difficulty": "medium",
+      "category": "Tinygrad",
+      "url": "https://www.deep-ml.com/problems/921",
+      "path": "problems/0921-tinygrad-implement-conv2d-from-python-loops",
+      "first_solved_at": "2026-12-01T14:16:41.256Z",
+      "last_pushed_at": "2026-12-01T14:16:41.256Z",
+      "language": "python",
+      "lines": 23
     }
   }
 }

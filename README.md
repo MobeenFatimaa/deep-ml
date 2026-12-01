@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**620** solved · 599 problems · 5 labs · 16 math · 0 intuition
+**621** solved · 600 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -313,6 +313,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [The GRPO Objective: Clipped Ratios, a Group of Outputs and the KL Term in the Loss](https://www.deep-ml.com/problems/2813) | medium | 2026-12-01 | [solution](problems/2813-the-grpo-objective-clipped-ratios-a-group-of-outputs-and-the-kl-term-in-the-loss) |
 | [The Pattern Weaver's Code](https://www.deep-ml.com/problems/89) | medium | 2026-10-05 | [solution](problems/0089-the-pattern-weaver-s-code) |
 | [The PPO-ptx Objective: Per-Token KL Penalty, Reward on the Last Token, and the Pretraining Term](https://www.deep-ml.com/problems/2655) | medium | 2026-11-30 | [solution](problems/2655-the-ppo-ptx-objective-per-token-kl-penalty-reward-on-the-last-token-and-the-pretraining-term) |
+| [Tinygrad: Implement Conv2d from Python Loops](https://www.deep-ml.com/problems/921) | medium | 2026-12-01 | [solution](problems/0921-tinygrad-implement-conv2d-from-python-loops) |
 | [Token-Granular Write-Ahead Log for Generation Resume](https://www.deep-ml.com/problems/747) | medium | 2026-09-30 | [solution](problems/0747-token-granular-write-ahead-log-for-generation-resume) |
 | [Tokens-per-Second Throughput from Inference Intervals](https://www.deep-ml.com/problems/1032) | medium | 2026-10-23 | [solution](problems/1032-tokens-per-second-throughput-from-inference-intervals) |
 | [Training FLOPs Accountant and Capability Gate](https://www.deep-ml.com/problems/1335) | medium | 2026-10-08 | [solution](problems/1335-training-flops-accountant-and-capability-gate) |
