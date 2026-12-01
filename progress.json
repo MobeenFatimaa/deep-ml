@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T13:33:44.818Z",
+  "generated_at": "2026-12-01T13:35:25.323Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -7939,6 +7939,19 @@
       "last_pushed_at": "2026-12-01T13:33:43.389Z",
       "language": "python",
       "lines": 66
+    },
+    "problem:2806": {
+      "kind": "problem",
+      "id": "2806",
+      "title": "HRM's Adaptive Computation Time: the Halt and Continue Losses",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2806",
+      "path": "problems/2806-hrm-s-adaptive-computation-time-the-halt-and-continue-losses",
+      "first_solved_at": "2026-12-01T13:35:22.618Z",
+      "last_pushed_at": "2026-12-01T13:35:22.618Z",
+      "language": "python",
+      "lines": 39
     }
   }
 }
