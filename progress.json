@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T14:10:11.818Z",
+  "generated_at": "2026-12-01T14:12:28.558Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8002,6 +8002,19 @@
       "path": "math/0100-cox-proportional-hazards-and-the-hazard-ratio",
       "first_solved_at": "2026-12-01T14:10:09.682Z",
       "last_pushed_at": "2026-12-01T14:10:09.682Z"
+    },
+    "lab:27": {
+      "kind": "lab",
+      "id": "27",
+      "title": "Combine Trained Models into an Ensemble",
+      "difficulty": "medium",
+      "category": "Ensembles",
+      "url": "https://www.deep-ml.com/labs/27",
+      "path": "labs/0027-combine-trained-models-into-an-ensemble",
+      "first_solved_at": "2026-12-01T14:12:27.065Z",
+      "last_pushed_at": "2026-12-01T14:12:27.065Z",
+      "language": "python",
+      "lines": 86
     }
   }
 }
