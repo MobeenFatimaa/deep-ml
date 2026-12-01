@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**617** solved · 598 problems · 4 labs · 15 math · 0 intuition
+**618** solved · 598 problems · 4 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -639,6 +639,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Softmax and Cross-Entropy](https://www.deep-ml.com/math-problems/32) | medium | 2026-09-13 | [solution](math/0032-softmax-and-cross-entropy) |
 | [Uniform Quantization: Scale and Zero-Point](https://www.deep-ml.com/math-problems/45) | medium | 2026-09-22 | [solution](math/0045-uniform-quantization-scale-and-zero-point) |
 | [Vector Norms and Linear Independence](https://www.deep-ml.com/math-problems/8) | medium | 2026-11-06 | [solution](math/0008-vector-norms-and-linear-independence) |
+| [Cox Proportional Hazards and the Hazard Ratio](https://www.deep-ml.com/math-problems/100) | hard | 2026-12-01 | [solution](math/0100-cox-proportional-hazards-and-the-hazard-ratio) |
 
 ---
 
