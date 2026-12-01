@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**612** solved · 593 problems · 4 labs · 15 math · 0 intuition
+**613** solved · 594 problems · 4 labs · 15 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -316,6 +316,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Tromp-Taylor Go Score](https://www.deep-ml.com/problems/982) | medium | 2026-10-01 | [solution](problems/0982-tromp-taylor-go-score) |
 | [Two-Layer MLP Forward Pass](https://www.deep-ml.com/problems/1225) | medium | 2026-09-15 | [solution](problems/1225-two-layer-mlp-forward-pass) |
 | [Zero-Copy Batch Data Loading from Shared Memory](https://www.deep-ml.com/problems/659) | medium | 2026-10-10 | [solution](problems/0659-zero-copy-batch-data-loading-from-shared-memory) |
+| [Zero-Shot In-Painting, Out-Painting and Class-Conditional Editing by Teacher Forcing Every Scale](https://www.deep-ml.com/problems/2851) | medium | 2026-12-01 | [solution](problems/2851-zero-shot-in-painting-out-painting-and-class-conditional-editing-by-teacher-forcing-every-scale) |
 | [10+2 Erasure Coding for a KV Cache Store](https://www.deep-ml.com/problems/1637) | hard | 2026-10-23 | [solution](problems/1637-10-2-erasure-coding-for-a-kv-cache-store) |
 | [3D CNN Forward Pass Implementation](https://www.deep-ml.com/problems/230) | hard | 2026-10-09 | [solution](problems/0230-3d-cnn-forward-pass-implementation) |
 | [A KV Cache for Autoregressive Decoding](https://www.deep-ml.com/problems/1345) | hard | 2026-10-30 | [solution](problems/1345-a-kv-cache-for-autoregressive-decoding) |

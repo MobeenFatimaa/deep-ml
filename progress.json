@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T08:07:13.319Z",
+  "generated_at": "2026-12-01T13:33:44.818Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -7926,6 +7926,19 @@
       "last_pushed_at": "2026-12-01T08:07:11.802Z",
       "language": "python",
       "lines": 34
+    },
+    "problem:2851": {
+      "kind": "problem",
+      "id": "2851",
+      "title": "Zero-Shot In-Painting, Out-Painting and Class-Conditional Editing by Teacher Forcing Every Scale",
+      "difficulty": "medium",
+      "category": "Computer Vision",
+      "url": "https://www.deep-ml.com/problems/2851",
+      "path": "problems/2851-zero-shot-in-painting-out-painting-and-class-conditional-editing-by-teacher-forcing-every-scale",
+      "first_solved_at": "2026-12-01T13:33:43.389Z",
+      "last_pushed_at": "2026-12-01T13:33:43.389Z",
+      "language": "python",
+      "lines": 66
     }
   }
 }
