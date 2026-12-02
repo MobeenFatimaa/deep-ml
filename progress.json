@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T14:16:43.302Z",
+  "generated_at": "2026-12-02T13:53:22.380Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8041,6 +8041,19 @@
       "last_pushed_at": "2026-12-01T14:16:41.256Z",
       "language": "python",
       "lines": 23
+    },
+    "problem:170": {
+      "kind": "problem",
+      "id": "170",
+      "title": "Muon Optimizer Step with Matrix Preconditioning",
+      "difficulty": "medium",
+      "category": "Optimization",
+      "url": "https://www.deep-ml.com/problems/170",
+      "path": "problems/0170-muon-optimizer-step-with-matrix-preconditioning",
+      "first_solved_at": "2026-12-02T13:53:20.698Z",
+      "last_pushed_at": "2026-12-02T13:53:20.698Z",
+      "language": "python",
+      "lines": 53
     }
   }
 }
