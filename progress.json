@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T13:57:22.929Z",
+  "generated_at": "2026-12-02T13:58:03.584Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8106,6 +8106,19 @@
       "last_pushed_at": "2026-12-02T13:57:21.744Z",
       "language": "python",
       "lines": 53
+    },
+    "problem:243": {
+      "kind": "problem",
+      "id": "243",
+      "title": "Compute Covariance from Joint Probability Mass Function",
+      "difficulty": "medium",
+      "category": "Probability",
+      "url": "https://www.deep-ml.com/problems/243",
+      "path": "problems/0243-compute-covariance-from-joint-probability-mass-function",
+      "first_solved_at": "2026-12-02T13:58:02.421Z",
+      "last_pushed_at": "2026-12-02T13:58:02.421Z",
+      "language": "python",
+      "lines": 25
     }
   }
 }
