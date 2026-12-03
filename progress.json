@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T13:59:34.290Z",
+  "generated_at": "2026-12-03T13:27:20.993Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8145,6 +8145,19 @@
       "last_pushed_at": "2026-12-02T13:59:33.068Z",
       "language": "python",
       "lines": 17
+    },
+    "problem:554": {
+      "kind": "problem",
+      "id": "554",
+      "title": "Unified Task Handler for Multi-Task RL Agent",
+      "difficulty": "easy",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/554",
+      "path": "problems/0554-unified-task-handler-for-multi-task-rl-agent",
+      "first_solved_at": "2026-12-03T13:27:20.289Z",
+      "last_pushed_at": "2026-12-03T13:27:20.289Z",
+      "language": "python",
+      "lines": 28
     }
   }
 }
