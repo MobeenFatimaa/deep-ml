@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:41:24.228Z",
+  "generated_at": "2026-12-03T13:46:31.392Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8249,6 +8249,19 @@
       "last_pushed_at": "2026-12-03T13:41:23.727Z",
       "language": "python",
       "lines": 54
+    },
+    "problem:258": {
+      "kind": "problem",
+      "id": "258",
+      "title": "Calinski-Harabasz Index for Clustering Evaluation",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/258",
+      "path": "problems/0258-calinski-harabasz-index-for-clustering-evaluation",
+      "first_solved_at": "2026-12-03T13:46:31.028Z",
+      "last_pushed_at": "2026-12-03T13:46:31.028Z",
+      "language": "python",
+      "lines": 46
     }
   }
 }
