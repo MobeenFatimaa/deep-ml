@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**633** solved · 612 problems · 5 labs · 16 math · 0 intuition
+**634** solved · 613 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -145,6 +145,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Bilinear Image Resizing](https://www.deep-ml.com/problems/240) | medium | 2026-10-06 | [solution](problems/0240-bilinear-image-resizing) |
 | [Binary Cross-Entropy from Logits](https://www.deep-ml.com/problems/1229) | medium | 2026-09-16 | [solution](problems/1229-binary-cross-entropy-from-logits) |
 | [Binomial Distribution Probability](https://www.deep-ml.com/problems/79) | medium | 2026-11-01 | [solution](problems/0079-binomial-distribution-probability) |
+| [Birthday Problem Probability](https://www.deep-ml.com/problems/246) | medium | 2026-12-03 | [solution](problems/0246-birthday-problem-probability) |
 | [BLEU Score for Text Generation](https://www.deep-ml.com/problems/321) | medium | 2026-10-18 | [solution](problems/0321-bleu-score-for-text-generation) |
 | [Block-wise FP8 Quantization](https://www.deep-ml.com/problems/234) | medium | 2026-10-16 | [solution](problems/0234-block-wise-fp8-quantization) |
 | [BLT-Like Entropy Chunking: Bisect the Threshold to a Target Compression](https://www.deep-ml.com/problems/1938) | medium | 2026-11-18 | [solution](problems/1938-blt-like-entropy-chunking-bisect-the-threshold-to-a-target-compression) |

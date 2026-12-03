@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:31:43.812Z",
+  "generated_at": "2026-12-03T13:32:40.224Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8197,6 +8197,19 @@
       "last_pushed_at": "2026-12-03T13:31:43.391Z",
       "language": "python",
       "lines": 36
+    },
+    "problem:246": {
+      "kind": "problem",
+      "id": "246",
+      "title": "Birthday Problem Probability",
+      "difficulty": "medium",
+      "category": "Probability",
+      "url": "https://www.deep-ml.com/problems/246",
+      "path": "problems/0246-birthday-problem-probability",
+      "first_solved_at": "2026-12-03T13:32:39.787Z",
+      "last_pushed_at": "2026-12-03T13:32:39.787Z",
+      "language": "python",
+      "lines": 22
     }
   }
 }
