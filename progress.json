@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:38:26.976Z",
+  "generated_at": "2026-12-03T13:41:24.228Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8236,6 +8236,19 @@
       "last_pushed_at": "2026-12-03T13:38:26.404Z",
       "language": "python",
       "lines": 58
+    },
+    "problem:256": {
+      "kind": "problem",
+      "id": "256",
+      "title": "Calculate Davies-Bouldin Index for Clustering Evaluation",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/256",
+      "path": "problems/0256-calculate-davies-bouldin-index-for-clustering-evaluation",
+      "first_solved_at": "2026-12-03T13:41:23.727Z",
+      "last_pushed_at": "2026-12-03T13:41:23.727Z",
+      "language": "python",
+      "lines": 54
     }
   }
 }
