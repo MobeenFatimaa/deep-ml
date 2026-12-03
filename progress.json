@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:28:49.384Z",
+  "generated_at": "2026-12-03T13:31:43.812Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8182,6 +8182,19 @@
       "path": "problems/2236-coefficient-of-variation-per-group-with-small-sample-correction",
       "first_solved_at": "2026-12-03T13:28:48.244Z",
       "last_pushed_at": "2026-12-03T13:28:48.244Z",
+      "language": "python",
+      "lines": 36
+    },
+    "problem:276": {
+      "kind": "problem",
+      "id": "276",
+      "title": "Implement ROC Curve Calculation",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/276",
+      "path": "problems/0276-implement-roc-curve-calculation",
+      "first_solved_at": "2026-12-03T13:31:43.391Z",
+      "last_pushed_at": "2026-12-03T13:31:43.391Z",
       "language": "python",
       "lines": 36
     }
