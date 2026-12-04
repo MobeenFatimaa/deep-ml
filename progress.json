@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:38:54.219Z",
+  "generated_at": "2026-12-04T10:39:44.381Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8288,6 +8288,19 @@
       "last_pushed_at": "2026-12-04T10:38:53.130Z",
       "language": "python",
       "lines": 58
+    },
+    "problem:2853": {
+      "kind": "problem",
+      "id": "2853",
+      "title": "Positive Definiteness Three Ways: Leading Minors, Pivots and Eigenvalues",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/2853",
+      "path": "problems/2853-positive-definiteness-three-ways-leading-minors-pivots-and-eigenvalues",
+      "first_solved_at": "2026-12-04T10:39:43.457Z",
+      "last_pushed_at": "2026-12-04T10:39:43.457Z",
+      "language": "python",
+      "lines": 82
     }
   }
 }
