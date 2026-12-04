@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:39:44.381Z",
+  "generated_at": "2026-12-04T10:41:01.759Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8301,6 +8301,19 @@
       "last_pushed_at": "2026-12-04T10:39:43.457Z",
       "language": "python",
       "lines": 82
+    },
+    "problem:2852": {
+      "kind": "problem",
+      "id": "2852",
+      "title": "Matrix Powers Through the Eigenbasis",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/2852",
+      "path": "problems/2852-matrix-powers-through-the-eigenbasis",
+      "first_solved_at": "2026-12-04T10:41:01.069Z",
+      "last_pushed_at": "2026-12-04T10:41:01.069Z",
+      "language": "python",
+      "lines": 63
     }
   }
 }
