@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**642** solved · 621 problems · 5 labs · 16 math · 0 intuition
+**643** solved · 622 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -329,6 +329,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Solve Linear Equations using Jacobi Method](https://www.deep-ml.com/problems/11) | medium | 2026-09-25 | [solution](problems/0011-solve-linear-equations-using-jacobi-method) |
 | [Solve System of Linear Equations Using Cramer's Rule](https://www.deep-ml.com/problems/119) | medium | 2026-11-01 | [solution](problems/0119-solve-system-of-linear-equations-using-cramer-s-rule) |
 | [Sparse MoE Top-K Routing](https://www.deep-ml.com/problems/229) | medium | 2026-11-18 | [solution](problems/0229-sparse-moe-top-k-routing) |
+| [Taylor Polynomials Around Any Point and the Radius of Convergence of ln(x)](https://www.deep-ml.com/problems/2856) | medium | 2026-12-04 | [solution](problems/2856-taylor-polynomials-around-any-point-and-the-radius-of-convergence-of-ln-x) |
 | [Temperature Decay Scheduler](https://www.deep-ml.com/problems/231) | medium | 2026-11-30 | [solution](problems/0231-temperature-decay-scheduler) |
 | [The GRPO Objective: Clipped Ratios, a Group of Outputs and the KL Term in the Loss](https://www.deep-ml.com/problems/2813) | medium | 2026-12-01 | [solution](problems/2813-the-grpo-objective-clipped-ratios-a-group-of-outputs-and-the-kl-term-in-the-loss) |
 | [The Pattern Weaver's Code](https://www.deep-ml.com/problems/89) | medium | 2026-10-05 | [solution](problems/0089-the-pattern-weaver-s-code) |

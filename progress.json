@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:41:01.759Z",
+  "generated_at": "2026-12-04T10:42:09.525Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8314,6 +8314,19 @@
       "last_pushed_at": "2026-12-04T10:41:01.069Z",
       "language": "python",
       "lines": 63
+    },
+    "problem:2856": {
+      "kind": "problem",
+      "id": "2856",
+      "title": "Taylor Polynomials Around Any Point and the Radius of Convergence of ln(x)",
+      "difficulty": "medium",
+      "category": "Calculus",
+      "url": "https://www.deep-ml.com/problems/2856",
+      "path": "problems/2856-taylor-polynomials-around-any-point-and-the-radius-of-convergence-of-ln-x",
+      "first_solved_at": "2026-12-04T10:42:08.761Z",
+      "last_pushed_at": "2026-12-04T10:42:08.761Z",
+      "language": "python",
+      "lines": 47
     }
   }
 }
