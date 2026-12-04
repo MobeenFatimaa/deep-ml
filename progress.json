@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:30:35.393Z",
+  "generated_at": "2026-12-04T14:32:24.155Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8366,6 +8366,19 @@
       "last_pushed_at": "2026-12-04T14:30:34.347Z",
       "language": "python",
       "lines": 74
+    },
+    "problem:2834": {
+      "kind": "problem",
+      "id": "2834",
+      "title": "Feature Completeness: The Coverage Threshold and Alive Features",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2834",
+      "path": "problems/2834-feature-completeness-the-coverage-threshold-and-alive-features",
+      "first_solved_at": "2026-12-04T14:32:19.680Z",
+      "last_pushed_at": "2026-12-04T14:32:19.680Z",
+      "language": "python",
+      "lines": 65
     }
   }
 }
