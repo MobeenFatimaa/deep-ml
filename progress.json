@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:29:51.239Z",
+  "generated_at": "2026-12-04T14:30:35.393Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8353,6 +8353,19 @@
       "last_pushed_at": "2026-12-04T14:29:50.043Z",
       "language": "python",
       "lines": 50
+    },
+    "problem:2833": {
+      "kind": "problem",
+      "id": "2833",
+      "title": "Feature Neighbourhoods and Feature Splitting Across SAE Sizes",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2833",
+      "path": "problems/2833-feature-neighbourhoods-and-feature-splitting-across-sae-sizes",
+      "first_solved_at": "2026-12-04T14:30:34.347Z",
+      "last_pushed_at": "2026-12-04T14:30:34.347Z",
+      "language": "python",
+      "lines": 74
     }
   }
 }
