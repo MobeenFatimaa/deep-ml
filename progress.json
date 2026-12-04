@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:46:31.392Z",
+  "generated_at": "2026-12-04T10:37:11.459Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8262,6 +8262,19 @@
       "last_pushed_at": "2026-12-03T13:46:31.028Z",
       "language": "python",
       "lines": 46
+    },
+    "problem:2859": {
+      "kind": "problem",
+      "id": "2859",
+      "title": "Expected Information of a Guess in a Word-Guessing Game",
+      "difficulty": "medium",
+      "category": "Information Theory",
+      "url": "https://www.deep-ml.com/problems/2859",
+      "path": "problems/2859-expected-information-of-a-guess-in-a-word-guessing-game",
+      "first_solved_at": "2026-12-04T10:37:10.760Z",
+      "last_pushed_at": "2026-12-04T10:37:10.760Z",
+      "language": "python",
+      "lines": 93
     }
   }
 }
