@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**639** solved · 618 problems · 5 labs · 16 math · 0 intuition
+**640** solved · 619 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -215,6 +215,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Handle Imbalanced Data with SMOTE](https://www.deep-ml.com/problems/357) | medium | 2026-09-26 | [solution](problems/0357-handle-imbalanced-data-with-smote) |
 | [Handle Missing Data with Imputation](https://www.deep-ml.com/problems/354) | medium | 2026-09-26 | [solution](problems/0354-handle-missing-data-with-imputation) |
 | [Hash Function for Tile Coding](https://www.deep-ml.com/problems/644) | medium | 2026-09-24 | [solution](problems/0644-hash-function-for-tile-coding) |
+| [Heavy-Ball Momentum on a Quadratic: Iteration Matrix, Optimal Step and Momentum, and Rate](https://www.deep-ml.com/problems/2860) | medium | 2026-12-04 | [solution](problems/2860-heavy-ball-momentum-on-a-quadratic-iteration-matrix-optimal-step-and-momentum-and-rate) |
 | [HRM's Adaptive Computation Time: the Halt and Continue Losses](https://www.deep-ml.com/problems/2806) | medium | 2026-12-01 | [solution](problems/2806-hrm-s-adaptive-computation-time-the-halt-and-continue-losses) |
 | [Hypergeometric Distribution PMF](https://www.deep-ml.com/problems/245) | medium | 2026-12-02 | [solution](problems/0245-hypergeometric-distribution-pmf) |
 | [Identity Preference Optimization (IPO) Loss](https://www.deep-ml.com/problems/1262) | medium | 2026-11-20 | [solution](problems/1262-identity-preference-optimization-ipo-loss) |

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:37:11.459Z",
+  "generated_at": "2026-12-04T10:38:54.219Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8275,6 +8275,19 @@
       "last_pushed_at": "2026-12-04T10:37:10.760Z",
       "language": "python",
       "lines": 93
+    },
+    "problem:2860": {
+      "kind": "problem",
+      "id": "2860",
+      "title": "Heavy-Ball Momentum on a Quadratic: Iteration Matrix, Optimal Step and Momentum, and Rate",
+      "difficulty": "medium",
+      "category": "Optimization",
+      "url": "https://www.deep-ml.com/problems/2860",
+      "path": "problems/2860-heavy-ball-momentum-on-a-quadratic-iteration-matrix-optimal-step-and-momentum-and-rate",
+      "first_solved_at": "2026-12-04T10:38:53.130Z",
+      "last_pushed_at": "2026-12-04T10:38:53.130Z",
+      "language": "python",
+      "lines": 58
     }
   }
 }
