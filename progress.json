@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:28:04.021Z",
+  "generated_at": "2026-12-04T14:29:51.239Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8340,6 +8340,19 @@
       "last_pushed_at": "2026-12-04T14:28:02.544Z",
       "language": "python",
       "lines": 75
+    },
+    "problem:2831": {
+      "kind": "problem",
+      "id": "2831",
+      "title": "Feature Steering: Clamp a Feature in Units of Its Maximum, Keep the Error",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2831",
+      "path": "problems/2831-feature-steering-clamp-a-feature-in-units-of-its-maximum-keep-the-error",
+      "first_solved_at": "2026-12-04T14:29:50.043Z",
+      "last_pushed_at": "2026-12-04T14:29:50.043Z",
+      "language": "python",
+      "lines": 50
     }
   }
 }
