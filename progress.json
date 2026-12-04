@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:42:09.525Z",
+  "generated_at": "2026-12-04T14:28:04.021Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8327,6 +8327,19 @@
       "last_pushed_at": "2026-12-04T10:42:08.761Z",
       "language": "python",
       "lines": 47
+    },
+    "problem:2829": {
+      "kind": "problem",
+      "id": "2829",
+      "title": "SAE Scaling Laws: Compute-Optimal Features and Steps",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2829",
+      "path": "problems/2829-sae-scaling-laws-compute-optimal-features-and-steps",
+      "first_solved_at": "2026-12-04T14:28:02.544Z",
+      "last_pushed_at": "2026-12-04T14:28:02.544Z",
+      "language": "python",
+      "lines": 75
     }
   }
 }
