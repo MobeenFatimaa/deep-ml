@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:04:06.625Z",
+  "generated_at": "2026-12-05T15:04:55.896Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8444,6 +8444,19 @@
       "last_pushed_at": "2026-12-05T15:04:06.504Z",
       "language": "python",
       "lines": 47
+    },
+    "problem:271": {
+      "kind": "problem",
+      "id": "271",
+      "title": "Implement Gated Attention",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/271",
+      "path": "problems/0271-implement-gated-attention",
+      "first_solved_at": "2026-12-05T15:04:55.571Z",
+      "last_pushed_at": "2026-12-05T15:04:55.571Z",
+      "language": "python",
+      "lines": 60
     }
   }
 }
