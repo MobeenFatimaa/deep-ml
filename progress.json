@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:59:02.030Z",
+  "generated_at": "2026-12-05T15:01:03.672Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8392,6 +8392,19 @@
       "last_pushed_at": "2026-12-05T14:59:01.633Z",
       "language": "python",
       "lines": 19
+    },
+    "problem:254": {
+      "kind": "problem",
+      "id": "254",
+      "title": "Silhouette Score for Clustering Evaluation",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/254",
+      "path": "problems/0254-silhouette-score-for-clustering-evaluation",
+      "first_solved_at": "2026-12-05T15:01:03.350Z",
+      "last_pushed_at": "2026-12-05T15:01:03.350Z",
+      "language": "python",
+      "lines": 53
     }
   }
 }

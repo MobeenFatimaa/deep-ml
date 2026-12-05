@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**648** solved · 627 problems · 5 labs · 16 math · 0 intuition
+**649** solved · 628 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -326,6 +326,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [SAE Scaling Laws: Compute-Optimal Features and Steps](https://www.deep-ml.com/problems/2829) | medium | 2026-12-04 | [solution](problems/2829-sae-scaling-laws-compute-optimal-features-and-steps) |
 | [Sampling-Bias Correction for In-Batch Negatives: Streaming Item Frequencies and the logQ Correction](https://www.deep-ml.com/problems/1607) | medium | 2026-10-17 | [solution](problems/1607-sampling-bias-correction-for-in-batch-negatives-streaming-item-frequencies-and-the-logq-correction) |
 | [SGD with Momentum Step](https://www.deep-ml.com/problems/1235) | medium | 2026-10-01 | [solution](problems/1235-sgd-with-momentum-step) |
+| [Silhouette Score for Clustering Evaluation](https://www.deep-ml.com/problems/254) | medium | 2026-12-05 | [solution](problems/0254-silhouette-score-for-clustering-evaluation) |
 | [Simple Convolutional 2D Layer](https://www.deep-ml.com/problems/41) | medium | 2026-10-08 | [solution](problems/0041-simple-convolutional-2d-layer) |
 | [Simulate Markov Chain Transitions](https://www.deep-ml.com/problems/132) | medium | 2026-11-01 | [solution](problems/0132-simulate-markov-chain-transitions) |
 | [Single Neuron with Backpropagation](https://www.deep-ml.com/problems/25) | medium | 2026-09-17 | [solution](problems/0025-single-neuron-with-backpropagation) |
