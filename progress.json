@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:02:57.875Z",
+  "generated_at": "2026-12-05T15:04:06.625Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8431,6 +8431,19 @@
       "last_pushed_at": "2026-12-05T15:02:57.653Z",
       "language": "python",
       "lines": 50
+    },
+    "problem:267": {
+      "kind": "problem",
+      "id": "267",
+      "title": "Implement Neural Memory Update with Surprise and Momentum",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/267",
+      "path": "problems/0267-implement-neural-memory-update-with-surprise-and-momentum",
+      "first_solved_at": "2026-12-05T15:04:06.504Z",
+      "last_pushed_at": "2026-12-05T15:04:06.504Z",
+      "language": "python",
+      "lines": 47
     }
   }
 }
