@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:04:55.896Z",
+  "generated_at": "2026-12-05T15:05:44.092Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8457,6 +8457,19 @@
       "last_pushed_at": "2026-12-05T15:04:55.571Z",
       "language": "python",
       "lines": 60
+    },
+    "problem:272": {
+      "kind": "problem",
+      "id": "272",
+      "title": "First-Visit Monte Carlo Prediction",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/272",
+      "path": "problems/0272-first-visit-monte-carlo-prediction",
+      "first_solved_at": "2026-12-05T15:05:43.784Z",
+      "last_pushed_at": "2026-12-05T15:05:43.784Z",
+      "language": "python",
+      "lines": 46
     }
   }
 }
