@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:01:03.672Z",
+  "generated_at": "2026-12-05T15:01:43.949Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8405,6 +8405,19 @@
       "last_pushed_at": "2026-12-05T15:01:03.350Z",
       "language": "python",
       "lines": 53
+    },
+    "problem:255": {
+      "kind": "problem",
+      "id": "255",
+      "title": "Implement Focal Loss for Imbalanced Classification",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/255",
+      "path": "problems/0255-implement-focal-loss-for-imbalanced-classification",
+      "first_solved_at": "2026-12-05T15:01:43.768Z",
+      "last_pushed_at": "2026-12-05T15:01:43.768Z",
+      "language": "python",
+      "lines": 38
     }
   }
 }
