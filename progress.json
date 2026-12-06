@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T14:26:25.100Z",
+  "generated_at": "2026-12-06T14:27:05.017Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8496,6 +8496,19 @@
       "last_pushed_at": "2026-12-06T14:26:24.266Z",
       "language": "python",
       "lines": 30
+    },
+    "problem:285": {
+      "kind": "problem",
+      "id": "285",
+      "title": "Decision Tree Pruning with Cost-Complexity",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/285",
+      "path": "problems/0285-decision-tree-pruning-with-cost-complexity",
+      "first_solved_at": "2026-12-06T14:27:04.235Z",
+      "last_pushed_at": "2026-12-06T14:27:04.235Z",
+      "language": "python",
+      "lines": 48
     }
   }
 }
