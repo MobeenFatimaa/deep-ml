@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T14:27:05.017Z",
+  "generated_at": "2026-12-06T14:29:12.375Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8509,6 +8509,19 @@
       "last_pushed_at": "2026-12-06T14:27:04.235Z",
       "language": "python",
       "lines": 48
+    },
+    "problem:286": {
+      "kind": "problem",
+      "id": "286",
+      "title": "Implement Decision Tree for Regression",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/286",
+      "path": "problems/0286-implement-decision-tree-for-regression",
+      "first_solved_at": "2026-12-06T14:29:11.441Z",
+      "last_pushed_at": "2026-12-06T14:29:11.441Z",
+      "language": "python",
+      "lines": 97
     }
   }
 }
