@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T14:29:12.375Z",
+  "generated_at": "2026-12-06T14:30:08.043Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8522,6 +8522,19 @@
       "last_pushed_at": "2026-12-06T14:29:11.441Z",
       "language": "python",
       "lines": 97
+    },
+    "problem:287": {
+      "kind": "problem",
+      "id": "287",
+      "title": "Implement GRU Cell",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/287",
+      "path": "problems/0287-implement-gru-cell",
+      "first_solved_at": "2026-12-06T14:30:07.030Z",
+      "last_pushed_at": "2026-12-06T14:30:07.030Z",
+      "language": "python",
+      "lines": 48
     }
   }
 }
