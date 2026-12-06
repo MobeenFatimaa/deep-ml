@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T14:25:11.257Z",
+  "generated_at": "2026-12-06T14:26:25.100Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8483,6 +8483,19 @@
       "last_pushed_at": "2026-12-06T14:25:08.215Z",
       "language": "python",
       "lines": 42
+    },
+    "problem:279": {
+      "kind": "problem",
+      "id": "279",
+      "title": "Calculate Matthews Correlation Coefficient",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/279",
+      "path": "problems/0279-calculate-matthews-correlation-coefficient",
+      "first_solved_at": "2026-12-06T14:26:24.266Z",
+      "last_pushed_at": "2026-12-06T14:26:24.266Z",
+      "language": "python",
+      "lines": 30
     }
   }
 }
