@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T14:30:08.043Z",
+  "generated_at": "2026-12-06T14:31:39.193Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8535,6 +8535,19 @@
       "last_pushed_at": "2026-12-06T14:30:07.030Z",
       "language": "python",
       "lines": 48
+    },
+    "problem:288": {
+      "kind": "problem",
+      "id": "288",
+      "title": "Implement Grid Search",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/288",
+      "path": "problems/0288-implement-grid-search",
+      "first_solved_at": "2026-12-06T14:31:38.537Z",
+      "last_pushed_at": "2026-12-06T14:31:38.537Z",
+      "language": "python",
+      "lines": 45
     }
   }
 }
