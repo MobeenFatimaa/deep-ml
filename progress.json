@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T14:49:23.791Z",
+  "generated_at": "2026-12-07T14:50:11.631Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8639,6 +8639,19 @@
       "last_pushed_at": "2026-12-07T14:49:23.415Z",
       "language": "python",
       "lines": 33
+    },
+    "problem:302": {
+      "kind": "problem",
+      "id": "302",
+      "title": "Diffusion Reconstruction Loss",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/302",
+      "path": "problems/0302-diffusion-reconstruction-loss",
+      "first_solved_at": "2026-12-07T14:50:11.003Z",
+      "last_pushed_at": "2026-12-07T14:50:11.003Z",
+      "language": "python",
+      "lines": 51
     }
   }
 }
