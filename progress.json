@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T14:50:11.631Z",
+  "generated_at": "2026-12-07T14:51:20.094Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8652,6 +8652,19 @@
       "last_pushed_at": "2026-12-07T14:50:11.003Z",
       "language": "python",
       "lines": 51
+    },
+    "problem:300": {
+      "kind": "problem",
+      "id": "300",
+      "title": "Implement Volume Bars Sampling",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/300",
+      "path": "problems/0300-implement-volume-bars-sampling",
+      "first_solved_at": "2026-12-07T14:51:19.749Z",
+      "last_pushed_at": "2026-12-07T14:51:19.749Z",
+      "language": "python",
+      "lines": 72
     }
   }
 }
