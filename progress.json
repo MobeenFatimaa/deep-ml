@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:40:43.024Z",
+  "generated_at": "2026-12-08T13:42:30.624Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8717,6 +8717,19 @@
       "last_pushed_at": "2026-12-08T13:40:42.293Z",
       "language": "python",
       "lines": 17
+    },
+    "problem:265": {
+      "kind": "problem",
+      "id": "265",
+      "title": "Implement 2D Average Pooling",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/265",
+      "path": "problems/0265-implement-2d-average-pooling",
+      "first_solved_at": "2026-12-08T13:42:29.810Z",
+      "last_pushed_at": "2026-12-08T13:42:29.810Z",
+      "language": "python",
+      "lines": 39
     }
   }
 }
