@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:42:30.624Z",
+  "generated_at": "2026-12-08T13:44:10.982Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8730,6 +8730,19 @@
       "last_pushed_at": "2026-12-08T13:42:29.810Z",
       "language": "python",
       "lines": 39
+    },
+    "problem:266": {
+      "kind": "problem",
+      "id": "266",
+      "title": "Implement the Hardtanh Activation Function",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/266",
+      "path": "problems/0266-implement-the-hardtanh-activation-function",
+      "first_solved_at": "2026-12-08T13:44:10.282Z",
+      "last_pushed_at": "2026-12-08T13:44:10.282Z",
+      "language": "python",
+      "lines": 22
     }
   }
 }
