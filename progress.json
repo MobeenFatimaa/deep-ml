@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:44:56.077Z",
+  "generated_at": "2026-12-08T13:49:55.945Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8756,6 +8756,19 @@
       "last_pushed_at": "2026-12-08T13:44:55.407Z",
       "language": "python",
       "lines": 44
+    },
+    "problem:249": {
+      "kind": "problem",
+      "id": "249",
+      "title": "Calculate Batch Prediction Health Metrics",
+      "difficulty": "easy",
+      "category": "MLOps",
+      "url": "https://www.deep-ml.com/problems/249",
+      "path": "problems/0249-calculate-batch-prediction-health-metrics",
+      "first_solved_at": "2026-12-08T13:49:55.007Z",
+      "last_pushed_at": "2026-12-08T13:49:55.007Z",
+      "language": "python",
+      "lines": 47
     }
   }
 }
