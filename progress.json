@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T14:51:20.094Z",
+  "generated_at": "2026-12-08T13:37:55.802Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8665,6 +8665,19 @@
       "last_pushed_at": "2026-12-07T14:51:19.749Z",
       "language": "python",
       "lines": 72
+    },
+    "problem:262": {
+      "kind": "problem",
+      "id": "262",
+      "title": "Implement the Mish Activation Function",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/262",
+      "path": "problems/0262-implement-the-mish-activation-function",
+      "first_solved_at": "2026-12-08T13:37:55.069Z",
+      "last_pushed_at": "2026-12-08T13:37:55.069Z",
+      "language": "python",
+      "lines": 22
     }
   }
 }
