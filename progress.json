@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:54:02.790Z",
+  "generated_at": "2026-12-08T13:54:46.172Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8780,6 +8780,19 @@
       "path": "problems/0216-thanksgiving-feast-predictor-softmax-for-dish-selection",
       "first_solved_at": "2026-12-08T13:54:02.142Z",
       "last_pushed_at": "2026-12-08T13:54:02.142Z",
+      "language": "python",
+      "lines": 24
+    },
+    "problem:225": {
+      "kind": "problem",
+      "id": "225",
+      "title": "KL Divergence Estimator for GRPO",
+      "difficulty": "easy",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/225",
+      "path": "problems/0225-kl-divergence-estimator-for-grpo",
+      "first_solved_at": "2026-12-08T13:54:45.208Z",
+      "last_pushed_at": "2026-12-08T13:54:45.208Z",
       "language": "python",
       "lines": 24
     }
