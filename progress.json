@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T14:12:21.095Z",
+  "generated_at": "2026-12-09T14:14:33.338Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8834,6 +8834,19 @@
       "last_pushed_at": "2026-12-09T14:12:19.186Z",
       "language": "python",
       "lines": 85
+    },
+    "problem:1317": {
+      "kind": "problem",
+      "id": "1317",
+      "title": "Segmented Reduction",
+      "difficulty": "hard",
+      "category": "Cuda",
+      "url": "https://www.deep-ml.com/problems/1317",
+      "path": "problems/1317-segmented-reduction",
+      "first_solved_at": "2026-12-09T14:14:32.776Z",
+      "last_pushed_at": "2026-12-09T14:14:32.776Z",
+      "language": "python",
+      "lines": 102
     }
   }
 }
