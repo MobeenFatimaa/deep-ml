@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T13:59:48.699Z",
+  "generated_at": "2026-12-09T14:01:04.371Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8808,6 +8808,19 @@
       "last_pushed_at": "2026-12-09T13:59:48.075Z",
       "language": "python",
       "lines": 54
+    },
+    "problem:1315": {
+      "kind": "problem",
+      "id": "1315",
+      "title": "Tiled 2D Convolution",
+      "difficulty": "hard",
+      "category": "Cuda",
+      "url": "https://www.deep-ml.com/problems/1315",
+      "path": "problems/1315-tiled-2d-convolution",
+      "first_solved_at": "2026-12-09T14:01:02.366Z",
+      "last_pushed_at": "2026-12-09T14:01:02.366Z",
+      "language": "python",
+      "lines": 102
     }
   }
 }
