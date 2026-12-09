@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T16:15:20.993Z",
+  "generated_at": "2026-12-09T16:57:01.737Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8910,6 +8910,19 @@
       "path": "problems/1660-triton-fused-selective-scan",
       "first_solved_at": "2026-12-09T16:15:20.097Z",
       "last_pushed_at": "2026-12-09T16:15:20.097Z",
+      "language": "python",
+      "lines": 73
+    },
+    "problem:1661": {
+      "kind": "problem",
+      "id": "1661",
+      "title": "Triton: Associative Scan for a Linear Recurrence",
+      "difficulty": "hard",
+      "category": "Triton",
+      "url": "https://www.deep-ml.com/problems/1661",
+      "path": "problems/1661-triton-associative-scan-for-a-linear-recurrence",
+      "first_solved_at": "2026-12-09T16:57:00.623Z",
+      "last_pushed_at": "2026-12-09T16:57:00.623Z",
       "language": "python",
       "lines": 73
     }
