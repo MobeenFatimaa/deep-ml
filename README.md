@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**686** solved · 665 problems · 5 labs · 16 math · 0 intuition
+**687** solved · 666 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -618,6 +618,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Shortest Grid Path When You May Break Through k Walls](https://www.deep-ml.com/problems/2105) | hard | 2026-11-15 | [solution](problems/2105-shortest-grid-path-when-you-may-break-through-k-walls) |
 | [Simplified GPTQ: Sequential Quantization with Error Compensation](https://www.deep-ml.com/problems/1257) | hard | 2026-10-16 | [solution](problems/1257-simplified-gptq-sequential-quantization-with-error-compensation) |
 | [Singular Value Decomposition (SVD) of 2x2 Matrix](https://www.deep-ml.com/problems/12) | hard | 2026-09-25 | [solution](problems/0012-singular-value-decomposition-svd-of-2x2-matrix) |
+| [Sliding-Window Bounded Replay](https://www.deep-ml.com/problems/1635) | hard | 2026-12-09 | [solution](problems/1635-sliding-window-bounded-replay) |
 | [Smooth Load: The Chance an Expert Makes the Top k](https://www.deep-ml.com/problems/2001) | hard | 2026-11-10 | [solution](problems/2001-smooth-load-the-chance-an-expert-makes-the-top-k) |
 | [SmoothQuant: Migration Scales for W8A8](https://www.deep-ml.com/problems/1260) | hard | 2026-10-30 | [solution](problems/1260-smoothquant-migration-scales-for-w8a8) |
 | [Solve a Zero-Sum Matrix Game by Linear Programming](https://www.deep-ml.com/problems/2271) | hard | 2026-11-20 | [solution](problems/2271-solve-a-zero-sum-matrix-game-by-linear-programming) |
