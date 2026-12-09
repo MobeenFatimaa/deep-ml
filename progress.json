@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T14:15:30.473Z",
+  "generated_at": "2026-12-09T14:29:47.335Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8860,6 +8860,19 @@
       "last_pushed_at": "2026-12-09T14:15:29.604Z",
       "language": "python",
       "lines": 110
+    },
+    "problem:1654": {
+      "kind": "problem",
+      "id": "1654",
+      "title": "Mamba Mixer Decoding Step with Conv and SSM Caches",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1654",
+      "path": "problems/1654-mamba-mixer-decoding-step-with-conv-and-ssm-caches",
+      "first_solved_at": "2026-12-09T14:29:46.692Z",
+      "last_pushed_at": "2026-12-09T14:29:46.692Z",
+      "language": "python",
+      "lines": 90
     }
   }
 }
