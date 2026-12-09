@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T16:10:37.627Z",
+  "generated_at": "2026-12-09T16:15:20.993Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8899,6 +8899,19 @@
       "last_pushed_at": "2026-12-09T16:10:37.031Z",
       "language": "python",
       "lines": 64
+    },
+    "problem:1660": {
+      "kind": "problem",
+      "id": "1660",
+      "title": "Triton: Fused Selective Scan",
+      "difficulty": "hard",
+      "category": "Triton",
+      "url": "https://www.deep-ml.com/problems/1660",
+      "path": "problems/1660-triton-fused-selective-scan",
+      "first_solved_at": "2026-12-09T16:15:20.097Z",
+      "last_pushed_at": "2026-12-09T16:15:20.097Z",
+      "language": "python",
+      "lines": 73
     }
   }
 }

@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**687** solved · 666 problems · 5 labs · 16 math · 0 intuition
+**688** solved · 667 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -662,6 +662,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Transformer Policy for Behavioral Cloning from Latent Actions](https://www.deep-ml.com/problems/727) | hard | 2026-10-23 | [solution](problems/0727-transformer-policy-for-behavioral-cloning-from-latent-actions) |
 | [Tree Speculative Verification](https://www.deep-ml.com/problems/1304) | hard | 2026-11-03 | [solution](problems/1304-tree-speculative-verification) |
 | [Triton: Block Matrix Multiplication](https://www.deep-ml.com/problems/975) | hard | 2026-11-02 | [solution](problems/0975-triton-block-matrix-multiplication) |
+| [Triton: Fused Selective Scan](https://www.deep-ml.com/problems/1660) | hard | 2026-12-09 | [solution](problems/1660-triton-fused-selective-scan) |
 | [True Online SARSA with Eligibility Traces](https://www.deep-ml.com/problems/483) | hard | 2026-10-13 | [solution](problems/0483-true-online-sarsa-with-eligibility-traces) |
 | [True Online TD(λ) with Linear Function Approximation](https://www.deep-ml.com/problems/561) | hard | 2026-10-19 | [solution](problems/0561-true-online-td-with-linear-function-approximation) |
 | [Trust Region Policy Optimization (TRPO)](https://www.deep-ml.com/problems/595) | hard | 2026-10-10 | [solution](problems/0595-trust-region-policy-optimization-trpo) |
