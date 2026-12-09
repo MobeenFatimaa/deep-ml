@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T14:14:33.338Z",
+  "generated_at": "2026-12-09T14:15:30.473Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8847,6 +8847,19 @@
       "last_pushed_at": "2026-12-09T14:14:32.776Z",
       "language": "python",
       "lines": 102
+    },
+    "problem:1320": {
+      "kind": "problem",
+      "id": "1320",
+      "title": "Online Softmax",
+      "difficulty": "hard",
+      "category": "Cuda",
+      "url": "https://www.deep-ml.com/problems/1320",
+      "path": "problems/1320-online-softmax",
+      "first_solved_at": "2026-12-09T14:15:29.604Z",
+      "last_pushed_at": "2026-12-09T14:15:29.604Z",
+      "language": "python",
+      "lines": 110
     }
   }
 }
