@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**681** solved · 660 problems · 5 labs · 16 math · 0 intuition
+**682** solved · 661 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -623,6 +623,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Speculative Decoding End-to-End Simulation](https://www.deep-ml.com/problems/410) | hard | 2026-10-12 | [solution](problems/0410-speculative-decoding-end-to-end-simulation) |
 | [Stable Diffusion 3: One MM-DiT Block With Separate Text and Image Weights and Joint Attention](https://www.deep-ml.com/problems/2841) | hard | 2026-11-28 | [solution](problems/2841-stable-diffusion-3-one-mm-dit-block-with-separate-text-and-image-weights-and-joint-attention) |
 | [Step an H-Net One Byte at a Time](https://www.deep-ml.com/problems/1922) | hard | 2026-11-10 | [solution](problems/1922-step-an-h-net-one-byte-at-a-time) |
+| [Stream Compaction](https://www.deep-ml.com/problems/1316) | hard | 2026-12-09 | [solution](problems/1316-stream-compaction) |
 | [Streaming Output Parser with UTF-8 Buffering and Incremental Delimiter Matching](https://www.deep-ml.com/problems/1642) | hard | 2026-10-23 | [solution](problems/1642-streaming-output-parser-with-utf-8-buffering-and-incremental-delimiter-matching) |
 | [Successor Representation Learning](https://www.deep-ml.com/problems/597) | hard | 2026-10-25 | [solution](problems/0597-successor-representation-learning) |
 | [SVD of a 2x2 Matrix](https://www.deep-ml.com/problems/28) | hard | 2026-10-11 | [solution](problems/0028-svd-of-a-2x2-matrix) |
