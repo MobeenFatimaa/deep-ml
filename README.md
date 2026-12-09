@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**679** solved · 658 problems · 5 labs · 16 math · 0 intuition
+**680** solved · 659 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -502,6 +502,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Implement the GRPO Objective Function](https://www.deep-ml.com/problems/101) | hard | 2026-10-05 | [solution](problems/0101-implement-the-grpo-objective-function) |
 | [Implementing a Custom Dense Layer in Python](https://www.deep-ml.com/problems/40) | hard | 2026-09-17 | [solution](problems/0040-implementing-a-custom-dense-layer-in-python) |
 | [Implementing PagedAttention: Block-wise Attention Computation](https://www.deep-ml.com/problems/492) | hard | 2026-10-10 | [solution](problems/0492-implementing-pagedattention-block-wise-attention-computation) |
+| [Inclusive Prefix Scan](https://www.deep-ml.com/problems/1313) | hard | 2026-12-09 | [solution](problems/1313-inclusive-prefix-scan) |
 | [INT4 Pack/Unpack and Weight-Only W4A16 Matmul](https://www.deep-ml.com/problems/1256) | hard | 2026-10-16 | [solution](problems/1256-int4-pack-unpack-and-weight-only-w4a16-matmul) |
 | [Interest and Emphasis in n-step Semi-gradient TD](https://www.deep-ml.com/problems/1693) | hard | 2026-11-03 | [solution](problems/1693-interest-and-emphasis-in-n-step-semi-gradient-td) |
 | [Intra-Option Q-Learning for Temporal Abstraction](https://www.deep-ml.com/problems/652) | hard | 2026-10-27 | [solution](problems/0652-intra-option-q-learning-for-temporal-abstraction) |

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:54:46.172Z",
+  "generated_at": "2026-12-09T13:59:48.699Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8795,6 +8795,19 @@
       "last_pushed_at": "2026-12-08T13:54:45.208Z",
       "language": "python",
       "lines": 24
+    },
+    "problem:1313": {
+      "kind": "problem",
+      "id": "1313",
+      "title": "Inclusive Prefix Scan",
+      "difficulty": "hard",
+      "category": "Cuda",
+      "url": "https://www.deep-ml.com/problems/1313",
+      "path": "problems/1313-inclusive-prefix-scan",
+      "first_solved_at": "2026-12-09T13:59:48.075Z",
+      "last_pushed_at": "2026-12-09T13:59:48.075Z",
+      "language": "python",
+      "lines": 54
     }
   }
 }
