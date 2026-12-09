@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T14:29:47.335Z",
+  "generated_at": "2026-12-09T14:31:06.283Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8873,6 +8873,19 @@
       "last_pushed_at": "2026-12-09T14:29:46.692Z",
       "language": "python",
       "lines": 90
+    },
+    "problem:1629": {
+      "kind": "problem",
+      "id": "1629",
+      "title": "Expert-Parallel Load Balancer with Redundant Experts",
+      "difficulty": "hard",
+      "category": "Inference",
+      "url": "https://www.deep-ml.com/problems/1629",
+      "path": "problems/1629-expert-parallel-load-balancer-with-redundant-experts",
+      "first_solved_at": "2026-12-09T14:31:05.777Z",
+      "last_pushed_at": "2026-12-09T14:31:05.777Z",
+      "language": "python",
+      "lines": 73
     }
   }
 }

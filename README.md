@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**685** solved · 664 problems · 5 labs · 16 math · 0 intuition
+**686** solved · 665 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -454,6 +454,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Emphatic Temporal Difference Learning for Off-Policy Evaluation](https://www.deep-ml.com/problems/568) | hard | 2026-10-19 | [solution](problems/0568-emphatic-temporal-difference-learning-for-off-policy-evaluation) |
 | [EnvPool-style Asynchronous Environment Pooling](https://www.deep-ml.com/problems/656) | hard | 2026-10-27 | [solution](problems/0656-envpool-style-asynchronous-environment-pooling) |
 | [Expected Steps Until an Urn Loses Its Colours](https://www.deep-ml.com/problems/2259) | hard | 2026-11-15 | [solution](problems/2259-expected-steps-until-an-urn-loses-its-colours) |
+| [Expert-Parallel Load Balancer with Redundant Experts](https://www.deep-ml.com/problems/1629) | hard | 2026-12-09 | [solution](problems/1629-expert-parallel-load-balancer-with-redundant-experts) |
 | [Factor Analysis by EM](https://www.deep-ml.com/problems/1881) | hard | 2026-11-08 | [solution](problems/1881-factor-analysis-by-em) |
 | [FCFS Scheduling With All-or-Nothing Preemption](https://www.deep-ml.com/problems/2036) | hard | 2026-11-10 | [solution](problems/2036-fcfs-scheduling-with-all-or-nothing-preemption) |
 | [Feature Attribution Against Feature Ablation for a Logit Difference](https://www.deep-ml.com/problems/2835) | hard | 2026-11-28 | [solution](problems/2835-feature-attribution-against-feature-ablation-for-a-logit-difference) |
