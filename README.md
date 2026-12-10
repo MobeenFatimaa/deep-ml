@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**690** solved · 669 problems · 5 labs · 16 math · 0 intuition
+**691** solved · 670 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -440,6 +440,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Decision Tree Learning](https://www.deep-ml.com/problems/20) | hard | 2026-09-27 | [solution](problems/0020-decision-tree-learning) |
 | [Deep Q-Network Implementation](https://www.deep-ml.com/problems/551) | hard | 2026-10-18 | [solution](problems/0551-deep-q-network-implementation) |
 | [DeepSeek-V3 Multi-Head Latent Attention: the Decoupled Rotary Key and Decoding from the Latent Cache](https://www.deep-ml.com/problems/2817) | hard | 2026-11-28 | [solution](problems/2817-deepseek-v3-multi-head-latent-attention-the-decoupled-rotary-key-and-decoding-from-the-latent-cache) |
+| [Depth-First or Breadth-First: Schedule an Interleaved Pipeline and Measure Its Bubble and Activation Memory](https://www.deep-ml.com/problems/2896) | hard | 2026-12-10 | [solution](problems/2896-depth-first-or-breadth-first-schedule-an-interleaved-pipeline-and-measure-its-bubble-and-activation-memory) |
 | [Determinant of a 4x4 Matrix using Laplace's Expansion (hard)](https://www.deep-ml.com/problems/13) | hard | 2026-09-25 | [solution](problems/0013-determinant-of-a-4x4-matrix-using-laplace-s-expansion-hard) |
 | [Deterministic MoE Backward with Buffer Isolation](https://www.deep-ml.com/problems/749) | hard | 2026-10-29 | [solution](problems/0749-deterministic-moe-backward-with-buffer-isolation) |
 | [Deterministic Policy Gradient](https://www.deep-ml.com/problems/589) | hard | 2026-10-25 | [solution](problems/0589-deterministic-policy-gradient) |

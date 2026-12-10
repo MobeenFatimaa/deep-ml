@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T14:42:24.862Z",
+  "generated_at": "2026-12-10T14:43:18.744Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8938,6 +8938,19 @@
       "last_pushed_at": "2026-12-10T14:42:24.171Z",
       "language": "python",
       "lines": 141
+    },
+    "problem:2896": {
+      "kind": "problem",
+      "id": "2896",
+      "title": "Depth-First or Breadth-First: Schedule an Interleaved Pipeline and Measure Its Bubble and Activation Memory",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2896",
+      "path": "problems/2896-depth-first-or-breadth-first-schedule-an-interleaved-pipeline-and-measure-its-bubble-and-activation-memory",
+      "first_solved_at": "2026-12-10T14:43:18.586Z",
+      "last_pushed_at": "2026-12-10T14:43:18.586Z",
+      "language": "python",
+      "lines": 142
     }
   }
 }
