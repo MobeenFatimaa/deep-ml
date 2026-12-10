@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T16:57:01.737Z",
+  "generated_at": "2026-12-10T14:42:24.862Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8925,6 +8925,19 @@
       "last_pushed_at": "2026-12-09T16:57:00.623Z",
       "language": "python",
       "lines": 73
+    },
+    "problem:2897": {
+      "kind": "problem",
+      "id": "2897",
+      "title": "Thread Coarsening in a Tiled Matrix Multiply: Count Loads, Shared-Memory Reads and Barriers, Then Emulate the Kernel",
+      "difficulty": "medium",
+      "category": "Performance Optimization",
+      "url": "https://www.deep-ml.com/problems/2897",
+      "path": "problems/2897-thread-coarsening-in-a-tiled-matrix-multiply-count-loads-shared-memory-reads-and-barriers-then-emulate-the-kernel",
+      "first_solved_at": "2026-12-10T14:42:24.171Z",
+      "last_pushed_at": "2026-12-10T14:42:24.171Z",
+      "language": "python",
+      "lines": 141
     }
   }
 }

@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**689** solved · 668 problems · 5 labs · 16 math · 0 intuition
+**690** solved · 669 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -370,6 +370,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [The InfoNCE Critic Loss of Contrastive RL](https://www.deep-ml.com/problems/2776) | medium | 2026-12-05 | [solution](problems/2776-the-infonce-critic-loss-of-contrastive-rl) |
 | [The Pattern Weaver's Code](https://www.deep-ml.com/problems/89) | medium | 2026-10-05 | [solution](problems/0089-the-pattern-weaver-s-code) |
 | [The PPO-ptx Objective: Per-Token KL Penalty, Reward on the Last Token, and the Pretraining Term](https://www.deep-ml.com/problems/2655) | medium | 2026-11-30 | [solution](problems/2655-the-ppo-ptx-objective-per-token-kl-penalty-reward-on-the-last-token-and-the-pretraining-term) |
+| [Thread Coarsening in a Tiled Matrix Multiply: Count Loads, Shared-Memory Reads and Barriers, Then Emulate the Kernel](https://www.deep-ml.com/problems/2897) | medium | 2026-12-10 | [solution](problems/2897-thread-coarsening-in-a-tiled-matrix-multiply-count-loads-shared-memory-reads-and-barriers-then-emulate-the-kernel) |
 | [Tinygrad: Implement Conv2d from Python Loops](https://www.deep-ml.com/problems/921) | medium | 2026-12-01 | [solution](problems/0921-tinygrad-implement-conv2d-from-python-loops) |
 | [Token-Granular Write-Ahead Log for Generation Resume](https://www.deep-ml.com/problems/747) | medium | 2026-09-30 | [solution](problems/0747-token-granular-write-ahead-log-for-generation-resume) |
 | [Tokens-per-Second Throughput from Inference Intervals](https://www.deep-ml.com/problems/1032) | medium | 2026-10-23 | [solution](problems/1032-tokens-per-second-throughput-from-inference-intervals) |
