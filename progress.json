@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T14:43:18.744Z",
+  "generated_at": "2026-12-10T14:44:54.817Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8951,6 +8951,19 @@
       "last_pushed_at": "2026-12-10T14:43:18.586Z",
       "language": "python",
       "lines": 142
+    },
+    "problem:2898": {
+      "kind": "problem",
+      "id": "2898",
+      "title": "Backward Pass of Tensor and Sequence Parallelism: Conjugate Collectives and LayerNorm Gradients",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2898",
+      "path": "problems/2898-backward-pass-of-tensor-and-sequence-parallelism-conjugate-collectives-and-layernorm-gradients",
+      "first_solved_at": "2026-12-10T14:44:53.566Z",
+      "last_pushed_at": "2026-12-10T14:44:53.566Z",
+      "language": "python",
+      "lines": 219
     }
   }
 }
