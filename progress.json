@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T14:47:59.664Z",
+  "generated_at": "2026-12-10T14:49:26.336Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -9003,6 +9003,19 @@
       "last_pushed_at": "2026-12-10T14:47:59.354Z",
       "language": "python",
       "lines": 37
+    },
+    "problem:2873": {
+      "kind": "problem",
+      "id": "2873",
+      "title": "Ceiling Analysis of an ML Pipeline: Which Component to Fix First",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/2873",
+      "path": "problems/2873-ceiling-analysis-of-an-ml-pipeline-which-component-to-fix-first",
+      "first_solved_at": "2026-12-10T14:49:26.210Z",
+      "last_pushed_at": "2026-12-10T14:49:26.210Z",
+      "language": "python",
+      "lines": 86
     }
   }
 }
