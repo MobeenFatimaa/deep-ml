@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T14:46:06.118Z",
+  "generated_at": "2026-12-10T14:47:10.806Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8977,6 +8977,19 @@
       "last_pushed_at": "2026-12-10T14:46:05.851Z",
       "language": "python",
       "lines": 160
+    },
+    "problem:2882": {
+      "kind": "problem",
+      "id": "2882",
+      "title": "Collective Operations on a List of Ranks: Broadcast, Reduce, Gather, Scatter and a Barrier",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2882",
+      "path": "problems/2882-collective-operations-on-a-list-of-ranks-broadcast-reduce-gather-scatter-and-a-barrier",
+      "first_solved_at": "2026-12-10T14:47:10.630Z",
+      "last_pushed_at": "2026-12-10T14:47:10.630Z",
+      "language": "python",
+      "lines": 126
     }
   }
 }
