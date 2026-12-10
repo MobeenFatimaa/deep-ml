@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**692** solved · 671 problems · 5 labs · 16 math · 0 intuition
+**693** solved · 672 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -423,6 +423,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Build a Transformer Encoder Layer](https://www.deep-ml.com/problems/491) | hard | 2026-10-10 | [solution](problems/0491-build-a-transformer-encoder-layer) |
 | [Build a VQ-VAE from Scratch](https://www.deep-ml.com/problems/699) | hard | 2026-10-27 | [solution](problems/0699-build-a-vq-vae-from-scratch) |
 | [Causal and Padding Masks with scaled_dot_product_attention](https://www.deep-ml.com/problems/1346) | hard | 2026-10-30 | [solution](problems/1346-causal-and-padding-masks-with-scaled-dot-product-attention) |
+| [Causal Ring Attention with Online Softmax: Skipped and Masked Tiles, Sequential and Zig-Zag](https://www.deep-ml.com/problems/2899) | hard | 2026-12-10 | [solution](problems/2899-causal-ring-attention-with-online-softmax-skipped-and-masked-tiles-sequential-and-zig-zag) |
 | [Certainty-Equivalence in TD Learning](https://www.deep-ml.com/problems/516) | hard | 2026-10-14 | [solution](problems/0516-certainty-equivalence-in-td-learning) |
 | [Chebyshev Spectral Graph Filters](https://www.deep-ml.com/problems/1484) | hard | 2026-11-08 | [solution](problems/1484-chebyshev-spectral-graph-filters) |
 | [Chinchilla Approach 3: Fit E + A/N^alpha + B/D^beta With a Huber Loss on Log Loss](https://www.deep-ml.com/problems/2633) | hard | 2026-11-28 | [solution](problems/2633-chinchilla-approach-3-fit-e-a-n-alpha-b-d-beta-with-a-huber-loss-on-log-loss) |

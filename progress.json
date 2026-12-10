@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T14:44:54.817Z",
+  "generated_at": "2026-12-10T14:46:06.118Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -8964,6 +8964,19 @@
       "last_pushed_at": "2026-12-10T14:44:53.566Z",
       "language": "python",
       "lines": 219
+    },
+    "problem:2899": {
+      "kind": "problem",
+      "id": "2899",
+      "title": "Causal Ring Attention with Online Softmax: Skipped and Masked Tiles, Sequential and Zig-Zag",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2899",
+      "path": "problems/2899-causal-ring-attention-with-online-softmax-skipped-and-masked-tiles-sequential-and-zig-zag",
+      "first_solved_at": "2026-12-10T14:46:05.851Z",
+      "last_pushed_at": "2026-12-10T14:46:05.851Z",
+      "language": "python",
+      "lines": 160
     }
   }
 }
