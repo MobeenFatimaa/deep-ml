@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T14:49:26.336Z",
+  "generated_at": "2026-12-10T14:54:02.801Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -9016,6 +9016,19 @@
       "last_pushed_at": "2026-12-10T14:49:26.210Z",
       "language": "python",
       "lines": 86
+    },
+    "problem:2867": {
+      "kind": "problem",
+      "id": "2867",
+      "title": "Why Column-Wise Aggregation Fails: The Co-Occurrence Task from KumoRFM-2",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/2867",
+      "path": "problems/2867-why-column-wise-aggregation-fails-the-co-occurrence-task-from-kumorfm-2",
+      "first_solved_at": "2026-12-10T14:54:02.346Z",
+      "last_pushed_at": "2026-12-10T14:54:02.346Z",
+      "language": "python",
+      "lines": 106
     }
   }
 }
