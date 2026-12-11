@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T13:44:10.527Z",
+  "generated_at": "2026-12-11T13:44:48.882Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -9120,6 +9120,19 @@
       "last_pushed_at": "2026-12-11T13:44:10.354Z",
       "language": "python",
       "lines": 8
+    },
+    "problem:148": {
+      "kind": "problem",
+      "id": "148",
+      "title": "Adamax Optimizer",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/148",
+      "path": "problems/0148-adamax-optimizer",
+      "first_solved_at": "2026-12-11T13:44:48.621Z",
+      "last_pushed_at": "2026-12-11T13:44:48.621Z",
+      "language": "python",
+      "lines": 44
     }
   }
 }
