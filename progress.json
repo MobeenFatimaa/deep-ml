@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T13:42:29.786Z",
+  "generated_at": "2026-12-11T13:43:17.997Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -9094,6 +9094,19 @@
       "last_pushed_at": "2026-12-11T13:42:29.446Z",
       "language": "python",
       "lines": 33
+    },
+    "problem:146": {
+      "kind": "problem",
+      "id": "146",
+      "title": "Momentum Optimizer",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/146",
+      "path": "problems/0146-momentum-optimizer",
+      "first_solved_at": "2026-12-11T13:43:17.587Z",
+      "last_pushed_at": "2026-12-11T13:43:17.587Z",
+      "language": "python",
+      "lines": 24
     }
   }
 }
