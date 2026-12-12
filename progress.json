@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T15:02:53.505Z",
+  "generated_at": "2026-12-12T15:15:45.783Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -9211,6 +9211,19 @@
       "last_pushed_at": "2026-12-12T15:02:53.220Z",
       "language": "python",
       "lines": 19
+    },
+    "problem:168": {
+      "kind": "problem",
+      "id": "168",
+      "title": "Calculate Conditional Probability from Data",
+      "difficulty": "easy",
+      "category": "Probability",
+      "url": "https://www.deep-ml.com/problems/168",
+      "path": "problems/0168-calculate-conditional-probability-from-data",
+      "first_solved_at": "2026-12-12T15:15:45.554Z",
+      "last_pushed_at": "2026-12-12T15:15:45.554Z",
+      "language": "python",
+      "lines": 16
     }
   }
 }
