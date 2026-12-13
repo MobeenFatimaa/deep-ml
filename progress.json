@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T13:51:11.412Z",
+  "generated_at": "2026-12-13T13:52:04.694Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -9263,6 +9263,19 @@
       "last_pushed_at": "2026-12-13T13:51:09.948Z",
       "language": "python",
       "lines": 33
+    },
+    "problem:183": {
+      "kind": "problem",
+      "id": "183",
+      "title": "Calculate Portfolio Variance",
+      "difficulty": "easy",
+      "category": "Financial Engineering",
+      "url": "https://www.deep-ml.com/problems/183",
+      "path": "problems/0183-calculate-portfolio-variance",
+      "first_solved_at": "2026-12-13T13:52:04.123Z",
+      "last_pushed_at": "2026-12-13T13:52:04.123Z",
+      "language": "python",
+      "lines": 21
     }
   }
 }
