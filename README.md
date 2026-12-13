@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**719** solved · 698 problems · 5 labs · 16 math · 0 intuition
+**720** solved · 699 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -65,6 +65,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Detect Overfitting or Underfitting](https://www.deep-ml.com/problems/86) | easy | 2026-11-04 | [solution](problems/0086-detect-overfitting-or-underfitting) |
 | [Dot Product Calculator](https://www.deep-ml.com/problems/83) | easy | 2026-10-31 | [solution](problems/0083-dot-product-calculator) |
 | [Dynamic Tanh: Normalization-Free Transformer Activation](https://www.deep-ml.com/problems/128) | easy | 2026-12-11 | [solution](problems/0128-dynamic-tanh-normalization-free-transformer-activation) |
+| [Early Stopping Based on Validation Loss Plateau](https://www.deep-ml.com/problems/199) | easy | 2026-12-13 | [solution](problems/0199-early-stopping-based-on-validation-loss-plateau) |
 | [Einsum Drills: Batched Matmul, Attention Scores, Weighted Sums, Outer Products and Traces](https://www.deep-ml.com/problems/2877) | easy | 2026-12-10 | [solution](problems/2877-einsum-drills-batched-matmul-attention-scores-weighted-sums-outer-products-and-traces) |
 | [Empirical Probability Mass Function (PMF)](https://www.deep-ml.com/problems/184) | easy | 2026-12-13 | [solution](problems/0184-empirical-probability-mass-function-pmf) |
 | [Exact Match Score with Normalization](https://www.deep-ml.com/problems/325) | easy | 2026-09-29 | [solution](problems/0325-exact-match-score-with-normalization) |
