@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:22:20.605Z",
+  "generated_at": "2026-12-14T15:23:42.352Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -9341,6 +9341,19 @@
       "last_pushed_at": "2026-12-14T15:22:17.926Z",
       "language": "python",
       "lines": 118
+    },
+    "problem:2911": {
+      "kind": "problem",
+      "id": "2911",
+      "title": "Re-Quantize Under a New Block Scale: Stochastic Rounding on the Non-Uniform FP4 Grid",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2911",
+      "path": "problems/2911-re-quantize-under-a-new-block-scale-stochastic-rounding-on-the-non-uniform-fp4-grid",
+      "first_solved_at": "2026-12-14T15:23:40.989Z",
+      "last_pushed_at": "2026-12-14T15:23:40.989Z",
+      "language": "python",
+      "lines": 114
     }
   }
 }
