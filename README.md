@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**722** solved · 701 problems · 5 labs · 16 math · 0 intuition
+**723** solved · 702 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -330,6 +330,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [LCM-Aligned Heterogeneous KV Cache Block Layout](https://www.deep-ml.com/problems/752) | medium | 2026-09-30 | [solution](problems/0752-lcm-aligned-heterogeneous-kv-cache-block-layout) |
 | [Linear Regression - Power Grid Optimization](https://www.deep-ml.com/problems/92) | medium | 2026-10-04 | [solution](problems/0092-linear-regression-power-grid-optimization) |
 | [Log-Probability Ratio for Token Sequences](https://www.deep-ml.com/problems/489) | medium | 2026-11-02 | [solution](problems/0489-log-probability-ratio-for-token-sequences) |
+| [Loop the Middle of a Layer Stack: Prelude Once, Shared-Weight Middle Passes, Coda Once](https://www.deep-ml.com/problems/2900) | medium | 2026-12-14 | [solution](problems/2900-loop-the-middle-of-a-layer-stack-prelude-once-shared-weight-middle-passes-coda-once) |
 | [LoRA: Low-Rank Adaptation Forward Pass](https://www.deep-ml.com/problems/222) | medium | 2026-11-30 | [solution](problems/0222-lora-low-rank-adaptation-forward-pass) |
 | [Matrix Powers Through the Eigenbasis](https://www.deep-ml.com/problems/2852) | medium | 2026-12-04 | [solution](problems/2852-matrix-powers-through-the-eigenbasis) |
 | [Matrix times Matrix ](https://www.deep-ml.com/problems/9) | medium | 2026-09-25 | [solution](problems/0009-matrix-times-matrix) |

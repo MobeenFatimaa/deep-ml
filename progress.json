@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:23:42.352Z",
+  "generated_at": "2026-12-14T15:24:41.806Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -9354,6 +9354,19 @@
       "last_pushed_at": "2026-12-14T15:23:40.989Z",
       "language": "python",
       "lines": 114
+    },
+    "problem:2900": {
+      "kind": "problem",
+      "id": "2900",
+      "title": "Loop the Middle of a Layer Stack: Prelude Once, Shared-Weight Middle Passes, Coda Once",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2900",
+      "path": "problems/2900-loop-the-middle-of-a-layer-stack-prelude-once-shared-weight-middle-passes-coda-once",
+      "first_solved_at": "2026-12-14T15:24:40.823Z",
+      "last_pushed_at": "2026-12-14T15:24:40.823Z",
+      "language": "python",
+      "lines": 80
     }
   }
 }
