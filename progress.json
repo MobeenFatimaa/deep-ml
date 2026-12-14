@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:27:52.082Z",
+  "generated_at": "2026-12-14T15:33:41.788Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -9406,6 +9406,19 @@
       "last_pushed_at": "2026-12-14T15:27:51.324Z",
       "language": "python",
       "lines": 114
+    },
+    "problem:2904": {
+      "kind": "problem",
+      "id": "2904",
+      "title": "Heal a Pruned Mixture-of-Experts Layer by Distillation: Gradient Descent on the Surviving Experts and a Recovery Ratio",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2904",
+      "path": "problems/2904-heal-a-pruned-mixture-of-experts-layer-by-distillation-gradient-descent-on-the-surviving-experts-and-a-recovery-ratio",
+      "first_solved_at": "2026-12-14T15:33:41.216Z",
+      "last_pushed_at": "2026-12-14T15:33:41.216Z",
+      "language": "python",
+      "lines": 179
     }
   }
 }
