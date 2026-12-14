@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:26:29.224Z",
+  "generated_at": "2026-12-14T15:27:52.082Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -9393,6 +9393,19 @@
       "last_pushed_at": "2026-12-14T15:26:28.533Z",
       "language": "python",
       "lines": 76
+    },
+    "problem:2903": {
+      "kind": "problem",
+      "id": "2903",
+      "title": "Prune a Mixture-of-Experts Layer by Usage: Count Selections, Keep the Most Used Experts, Re-Route the Tokens",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2903",
+      "path": "problems/2903-prune-a-mixture-of-experts-layer-by-usage-count-selections-keep-the-most-used-experts-re-route-the-tokens",
+      "first_solved_at": "2026-12-14T15:27:51.324Z",
+      "last_pushed_at": "2026-12-14T15:27:51.324Z",
+      "language": "python",
+      "lines": 114
     }
   }
 }

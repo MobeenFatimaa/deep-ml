@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**725** solved · 704 problems · 5 labs · 16 math · 0 intuition
+**726** solved · 705 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -366,6 +366,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Power Users With Purchases in Every Month of the Year](https://www.deep-ml.com/problems/1462) | medium | 2026-10-06 | [solution](problems/1462-power-users-with-purchases-in-every-month-of-the-year) |
 | [Principal Component Analysis (PCA) Implementation](https://www.deep-ml.com/problems/19) | medium | 2026-09-27 | [solution](problems/0019-principal-component-analysis-pca-implementation) |
 | [Product Rule for Derivatives](https://www.deep-ml.com/problems/309) | medium | 2026-11-17 | [solution](problems/0309-product-rule-for-derivatives) |
+| [Prune a Mixture-of-Experts Layer by Usage: Count Selections, Keep the Most Used Experts, Re-Route the Tokens](https://www.deep-ml.com/problems/2903) | medium | 2026-12-14 | [solution](problems/2903-prune-a-mixture-of-experts-layer-by-usage-count-selections-keep-the-most-used-experts-re-route-the-tokens) |
 | [PTX Loss for Catastrophic Forgetting Prevention (RLHF)](https://www.deep-ml.com/problems/232) | medium | 2026-11-30 | [solution](problems/0232-ptx-loss-for-catastrophic-forgetting-prevention-rlhf) |
 | [QLoRA: Quantized Low-Rank Adaptation Forward Pass](https://www.deep-ml.com/problems/223) | medium | 2026-11-30 | [solution](problems/0223-qlora-quantized-low-rank-adaptation-forward-pass) |
 | [Quantization Quality Check via Perplexity Delta](https://www.deep-ml.com/problems/429) | medium | 2026-10-16 | [solution](problems/0429-quantization-quality-check-via-perplexity-delta) |
