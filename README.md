@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**720** solved · 699 problems · 5 labs · 16 math · 0 intuition
+**721** solved · 700 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -637,6 +637,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Retrace(λ) Implementation](https://www.deep-ml.com/problems/582) | hard | 2026-10-22 | [solution](problems/0582-retrace-implementation) |
 | [Reverse-SDE and Probability-Flow ODE Samplers](https://www.deep-ml.com/problems/1559) | hard | 2026-11-16 | [solution](problems/1559-reverse-sde-and-probability-flow-ode-samplers) |
 | [Rotary Position Embeddings (RoPE)](https://www.deep-ml.com/problems/1347) | hard | 2026-10-30 | [solution](problems/1347-rotary-position-embeddings-rope) |
+| [Rotate, Then Quantize: A Random Hadamard Transform Before Block-Scaled 8-Bit Fixed Point (S2F6)](https://www.deep-ml.com/problems/2912) | hard | 2026-12-14 | [solution](problems/2912-rotate-then-quantize-a-random-hadamard-transform-before-block-scaled-8-bit-fixed-point-s2f6) |
 | [Sarsa(lambda) Algorithm with Eligibility Traces](https://www.deep-ml.com/problems/521) | hard | 2026-10-14 | [solution](problems/0521-sarsa-lambda-algorithm-with-eligibility-traces) |
 | [Score an Answer in Bits per Byte: Canonical vs Marginal](https://www.deep-ml.com/problems/1933) | hard | 2026-11-10 | [solution](problems/1933-score-an-answer-in-bits-per-byte-canonical-vs-marginal) |
 | [Segment a String with a Trie: Count the Splits and the Fewest Words](https://www.deep-ml.com/problems/2096) | hard | 2026-11-15 | [solution](problems/2096-segment-a-string-with-a-trie-count-the-splits-and-the-fewest-words) |

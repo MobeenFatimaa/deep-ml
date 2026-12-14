@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T13:56:46.356Z",
+  "generated_at": "2026-12-14T15:22:20.605Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -9328,6 +9328,19 @@
       "last_pushed_at": "2026-12-13T13:56:45.625Z",
       "language": "python",
       "lines": 40
+    },
+    "problem:2912": {
+      "kind": "problem",
+      "id": "2912",
+      "title": "Rotate, Then Quantize: A Random Hadamard Transform Before Block-Scaled 8-Bit Fixed Point (S2F6)",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2912",
+      "path": "problems/2912-rotate-then-quantize-a-random-hadamard-transform-before-block-scaled-8-bit-fixed-point-s2f6",
+      "first_solved_at": "2026-12-14T15:22:17.926Z",
+      "last_pushed_at": "2026-12-14T15:22:17.926Z",
+      "language": "python",
+      "lines": 118
     }
   }
 }
