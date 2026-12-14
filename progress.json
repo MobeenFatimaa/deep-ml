@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:25:37.605Z",
+  "generated_at": "2026-12-14T15:26:29.224Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -9380,6 +9380,19 @@
       "last_pushed_at": "2026-12-14T15:25:36.841Z",
       "language": "python",
       "lines": 87
+    },
+    "problem:2902": {
+      "kind": "problem",
+      "id": "2902",
+      "title": "The Loop Message and Its Gate: A Looped Forward Pass That Starts Out Equal to the Non-Looping Model",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2902",
+      "path": "problems/2902-the-loop-message-and-its-gate-a-looped-forward-pass-that-starts-out-equal-to-the-non-looping-model",
+      "first_solved_at": "2026-12-14T15:26:28.533Z",
+      "last_pushed_at": "2026-12-14T15:26:28.533Z",
+      "language": "python",
+      "lines": 76
     }
   }
 }
