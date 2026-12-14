@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:24:41.806Z",
+  "generated_at": "2026-12-14T15:25:37.605Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -9367,6 +9367,19 @@
       "last_pushed_at": "2026-12-14T15:24:40.823Z",
       "language": "python",
       "lines": 80
+    },
+    "problem:2901": {
+      "kind": "problem",
+      "id": "2901",
+      "title": "Attention Residuals over Blocks: Feed Each Block a Learned Softmax Mix of Earlier Outputs",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2901",
+      "path": "problems/2901-attention-residuals-over-blocks-feed-each-block-a-learned-softmax-mix-of-earlier-outputs",
+      "first_solved_at": "2026-12-14T15:25:36.841Z",
+      "last_pushed_at": "2026-12-14T15:25:36.841Z",
+      "language": "python",
+      "lines": 87
     }
   }
 }

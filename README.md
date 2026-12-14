@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**723** solved · 702 problems · 5 labs · 16 math · 0 intuition
+**724** solved · 703 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -173,6 +173,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Apriori Frequent Itemset Mining](https://www.deep-ml.com/problems/144) | medium | 2026-11-07 | [solution](problems/0144-apriori-frequent-itemset-mining) |
 | [ARC-AGI at Test Time: Augment, Undo and Vote](https://www.deep-ml.com/problems/2810) | medium | 2026-12-01 | [solution](problems/2810-arc-agi-at-test-time-augment-undo-and-vote) |
 | [Asymmetric Uniform Quantization with Zero-Point](https://www.deep-ml.com/problems/1254) | medium | 2026-09-23 | [solution](problems/1254-asymmetric-uniform-quantization-with-zero-point) |
+| [Attention Residuals over Blocks: Feed Each Block a Learned Softmax Mix of Earlier Outputs](https://www.deep-ml.com/problems/2901) | medium | 2026-12-14 | [solution](problems/2901-attention-residuals-over-blocks-feed-each-block-a-learned-softmax-mix-of-earlier-outputs) |
 | [Bayesian Inference for Beta-Binomial Model](https://www.deep-ml.com/problems/213) | medium | 2026-11-20 | [solution](problems/0213-bayesian-inference-for-beta-binomial-model) |
 | [Bellman Expectation Equation for Action-Value Function](https://www.deep-ml.com/problems/465) | medium | 2026-10-31 | [solution](problems/0465-bellman-expectation-equation-for-action-value-function) |
 | [Bellman Expectation Equation for State-Value Function](https://www.deep-ml.com/problems/464) | medium | 2026-12-01 | [solution](problems/0464-bellman-expectation-equation-for-state-value-function) |
