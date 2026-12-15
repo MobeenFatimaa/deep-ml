@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:55:09.870Z",
+  "generated_at": "2026-12-15T12:55:49.795Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -9549,6 +9549,19 @@
       "last_pushed_at": "2026-12-15T12:55:09.923Z",
       "language": "python",
       "lines": 35
+    },
+    "problem:310": {
+      "kind": "problem",
+      "id": "310",
+      "title": "Taylor Series Approximation",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/310",
+      "path": "problems/0310-taylor-series-approximation",
+      "first_solved_at": "2026-12-15T12:55:49.729Z",
+      "last_pushed_at": "2026-12-15T12:55:49.729Z",
+      "language": "python",
+      "lines": 39
     }
   }
 }
