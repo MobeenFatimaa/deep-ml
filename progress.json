@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:50:22.830Z",
+  "generated_at": "2026-12-15T12:51:55.853Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -9484,6 +9484,19 @@
       "last_pushed_at": "2026-12-15T12:50:22.834Z",
       "language": "python",
       "lines": 19
+    },
+    "problem:293": {
+      "kind": "problem",
+      "id": "293",
+      "title": "Calculate P50/P95/P99 Latency Percentiles",
+      "difficulty": "easy",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/293",
+      "path": "problems/0293-calculate-p50-p95-p99-latency-percentiles",
+      "first_solved_at": "2026-12-15T12:51:55.694Z",
+      "last_pushed_at": "2026-12-15T12:51:55.694Z",
+      "language": "python",
+      "lines": 25
     }
   }
 }
