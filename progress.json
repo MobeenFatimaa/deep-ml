@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:51:55.853Z",
+  "generated_at": "2026-12-15T12:52:43.913Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -9497,6 +9497,19 @@
       "last_pushed_at": "2026-12-15T12:51:55.694Z",
       "language": "python",
       "lines": 25
+    },
+    "problem:314": {
+      "kind": "problem",
+      "id": "314",
+      "title": "Lagrange Multipliers for Constrained Quadratic Optimization",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/314",
+      "path": "problems/0314-lagrange-multipliers-for-constrained-quadratic-optimization",
+      "first_solved_at": "2026-12-15T12:52:43.387Z",
+      "last_pushed_at": "2026-12-15T12:52:43.387Z",
+      "language": "python",
+      "lines": 47
     }
   }
 }
