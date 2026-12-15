@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**740** solved · 719 problems · 5 labs · 16 math · 0 intuition
+**741** solved · 720 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -196,6 +196,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Block-wise FP8 Quantization](https://www.deep-ml.com/problems/234) | medium | 2026-10-16 | [solution](problems/0234-block-wise-fp8-quantization) |
 | [BLT-Like Entropy Chunking: Bisect the Threshold to a Target Compression](https://www.deep-ml.com/problems/1938) | medium | 2026-11-18 | [solution](problems/1938-blt-like-entropy-chunking-bisect-the-threshold-to-a-target-compression) |
 | [BM25 Ranking ](https://www.deep-ml.com/problems/90) | medium | 2026-11-01 | [solution](problems/0090-bm25-ranking) |
+| [Boxed Answer Extraction for Math Benchmarks](https://www.deep-ml.com/problems/318) | medium | 2026-12-15 | [solution](problems/0318-boxed-answer-extraction-for-math-benchmarks) |
 | [BPE Encode Text Using Merge Table](https://www.deep-ml.com/problems/950) | medium | 2026-11-29 | [solution](problems/0950-bpe-encode-text-using-merge-table) |
 | [Budget-Constrained RL Loss](https://www.deep-ml.com/problems/228) | medium | 2026-11-20 | [solution](problems/0228-budget-constrained-rl-loss) |
 | [Build a Simple ETL Pipeline (MLOps)](https://www.deep-ml.com/problems/187) | medium | 2026-10-01 | [solution](problems/0187-build-a-simple-etl-pipeline-mlops) |
