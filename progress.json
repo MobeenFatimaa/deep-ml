@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:55:49.795Z",
+  "generated_at": "2026-12-15T12:56:30.778Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -9562,6 +9562,19 @@
       "last_pushed_at": "2026-12-15T12:55:49.729Z",
       "language": "python",
       "lines": 39
+    },
+    "problem:315": {
+      "kind": "problem",
+      "id": "315",
+      "title": "Elo Rating System for Model Comparison",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/315",
+      "path": "problems/0315-elo-rating-system-for-model-comparison",
+      "first_solved_at": "2026-12-15T12:56:30.850Z",
+      "last_pushed_at": "2026-12-15T12:56:30.850Z",
+      "language": "python",
+      "lines": 40
     }
   }
 }
