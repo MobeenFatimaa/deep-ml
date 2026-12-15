@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:56:30.778Z",
+  "generated_at": "2026-12-15T12:57:33.703Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -9575,6 +9575,19 @@
       "last_pushed_at": "2026-12-15T12:56:30.850Z",
       "language": "python",
       "lines": 40
+    },
+    "problem:317": {
+      "kind": "problem",
+      "id": "317",
+      "title": "Rubric-Based LLM Judge Evaluation",
+      "difficulty": "medium",
+      "category": "LLM",
+      "url": "https://www.deep-ml.com/problems/317",
+      "path": "problems/0317-rubric-based-llm-judge-evaluation",
+      "first_solved_at": "2026-12-15T12:57:33.659Z",
+      "last_pushed_at": "2026-12-15T12:57:33.659Z",
+      "language": "python",
+      "lines": 46
     }
   }
 }
