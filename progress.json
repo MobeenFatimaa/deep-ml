@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:52:43.913Z",
+  "generated_at": "2026-12-15T12:53:30.219Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -9510,6 +9510,19 @@
       "last_pushed_at": "2026-12-15T12:52:43.387Z",
       "language": "python",
       "lines": 47
+    },
+    "problem:303": {
+      "kind": "problem",
+      "id": "303",
+      "title": "Forward Diffusion Process",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/303",
+      "path": "problems/0303-forward-diffusion-process",
+      "first_solved_at": "2026-12-15T12:53:30.273Z",
+      "last_pushed_at": "2026-12-15T12:53:30.273Z",
+      "language": "python",
+      "lines": 40
     }
   }
 }
