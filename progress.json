@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:08:30.682Z",
+  "generated_at": "2026-12-16T04:09:21.984Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -9627,6 +9627,19 @@
       "last_pushed_at": "2026-12-16T04:08:30.812Z",
       "language": "python",
       "lines": 65
+    },
+    "problem:323": {
+      "kind": "problem",
+      "id": "323",
+      "title": "Pairwise Preference Judge for LLM Comparison",
+      "difficulty": "medium",
+      "category": "LLM",
+      "url": "https://www.deep-ml.com/problems/323",
+      "path": "problems/0323-pairwise-preference-judge-for-llm-comparison",
+      "first_solved_at": "2026-12-16T04:09:22.129Z",
+      "last_pushed_at": "2026-12-16T04:09:22.129Z",
+      "language": "python",
+      "lines": 78
     }
   }
 }
