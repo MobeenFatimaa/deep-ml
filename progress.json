@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:11:46.571Z",
+  "generated_at": "2026-12-16T04:12:46.378Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -9666,6 +9666,19 @@
       "last_pushed_at": "2026-12-16T04:11:46.474Z",
       "language": "python",
       "lines": 109
+    },
+    "problem:327": {
+      "kind": "problem",
+      "id": "327",
+      "title": "Engram Context-Aware Gating",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/327",
+      "path": "problems/0327-engram-context-aware-gating",
+      "first_solved_at": "2026-12-16T04:12:46.280Z",
+      "last_pushed_at": "2026-12-16T04:12:46.280Z",
+      "language": "python",
+      "lines": 80
     }
   }
 }
