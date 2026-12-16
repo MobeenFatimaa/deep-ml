@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:10:25.824Z",
+  "generated_at": "2026-12-16T04:11:46.571Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -9653,6 +9653,19 @@
       "last_pushed_at": "2026-12-16T04:10:25.642Z",
       "language": "python",
       "lines": 99
+    },
+    "problem:326": {
+      "kind": "problem",
+      "id": "326",
+      "title": "MMLU Letter-Matching Evaluation",
+      "difficulty": "medium",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/326",
+      "path": "problems/0326-mmlu-letter-matching-evaluation",
+      "first_solved_at": "2026-12-16T04:11:46.474Z",
+      "last_pushed_at": "2026-12-16T04:11:46.474Z",
+      "language": "python",
+      "lines": 109
     }
   }
 }
