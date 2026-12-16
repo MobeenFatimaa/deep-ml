@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:09:21.984Z",
+  "generated_at": "2026-12-16T04:10:25.824Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -9640,6 +9640,19 @@
       "last_pushed_at": "2026-12-16T04:09:22.129Z",
       "language": "python",
       "lines": 78
+    },
+    "problem:324": {
+      "kind": "problem",
+      "id": "324",
+      "title": "Code Execution Verifier for Programming Benchmarks",
+      "difficulty": "medium",
+      "category": "LLM",
+      "url": "https://www.deep-ml.com/problems/324",
+      "path": "problems/0324-code-execution-verifier-for-programming-benchmarks",
+      "first_solved_at": "2026-12-16T04:10:25.642Z",
+      "last_pushed_at": "2026-12-16T04:10:25.642Z",
+      "language": "python",
+      "lines": 99
     }
   }
 }
