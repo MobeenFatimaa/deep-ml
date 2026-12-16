@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:58:11.368Z",
+  "generated_at": "2026-12-16T04:07:35.986Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -9601,6 +9601,19 @@
       "last_pushed_at": "2026-12-15T12:58:11.326Z",
       "language": "python",
       "lines": 37
+    },
+    "problem:319": {
+      "kind": "problem",
+      "id": "319",
+      "title": "Math Answer Verification with Equivalence Checking",
+      "difficulty": "medium",
+      "category": "LLM",
+      "url": "https://www.deep-ml.com/problems/319",
+      "path": "problems/0319-math-answer-verification-with-equivalence-checking",
+      "first_solved_at": "2026-12-16T04:07:36.172Z",
+      "last_pushed_at": "2026-12-16T04:07:36.172Z",
+      "language": "python",
+      "lines": 103
     }
   }
 }
