@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:07:35.986Z",
+  "generated_at": "2026-12-16T04:08:30.682Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -9614,6 +9614,19 @@
       "last_pushed_at": "2026-12-16T04:07:36.172Z",
       "language": "python",
       "lines": 103
+    },
+    "problem:322": {
+      "kind": "problem",
+      "id": "322",
+      "title": "Bradley-Terry Model for Pairwise Rankings",
+      "difficulty": "medium",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/322",
+      "path": "problems/0322-bradley-terry-model-for-pairwise-rankings",
+      "first_solved_at": "2026-12-16T04:08:30.812Z",
+      "last_pushed_at": "2026-12-16T04:08:30.812Z",
+      "language": "python",
+      "lines": 65
     }
   }
 }
