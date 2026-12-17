@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**751** solved · 730 problems · 5 labs · 16 math · 0 intuition
+**752** solved · 731 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -406,6 +406,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Row-wise FP8 Quantization with Clamped Scale Factors](https://www.deep-ml.com/problems/779) | medium | 2026-10-16 | [solution](problems/0779-row-wise-fp8-quantization-with-clamped-scale-factors) |
 | [Rubric-Based LLM Judge Evaluation](https://www.deep-ml.com/problems/317) | medium | 2026-12-15 | [solution](problems/0317-rubric-based-llm-judge-evaluation) |
 | [SAE Scaling Laws: Compute-Optimal Features and Steps](https://www.deep-ml.com/problems/2829) | medium | 2026-12-04 | [solution](problems/2829-sae-scaling-laws-compute-optimal-features-and-steps) |
+| [Sampling a World Model Frame by Frame: 30 Euler Steps with Classifier-Free Guidance at Scale 2](https://www.deep-ml.com/problems/2928) | medium | 2026-12-17 | [solution](problems/2928-sampling-a-world-model-frame-by-frame-30-euler-steps-with-classifier-free-guidance-at-scale-2) |
 | [Sampling-Bias Correction for In-Batch Negatives: Streaming Item Frequencies and the logQ Correction](https://www.deep-ml.com/problems/1607) | medium | 2026-10-17 | [solution](problems/1607-sampling-bias-correction-for-in-batch-negatives-streaming-item-frequencies-and-the-logq-correction) |
 | [SGD with Momentum Step](https://www.deep-ml.com/problems/1235) | medium | 2026-10-01 | [solution](problems/1235-sgd-with-momentum-step) |
 | [Silhouette Score for Clustering Evaluation](https://www.deep-ml.com/problems/254) | medium | 2026-12-05 | [solution](problems/0254-silhouette-score-for-clustering-evaluation) |
