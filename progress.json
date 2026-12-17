@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:01:52.876Z",
+  "generated_at": "2026-12-17T14:09:26.996Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -9705,6 +9705,19 @@
       "last_pushed_at": "2026-12-17T14:01:51.901Z",
       "language": "python",
       "lines": 83
+    },
+    "problem:2930": {
+      "kind": "problem",
+      "id": "2930",
+      "title": "The Smoothness Loss of openpilot 1.0: Lateral Jerk, Longitudinal Jerk and the Rate of Change of Curvature",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/2930",
+      "path": "problems/2930-the-smoothness-loss-of-openpilot-1-0-lateral-jerk-longitudinal-jerk-and-the-rate-of-change-of-curvature",
+      "first_solved_at": "2026-12-17T14:09:25.928Z",
+      "last_pushed_at": "2026-12-17T14:09:25.928Z",
+      "language": "python",
+      "lines": 84
     }
   }
 }
