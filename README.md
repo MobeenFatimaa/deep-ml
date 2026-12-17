@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**753** solved · 732 problems · 5 labs · 16 math · 0 intuition
+**754** solved · 733 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -524,6 +524,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [FlashDecoding: Split-K GQA Decode Attention](https://www.deep-ml.com/problems/1301) | hard | 2026-11-03 | [solution](problems/1301-flashdecoding-split-k-gqa-decode-attention) |
 | [FP4 Quantization with Microscaling (MXFP4)](https://www.deep-ml.com/problems/427) | hard | 2026-10-10 | [solution](problems/0427-fp4-quantization-with-microscaling-mxfp4) |
 | [Fused Backward Pass of BatchNorm1d](https://www.deep-ml.com/problems/1002) | hard | 2026-10-22 | [solution](problems/1002-fused-backward-pass-of-batchnorm1d) |
+| [Fusing Visual Odometry and GNSS in a Kalman Filter: Speed Every Frame, Position Every Few](https://www.deep-ml.com/problems/2927) | hard | 2026-12-17 | [solution](problems/2927-fusing-visual-odometry-and-gnss-in-a-kalman-filter-speed-every-frame-position-every-few) |
 | [Gambler's Problem: Value Iteration](https://www.deep-ml.com/problems/164) | hard | 2026-10-11 | [solution](problems/0164-gambler-s-problem-value-iteration) |
 | [Gaussian Process for Regression](https://www.deep-ml.com/problems/186) | hard | 2026-10-11 | [solution](problems/0186-gaussian-process-for-regression) |
 | [Generalized Additive Model by Backfitting](https://www.deep-ml.com/problems/1420) | hard | 2026-11-05 | [solution](problems/1420-generalized-additive-model-by-backfitting) |

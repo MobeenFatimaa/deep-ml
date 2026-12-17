@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:43:06.687Z",
+  "generated_at": "2026-12-17T14:52:29.388Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -9757,6 +9757,19 @@
       "last_pushed_at": "2026-12-17T14:43:05.193Z",
       "language": "python",
       "lines": 121
+    },
+    "problem:2927": {
+      "kind": "problem",
+      "id": "2927",
+      "title": "Fusing Visual Odometry and GNSS in a Kalman Filter: Speed Every Frame, Position Every Few",
+      "difficulty": "hard",
+      "category": "Robotics",
+      "url": "https://www.deep-ml.com/problems/2927",
+      "path": "problems/2927-fusing-visual-odometry-and-gnss-in-a-kalman-filter-speed-every-frame-position-every-few",
+      "first_solved_at": "2026-12-17T14:52:28.560Z",
+      "last_pushed_at": "2026-12-17T14:52:28.560Z",
+      "language": "python",
+      "lines": 72
     }
   }
 }
