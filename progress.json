@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:13:05.376Z",
+  "generated_at": "2026-12-17T14:43:06.687Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -9744,6 +9744,19 @@
       "last_pushed_at": "2026-12-17T14:13:04.534Z",
       "language": "python",
       "lines": 61
+    },
+    "problem:2931": {
+      "kind": "problem",
+      "id": "2931",
+      "title": "One TD3 Update on a Linear Action Head: Clipped Target Noise, the Smaller of Two Critics and a Delayed Actor",
+      "difficulty": "hard",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/2931",
+      "path": "problems/2931-one-td3-update-on-a-linear-action-head-clipped-target-noise-the-smaller-of-two-critics-and-a-delayed-actor",
+      "first_solved_at": "2026-12-17T14:43:05.193Z",
+      "last_pushed_at": "2026-12-17T14:43:05.193Z",
+      "language": "python",
+      "lines": 121
     }
   }
 }
