@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:09:26.996Z",
+  "generated_at": "2026-12-17T14:11:27.553Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -9718,6 +9718,19 @@
       "last_pushed_at": "2026-12-17T14:09:25.928Z",
       "language": "python",
       "lines": 84
+    },
+    "problem:2926": {
+      "kind": "problem",
+      "id": "2926",
+      "title": "The Unvision Reconstruction Loss: 25 MSE Plus 10 Perceptual Distance, Averaged Over Two Camera Views",
+      "difficulty": "medium",
+      "category": "Computer Vision",
+      "url": "https://www.deep-ml.com/problems/2926",
+      "path": "problems/2926-the-unvision-reconstruction-loss-25-mse-plus-10-perceptual-distance-averaged-over-two-camera-views",
+      "first_solved_at": "2026-12-17T14:11:26.528Z",
+      "last_pushed_at": "2026-12-17T14:11:26.528Z",
+      "language": "python",
+      "lines": 111
     }
   }
 }
