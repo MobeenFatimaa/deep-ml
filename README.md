@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**757** solved · 736 problems · 5 labs · 16 math · 0 intuition
+**758** solved · 737 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -51,6 +51,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Calculate Unigram Probability from Corpus](https://www.deep-ml.com/problems/129) | easy | 2026-09-29 | [solution](problems/0129-calculate-unigram-probability-from-corpus) |
 | [Calculate Vocabulary Size from Token List](https://www.deep-ml.com/problems/953) | easy | 2026-11-29 | [solution](problems/0953-calculate-vocabulary-size-from-token-list) |
 | [Ceiling Analysis of an ML Pipeline: Which Component to Fix First](https://www.deep-ml.com/problems/2873) | easy | 2026-12-10 | [solution](problems/2873-ceiling-analysis-of-an-ml-pipeline-which-component-to-fix-first) |
+| [Check Linear Independence of Vectors](https://www.deep-ml.com/problems/331) | easy | 2026-12-18 | [solution](problems/0331-check-linear-independence-of-vectors) |
 | [Coefficient of Variation per Group with Small-Sample Correction](https://www.deep-ml.com/problems/2236) | easy | 2026-12-03 | [solution](problems/2236-coefficient-of-variation-per-group-with-small-sample-correction) |
 | [Collective Operations on a List of Ranks: Broadcast, Reduce, Gather, Scatter and a Barrier](https://www.deep-ml.com/problems/2882) | easy | 2026-12-10 | [solution](problems/2882-collective-operations-on-a-list-of-ranks-broadcast-reduce-gather-scatter-and-a-barrier) |
 | [Compute a Gradient with PyTorch Autograd](https://www.deep-ml.com/problems/884) | easy | 2026-09-15 | [solution](problems/0884-compute-a-gradient-with-pytorch-autograd) |
