@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T09:23:43.143Z",
+  "generated_at": "2026-12-18T09:24:27.665Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -9874,6 +9874,19 @@
       "last_pushed_at": "2026-12-18T09:23:43.406Z",
       "language": "python",
       "lines": 75
+    },
+    "problem:337": {
+      "kind": "problem",
+      "id": "337",
+      "title": "Maximum Likelihood Estimation for Gaussian Distribution",
+      "difficulty": "medium",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/337",
+      "path": "problems/0337-maximum-likelihood-estimation-for-gaussian-distribution",
+      "first_solved_at": "2026-12-18T09:24:27.540Z",
+      "last_pushed_at": "2026-12-18T09:24:27.540Z",
+      "language": "python",
+      "lines": 14
     }
   }
 }
