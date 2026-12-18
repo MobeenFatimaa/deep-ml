@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T09:26:02.002Z",
+  "generated_at": "2026-12-18T09:26:49.123Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -9913,6 +9913,19 @@
       "last_pushed_at": "2026-12-18T09:26:02.260Z",
       "language": "python",
       "lines": 30
+    },
+    "problem:340": {
+      "kind": "problem",
+      "id": "340",
+      "title": "Exponential Distribution PDF and CDF",
+      "difficulty": "easy",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/340",
+      "path": "problems/0340-exponential-distribution-pdf-and-cdf",
+      "first_solved_at": "2026-12-18T09:26:49.082Z",
+      "last_pushed_at": "2026-12-18T09:26:49.082Z",
+      "language": "python",
+      "lines": 34
     }
   }
 }
