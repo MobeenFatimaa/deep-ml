@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T09:17:36.939Z",
+  "generated_at": "2026-12-18T09:18:21.661Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -9822,6 +9822,19 @@
       "last_pushed_at": "2026-12-18T09:17:36.804Z",
       "language": "python",
       "lines": 20
+    },
+    "problem:332": {
+      "kind": "problem",
+      "id": "332",
+      "title": "Check if Matrix is Positive Definite",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/332",
+      "path": "problems/0332-check-if-matrix-is-positive-definite",
+      "first_solved_at": "2026-12-18T09:18:21.705Z",
+      "last_pushed_at": "2026-12-18T09:18:21.705Z",
+      "language": "python",
+      "lines": 28
     }
   }
 }
