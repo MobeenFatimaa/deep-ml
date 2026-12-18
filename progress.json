@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T09:26:49.123Z",
+  "generated_at": "2026-12-18T09:28:14.281Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -9926,6 +9926,19 @@
       "last_pushed_at": "2026-12-18T09:26:49.082Z",
       "language": "python",
       "lines": 34
+    },
+    "problem:341": {
+      "kind": "problem",
+      "id": "341",
+      "title": "Gaussian Mixture Model with EM Algorithm",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/341",
+      "path": "problems/0341-gaussian-mixture-model-with-em-algorithm",
+      "first_solved_at": "2026-12-18T09:28:14.415Z",
+      "last_pushed_at": "2026-12-18T09:28:14.415Z",
+      "language": "python",
+      "lines": 66
     }
   }
 }
