@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T09:21:19.525Z",
+  "generated_at": "2026-12-18T09:23:43.143Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -9861,6 +9861,19 @@
       "last_pushed_at": "2026-12-18T09:21:19.634Z",
       "language": "python",
       "lines": 35
+    },
+    "problem:335": {
+      "kind": "problem",
+      "id": "335",
+      "title": "Train a Paris-Style Decentralized Expert Model",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/335",
+      "path": "problems/0335-train-a-paris-style-decentralized-expert-model",
+      "first_solved_at": "2026-12-18T09:23:43.406Z",
+      "last_pushed_at": "2026-12-18T09:23:43.406Z",
+      "language": "python",
+      "lines": 75
     }
   }
 }
