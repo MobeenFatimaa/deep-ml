@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T09:24:27.665Z",
+  "generated_at": "2026-12-18T09:25:16.049Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -9887,6 +9887,19 @@
       "last_pushed_at": "2026-12-18T09:24:27.540Z",
       "language": "python",
       "lines": 14
+    },
+    "problem:338": {
+      "kind": "problem",
+      "id": "338",
+      "title": "Maximum A Posteriori (MAP) Estimation for Bernoulli Parameter",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/338",
+      "path": "problems/0338-maximum-a-posteriori-map-estimation-for-bernoulli-parameter",
+      "first_solved_at": "2026-12-18T09:25:16.299Z",
+      "last_pushed_at": "2026-12-18T09:25:16.299Z",
+      "language": "python",
+      "lines": 26
     }
   }
 }
