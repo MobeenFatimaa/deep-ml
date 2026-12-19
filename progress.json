@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T09:29:54.964Z",
+  "generated_at": "2026-12-19T11:20:13.544Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -9952,6 +9952,19 @@
       "last_pushed_at": "2026-12-18T09:29:55.192Z",
       "language": "python",
       "lines": 31
+    },
+    "problem:345": {
+      "kind": "problem",
+      "id": "345",
+      "title": "Implement Out-of-Bag Score Calculation",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/345",
+      "path": "problems/0345-implement-out-of-bag-score-calculation",
+      "first_solved_at": "2026-12-19T11:20:12.058Z",
+      "last_pushed_at": "2026-12-19T11:20:12.058Z",
+      "language": "python",
+      "lines": 49
     }
   }
 }
