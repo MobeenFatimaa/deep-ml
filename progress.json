@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:31:08.996Z",
+  "generated_at": "2026-12-19T11:35:01.127Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10017,6 +10017,19 @@
       "last_pushed_at": "2026-12-19T11:31:07.827Z",
       "language": "python",
       "lines": 41
+    },
+    "problem:352": {
+      "kind": "problem",
+      "id": "352",
+      "title": "Implement t-SNE Gradient Calculation",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/352",
+      "path": "problems/0352-implement-t-sne-gradient-calculation",
+      "first_solved_at": "2026-12-19T11:34:59.621Z",
+      "last_pushed_at": "2026-12-19T11:34:59.621Z",
+      "language": "python",
+      "lines": 34
     }
   }
 }
