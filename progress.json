@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:20:13.544Z",
+  "generated_at": "2026-12-19T11:25:29.128Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -9965,6 +9965,19 @@
       "last_pushed_at": "2026-12-19T11:20:12.058Z",
       "language": "python",
       "lines": 49
+    },
+    "problem:359": {
+      "kind": "problem",
+      "id": "359",
+      "title": "Distance Correlation for Measuring Metadata Dependence",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/359",
+      "path": "problems/0359-distance-correlation-for-measuring-metadata-dependence",
+      "first_solved_at": "2026-12-19T11:25:27.772Z",
+      "last_pushed_at": "2026-12-19T11:25:27.772Z",
+      "language": "python",
+      "lines": 55
     }
   }
 }
