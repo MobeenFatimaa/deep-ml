@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T12:00:02.535Z",
+  "generated_at": "2026-12-19T12:08:00.367Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10056,6 +10056,19 @@
       "last_pushed_at": "2026-12-19T12:00:00.565Z",
       "language": "python",
       "lines": 51
+    },
+    "problem:363": {
+      "kind": "problem",
+      "id": "363",
+      "title": "Implement Mini-Batch K-Means",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/363",
+      "path": "problems/0363-implement-mini-batch-k-means",
+      "first_solved_at": "2026-12-19T12:07:59.088Z",
+      "last_pushed_at": "2026-12-19T12:07:59.088Z",
+      "language": "python",
+      "lines": 48
     }
   }
 }
