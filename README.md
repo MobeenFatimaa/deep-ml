@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**774** solved · 753 problems · 5 labs · 16 math · 0 intuition
+**775** solved · 754 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -417,6 +417,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Random Sample Greedy Search](https://www.deep-ml.com/problems/638) | medium | 2026-11-19 | [solution](problems/0638-random-sample-greedy-search) |
 | [Random Walk: TD vs Monte Carlo](https://www.deep-ml.com/problems/514) | medium | 2026-10-21 | [solution](problems/0514-random-walk-td-vs-monte-carlo) |
 | [Re-Quantize Under a New Block Scale: Stochastic Rounding on the Non-Uniform FP4 Grid](https://www.deep-ml.com/problems/2911) | medium | 2026-12-14 | [solution](problems/2911-re-quantize-under-a-new-block-scale-stochastic-rounding-on-the-non-uniform-fp4-grid) |
+| [Reconstruction Error from PCA](https://www.deep-ml.com/problems/353) | medium | 2026-12-19 | [solution](problems/0353-reconstruction-error-from-pca) |
 | [Reshape Data with pivot_table and melt](https://www.deep-ml.com/problems/1132) | medium | 2026-09-28 | [solution](problems/1132-reshape-data-with-pivot-table-and-melt) |
 | [Resource Dilation Factor for Scheduling](https://www.deep-ml.com/problems/623) | medium | 2026-10-04 | [solution](problems/0623-resource-dilation-factor-for-scheduling) |
 | [Robot Simulation on an Infinite Grid with Obstacles](https://www.deep-ml.com/problems/1142) | medium | 2026-09-24 | [solution](problems/1142-robot-simulation-on-an-infinite-grid-with-obstacles) |
