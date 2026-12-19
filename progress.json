@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:27:37.267Z",
+  "generated_at": "2026-12-19T11:29:50.073Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -9991,6 +9991,19 @@
       "last_pushed_at": "2026-12-19T11:27:36.054Z",
       "language": "python",
       "lines": 57
+    },
+    "problem:348": {
+      "kind": "problem",
+      "id": "348",
+      "title": "Domain Expert Model Fusion",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/348",
+      "path": "problems/0348-domain-expert-model-fusion",
+      "first_solved_at": "2026-12-19T11:29:48.653Z",
+      "last_pushed_at": "2026-12-19T11:29:48.653Z",
+      "language": "python",
+      "lines": 44
     }
   }
 }

@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**771** solved · 750 problems · 5 labs · 16 math · 0 intuition
+**772** solved · 751 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -253,6 +253,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Distance Correlation for Measuring Metadata Dependence](https://www.deep-ml.com/problems/359) | medium | 2026-12-19 | [solution](problems/0359-distance-correlation-for-measuring-metadata-dependence) |
 | [Distillation With a Pull Back to the Start: Gradient Steps on a Distillation Loss Plus the Squared Weight Change](https://www.deep-ml.com/problems/2932) | medium | 2026-12-17 | [solution](problems/2932-distillation-with-a-pull-back-to-the-start-gradient-steps-on-a-distillation-loss-plus-the-squared-weight-change) |
 | [Divide Dataset Based on Feature Threshold](https://www.deep-ml.com/problems/31) | medium | 2026-10-08 | [solution](problems/0031-divide-dataset-based-on-feature-threshold) |
+| [Domain Expert Model Fusion](https://www.deep-ml.com/problems/348) | medium | 2026-12-19 | [solution](problems/0348-domain-expert-model-fusion) |
 | [Dr. GRPO: Complete Objective Function](https://www.deep-ml.com/problems/210) | medium | 2026-11-14 | [solution](problems/0210-dr-grpo-complete-objective-function) |
 | [Dropout Layer](https://www.deep-ml.com/problems/151) | medium | 2026-11-01 | [solution](problems/0151-dropout-layer) |
 | [Efficiently Find Duplicates in a Large Dataset](https://www.deep-ml.com/problems/1089) | medium | 2026-09-26 | [solution](problems/1089-efficiently-find-duplicates-in-a-large-dataset) |
