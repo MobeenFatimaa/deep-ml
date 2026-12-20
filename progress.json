@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T12:08:00.367Z",
+  "generated_at": "2026-12-20T17:13:55.915Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10069,6 +10069,19 @@
       "last_pushed_at": "2026-12-19T12:07:59.088Z",
       "language": "python",
       "lines": 48
+    },
+    "problem:2929": {
+      "kind": "problem",
+      "id": "2929",
+      "title": "The Post-Training Reward of openpilot 1.0: Score Each Step Against the Forecast Made 0.6 s Earlier",
+      "difficulty": "easy",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/2929",
+      "path": "problems/2929-the-post-training-reward-of-openpilot-1-0-score-each-step-against-the-forecast-made-0-6-s-earlier",
+      "first_solved_at": "2026-12-20T17:13:55.623Z",
+      "last_pushed_at": "2026-12-20T17:13:55.623Z",
+      "language": "python",
+      "lines": 56
     }
   }
 }
