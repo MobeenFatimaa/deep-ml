@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**779** solved · 758 problems · 5 labs · 16 math · 0 intuition
+**780** solved · 759 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -12,6 +12,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [A Block of Patches from a Scale and an Aspect Ratio: Size, Placement and Patch Indices](https://www.deep-ml.com/problems/2913) | easy | 2026-12-20 | [solution](problems/2913-a-block-of-patches-from-a-scale-and-an-aspect-ratio-size-placement-and-patch-indices) |
 | [Adagrad Optimizer](https://www.deep-ml.com/problems/145) | easy | 2026-12-11 | [solution](problems/0145-adagrad-optimizer) |
 | [Adamax Optimizer](https://www.deep-ml.com/problems/148) | easy | 2026-12-11 | [solution](problems/0148-adamax-optimizer) |
 | [Add a Bias Vector to a Batch via Broadcasting](https://www.deep-ml.com/problems/882) | easy | 2026-09-15 | [solution](problems/0882-add-a-bias-vector-to-a-batch-via-broadcasting) |

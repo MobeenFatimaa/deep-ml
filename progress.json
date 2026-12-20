@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:15:15.161Z",
+  "generated_at": "2026-12-20T17:16:03.493Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10095,6 +10095,19 @@
       "last_pushed_at": "2026-12-20T17:15:14.932Z",
       "language": "python",
       "lines": 73
+    },
+    "problem:2913": {
+      "kind": "problem",
+      "id": "2913",
+      "title": "A Block of Patches from a Scale and an Aspect Ratio: Size, Placement and Patch Indices",
+      "difficulty": "easy",
+      "category": "Computer Vision",
+      "url": "https://www.deep-ml.com/problems/2913",
+      "path": "problems/2913-a-block-of-patches-from-a-scale-and-an-aspect-ratio-size-placement-and-patch-indices",
+      "first_solved_at": "2026-12-20T17:16:03.090Z",
+      "last_pushed_at": "2026-12-20T17:16:03.090Z",
+      "language": "python",
+      "lines": 49
     }
   }
 }
