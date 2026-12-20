@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:18:35.847Z",
+  "generated_at": "2026-12-20T17:19:27.651Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10147,6 +10147,19 @@
       "last_pushed_at": "2026-12-20T17:18:35.458Z",
       "language": "python",
       "lines": 107
+    },
+    "problem:2916": {
+      "kind": "problem",
+      "id": "2916",
+      "title": "I-JEPA Targets: Mask the Output of the Target Encoder, Not Its Input",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2916",
+      "path": "problems/2916-i-jepa-targets-mask-the-output-of-the-target-encoder-not-its-input",
+      "first_solved_at": "2026-12-20T17:19:27.284Z",
+      "last_pushed_at": "2026-12-20T17:19:27.284Z",
+      "language": "python",
+      "lines": 85
     }
   }
 }

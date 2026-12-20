@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**783** solved · 762 problems · 5 labs · 16 math · 0 intuition
+**784** solved · 763 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -299,6 +299,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Heavy-Ball Momentum on a Quadratic: Iteration Matrix, Optimal Step and Momentum, and Rate](https://www.deep-ml.com/problems/2860) | medium | 2026-12-04 | [solution](problems/2860-heavy-ball-momentum-on-a-quadratic-iteration-matrix-optimal-step-and-momentum-and-rate) |
 | [HRM's Adaptive Computation Time: the Halt and Continue Losses](https://www.deep-ml.com/problems/2806) | medium | 2026-12-01 | [solution](problems/2806-hrm-s-adaptive-computation-time-the-halt-and-continue-losses) |
 | [Hypergeometric Distribution PMF](https://www.deep-ml.com/problems/245) | medium | 2026-12-02 | [solution](problems/0245-hypergeometric-distribution-pmf) |
+| [I-JEPA Targets: Mask the Output of the Target Encoder, Not Its Input](https://www.deep-ml.com/problems/2916) | medium | 2026-12-20 | [solution](problems/2916-i-jepa-targets-mask-the-output-of-the-target-encoder-not-its-input) |
 | [Identity Preference Optimization (IPO) Loss](https://www.deep-ml.com/problems/1262) | medium | 2026-11-20 | [solution](problems/1262-identity-preference-optimization-ipo-loss) |
 | [Implement Adam Optimization Algorithm](https://www.deep-ml.com/problems/49) | medium | 2026-10-05 | [solution](problems/0049-implement-adam-optimization-algorithm) |
 | [Implement AdamW Optimizer Step](https://www.deep-ml.com/problems/169) | medium | 2026-11-10 | [solution](problems/0169-implement-adamw-optimizer-step) |
