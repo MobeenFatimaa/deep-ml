@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:16:03.493Z",
+  "generated_at": "2026-12-20T17:16:47.839Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10108,6 +10108,19 @@
       "last_pushed_at": "2026-12-20T17:16:03.090Z",
       "language": "python",
       "lines": 49
+    },
+    "problem:2922": {
+      "kind": "problem",
+      "id": "2922",
+      "title": "From Plan to Action: Lateral and Longitudinal Acceleration Commands at Two Lookahead Times",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2922",
+      "path": "problems/2922-from-plan-to-action-lateral-and-longitudinal-acceleration-commands-at-two-lookahead-times",
+      "first_solved_at": "2026-12-20T17:16:47.651Z",
+      "last_pushed_at": "2026-12-20T17:16:47.651Z",
+      "language": "python",
+      "lines": 82
     }
   }
 }
