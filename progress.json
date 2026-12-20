@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:17:39.311Z",
+  "generated_at": "2026-12-20T17:18:35.847Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10134,6 +10134,19 @@
       "last_pushed_at": "2026-12-20T17:17:38.949Z",
       "language": "python",
       "lines": 93
+    },
+    "problem:2915": {
+      "kind": "problem",
+      "id": "2915",
+      "title": "Rasterized, Block and Random Masking: Three Baselines of the I-JEPA Masking Ablation",
+      "difficulty": "medium",
+      "category": "Computer Vision",
+      "url": "https://www.deep-ml.com/problems/2915",
+      "path": "problems/2915-rasterized-block-and-random-masking-three-baselines-of-the-i-jepa-masking-ablation",
+      "first_solved_at": "2026-12-20T17:18:35.458Z",
+      "last_pushed_at": "2026-12-20T17:18:35.458Z",
+      "language": "python",
+      "lines": 107
     }
   }
 }

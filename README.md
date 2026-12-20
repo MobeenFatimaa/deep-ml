@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**782** solved · 761 problems · 5 labs · 16 math · 0 intuition
+**783** solved · 762 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -423,6 +423,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Random Pick with Weight (Prefix Sum + Binary Search)](https://www.deep-ml.com/problems/1165) | medium | 2026-10-11 | [solution](problems/1165-random-pick-with-weight-prefix-sum-binary-search) |
 | [Random Sample Greedy Search](https://www.deep-ml.com/problems/638) | medium | 2026-11-19 | [solution](problems/0638-random-sample-greedy-search) |
 | [Random Walk: TD vs Monte Carlo](https://www.deep-ml.com/problems/514) | medium | 2026-10-21 | [solution](problems/0514-random-walk-td-vs-monte-carlo) |
+| [Rasterized, Block and Random Masking: Three Baselines of the I-JEPA Masking Ablation](https://www.deep-ml.com/problems/2915) | medium | 2026-12-20 | [solution](problems/2915-rasterized-block-and-random-masking-three-baselines-of-the-i-jepa-masking-ablation) |
 | [Re-Quantize Under a New Block Scale: Stochastic Rounding on the Non-Uniform FP4 Grid](https://www.deep-ml.com/problems/2911) | medium | 2026-12-14 | [solution](problems/2911-re-quantize-under-a-new-block-scale-stochastic-rounding-on-the-non-uniform-fp4-grid) |
 | [Reconstruction Error from PCA](https://www.deep-ml.com/problems/353) | medium | 2026-12-19 | [solution](problems/0353-reconstruction-error-from-pca) |
 | [Reshape Data with pivot_table and melt](https://www.deep-ml.com/problems/1132) | medium | 2026-09-28 | [solution](problems/1132-reshape-data-with-pivot-table-and-melt) |
