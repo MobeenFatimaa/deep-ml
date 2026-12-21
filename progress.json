@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T14:32:33.957Z",
+  "generated_at": "2026-12-21T14:33:18.488Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10173,6 +10173,19 @@
       "last_pushed_at": "2026-12-21T14:32:33.518Z",
       "language": "python",
       "lines": 71
+    },
+    "problem:2918": {
+      "kind": "problem",
+      "id": "2918",
+      "title": "The I-JEPA Loss: Squared L2 Distance Summed over Patches, Averaged over Target Blocks",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2918",
+      "path": "problems/2918-the-i-jepa-loss-squared-l2-distance-summed-over-patches-averaged-over-target-blocks",
+      "first_solved_at": "2026-12-21T14:33:18.362Z",
+      "last_pushed_at": "2026-12-21T14:33:18.362Z",
+      "language": "python",
+      "lines": 61
     }
   }
 }
