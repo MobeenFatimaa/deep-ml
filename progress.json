@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:19:27.651Z",
+  "generated_at": "2026-12-21T14:32:33.957Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10160,6 +10160,19 @@
       "last_pushed_at": "2026-12-20T17:19:27.284Z",
       "language": "python",
       "lines": 85
+    },
+    "problem:2917": {
+      "kind": "problem",
+      "id": "2917",
+      "title": "The I-JEPA Predictor: Context Tokens In, Positional Mask Tokens In, One Pass per Target Block",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2917",
+      "path": "problems/2917-the-i-jepa-predictor-context-tokens-in-positional-mask-tokens-in-one-pass-per-target-block",
+      "first_solved_at": "2026-12-21T14:32:33.518Z",
+      "last_pushed_at": "2026-12-21T14:32:33.518Z",
+      "language": "python",
+      "lines": 71
     }
   }
 }

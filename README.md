@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**784** solved · 763 problems · 5 labs · 16 math · 0 intuition
+**785** solved · 764 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -448,6 +448,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Taylor Polynomials Around Any Point and the Radius of Convergence of ln(x)](https://www.deep-ml.com/problems/2856) | medium | 2026-12-04 | [solution](problems/2856-taylor-polynomials-around-any-point-and-the-radius-of-convergence-of-ln-x) |
 | [Temperature Decay Scheduler](https://www.deep-ml.com/problems/231) | medium | 2026-11-30 | [solution](problems/0231-temperature-decay-scheduler) |
 | [The GRPO Objective: Clipped Ratios, a Group of Outputs and the KL Term in the Loss](https://www.deep-ml.com/problems/2813) | medium | 2026-12-01 | [solution](problems/2813-the-grpo-objective-clipped-ratios-a-group-of-outputs-and-the-kl-term-in-the-loss) |
+| [The I-JEPA Predictor: Context Tokens In, Positional Mask Tokens In, One Pass per Target Block](https://www.deep-ml.com/problems/2917) | medium | 2026-12-21 | [solution](problems/2917-the-i-jepa-predictor-context-tokens-in-positional-mask-tokens-in-one-pass-per-target-block) |
 | [The InfoNCE Critic Loss of Contrastive RL](https://www.deep-ml.com/problems/2776) | medium | 2026-12-05 | [solution](problems/2776-the-infonce-critic-loss-of-contrastive-rl) |
 | [The Pattern Weaver's Code](https://www.deep-ml.com/problems/89) | medium | 2026-10-05 | [solution](problems/0089-the-pattern-weaver-s-code) |
 | [The PPO-ptx Objective: Per-Token KL Penalty, Reward on the Last Token, and the Pretraining Term](https://www.deep-ml.com/problems/2655) | medium | 2026-11-30 | [solution](problems/2655-the-ppo-ptx-objective-per-token-kl-penalty-reward-on-the-last-token-and-the-pretraining-term) |
