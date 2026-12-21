@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**788** solved · 767 problems · 5 labs · 16 math · 0 intuition
+**789** solved · 768 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -370,6 +370,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Lagrange Multipliers for Constrained Quadratic Optimization](https://www.deep-ml.com/problems/314) | medium | 2026-12-15 | [solution](problems/0314-lagrange-multipliers-for-constrained-quadratic-optimization) |
 | [Lazy Teacher Logit Reconstruction from Cached Hidden States](https://www.deep-ml.com/problems/746) | medium | 2026-09-30 | [solution](problems/0746-lazy-teacher-logit-reconstruction-from-cached-hidden-states) |
 | [LCM-Aligned Heterogeneous KV Cache Block Layout](https://www.deep-ml.com/problems/752) | medium | 2026-09-30 | [solution](problems/0752-lcm-aligned-heterogeneous-kv-cache-block-layout) |
+| [Linear Evaluation Without a [cls] Token: Average-Pooled Patches, Last Layer or Last Four, Two Heads](https://www.deep-ml.com/problems/2921) | medium | 2026-12-21 | [solution](problems/2921-linear-evaluation-without-a-cls-token-average-pooled-patches-last-layer-or-last-four-two-heads) |
 | [Linear Regression - Power Grid Optimization](https://www.deep-ml.com/problems/92) | medium | 2026-10-04 | [solution](problems/0092-linear-regression-power-grid-optimization) |
 | [Log-Probability Ratio for Token Sequences](https://www.deep-ml.com/problems/489) | medium | 2026-11-02 | [solution](problems/0489-log-probability-ratio-for-token-sequences) |
 | [Loop the Middle of a Layer Stack: Prelude Once, Shared-Weight Middle Passes, Coda Once](https://www.deep-ml.com/problems/2900) | medium | 2026-12-14 | [solution](problems/2900-loop-the-middle-of-a-layer-stack-prelude-once-shared-weight-middle-passes-coda-once) |
