@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T14:36:43.510Z",
+  "generated_at": "2026-12-21T14:37:40.640Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10225,6 +10225,19 @@
       "last_pushed_at": "2026-12-21T14:36:43.423Z",
       "language": "python",
       "lines": 63
+    },
+    "problem:2923": {
+      "kind": "problem",
+      "id": "2923",
+      "title": "33 Plan Times over 10 Seconds, Finer Near the Present: Build the Grid and Measure Where It Is Accurate",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2923",
+      "path": "problems/2923-33-plan-times-over-10-seconds-finer-near-the-present-build-the-grid-and-measure-where-it-is-accurate",
+      "first_solved_at": "2026-12-21T14:37:40.297Z",
+      "last_pushed_at": "2026-12-21T14:37:40.297Z",
+      "language": "python",
+      "lines": 66
     }
   }
 }
