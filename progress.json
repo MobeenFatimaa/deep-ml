@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T14:33:18.488Z",
+  "generated_at": "2026-12-21T14:34:18.759Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10186,6 +10186,19 @@
       "last_pushed_at": "2026-12-21T14:33:18.362Z",
       "language": "python",
       "lines": 61
+    },
+    "problem:2919": {
+      "kind": "problem",
+      "id": "2919",
+      "title": "I-JEPA's Target Encoder: An EMA of the Context Encoder with Momentum Rising from 0.996 to 1.0",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2919",
+      "path": "problems/2919-i-jepa-s-target-encoder-an-ema-of-the-context-encoder-with-momentum-rising-from-0-996-to-1-0",
+      "first_solved_at": "2026-12-21T14:34:18.379Z",
+      "last_pushed_at": "2026-12-21T14:34:18.379Z",
+      "language": "python",
+      "lines": 51
     }
   }
 }

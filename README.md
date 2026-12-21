@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**786** solved · 765 problems · 5 labs · 16 math · 0 intuition
+**787** solved · 766 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -88,6 +88,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Grayscale Image Contrast Calculator](https://www.deep-ml.com/problems/82) | easy | 2026-10-06 | [solution](problems/0082-grayscale-image-contrast-calculator) |
 | [Hamming Distance for Kanerva Coding](https://www.deep-ml.com/problems/647) | easy | 2026-09-24 | [solution](problems/0647-hamming-distance-for-kanerva-coding) |
 | [Handle Missing Data in pandas (dropna/fillna)](https://www.deep-ml.com/problems/1128) | easy | 2026-09-28 | [solution](problems/1128-handle-missing-data-in-pandas-dropna-fillna) |
+| [I-JEPA's Target Encoder: An EMA of the Context Encoder with Momentum Rising from 0.996 to 1.0](https://www.deep-ml.com/problems/2919) | easy | 2026-12-21 | [solution](problems/2919-i-jepa-s-target-encoder-an-ema-of-the-context-encoder-with-momentum-rising-from-0-996-to-1-0) |
 | [Implement 2D Average Pooling](https://www.deep-ml.com/problems/265) | easy | 2026-12-08 | [solution](problems/0265-implement-2d-average-pooling) |
 | [Implement a Linear Layer Forward Pass with Matrix Multiplication](https://www.deep-ml.com/problems/883) | easy | 2026-09-15 | [solution](problems/0883-implement-a-linear-layer-forward-pass-with-matrix-multiplication) |
 | [Implement a Simple Residual Block with Shortcut Connection](https://www.deep-ml.com/problems/113) | easy | 2026-11-13 | [solution](problems/0113-implement-a-simple-residual-block-with-shortcut-connection) |
