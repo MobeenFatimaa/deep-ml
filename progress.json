@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T14:34:18.759Z",
+  "generated_at": "2026-12-21T14:35:54.736Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10199,6 +10199,19 @@
       "last_pushed_at": "2026-12-21T14:34:18.379Z",
       "language": "python",
       "lines": 51
+    },
+    "problem:2920": {
+      "kind": "problem",
+      "id": "2920",
+      "title": "One I-JEPA Training Step on a Small Linear Model: Hand-Written Gradients and the EMA Target Encoder",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2920",
+      "path": "problems/2920-one-i-jepa-training-step-on-a-small-linear-model-hand-written-gradients-and-the-ema-target-encoder",
+      "first_solved_at": "2026-12-21T14:35:54.411Z",
+      "last_pushed_at": "2026-12-21T14:35:54.411Z",
+      "language": "python",
+      "lines": 111
     }
   }
 }

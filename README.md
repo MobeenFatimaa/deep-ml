@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**787** solved · 766 problems · 5 labs · 16 math · 0 intuition
+**788** solved · 767 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -656,6 +656,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Off-Policy n-Step TD Prediction with Importance Sampling](https://www.deep-ml.com/problems/549) | hard | 2026-09-12 | [solution](problems/0549-off-policy-n-step-td-prediction-with-importance-sampling) |
 | [Off-Policy TD(lambda) with Importance-Weighted Eligibility Traces](https://www.deep-ml.com/problems/580) | hard | 2026-10-25 | [solution](problems/0580-off-policy-td-lambda-with-importance-weighted-eligibility-traces) |
 | [One AEVB Step: Gradients Through the Sample, the N/M Estimator and Adagrad](https://www.deep-ml.com/problems/2581) | hard | 2026-11-28 | [solution](problems/2581-one-aevb-step-gradients-through-the-sample-the-n-m-estimator-and-adagrad) |
+| [One I-JEPA Training Step on a Small Linear Model: Hand-Written Gradients and the EMA Target Encoder](https://www.deep-ml.com/problems/2920) | hard | 2026-12-21 | [solution](problems/2920-one-i-jepa-training-step-on-a-small-linear-model-hand-written-gradients-and-the-ema-target-encoder) |
 | [One TD3 Update on a Linear Action Head: Clipped Target Noise, the Smaller of Two Critics and a Delayed Actor](https://www.deep-ml.com/problems/2931) | hard | 2026-12-17 | [solution](problems/2931-one-td3-update-on-a-linear-action-head-clipped-target-noise-the-smaller-of-two-critics-and-a-delayed-actor) |
 | [Online Softmax](https://www.deep-ml.com/problems/1320) | hard | 2026-12-09 | [solution](problems/1320-online-softmax) |
 | [Overlapping Look-Back KV Compression](https://www.deep-ml.com/problems/760) | hard | 2026-10-22 | [solution](problems/0760-overlapping-look-back-kv-compression) |
