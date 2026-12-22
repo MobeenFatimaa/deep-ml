@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T07:44:31.200Z",
+  "generated_at": "2026-12-22T07:45:18.502Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10277,6 +10277,19 @@
       "last_pushed_at": "2026-12-22T07:44:31.590Z",
       "language": "python",
       "lines": 81
+    },
+    "problem:2908": {
+      "kind": "problem",
+      "id": "2908",
+      "title": "N-Hop Lookup on a Looped Stack: Serial Depth Sets the Longest Chain",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2908",
+      "path": "problems/2908-n-hop-lookup-on-a-looped-stack-serial-depth-sets-the-longest-chain",
+      "first_solved_at": "2026-12-22T07:45:19.425Z",
+      "last_pushed_at": "2026-12-22T07:45:19.425Z",
+      "language": "python",
+      "lines": 100
     }
   }
 }
