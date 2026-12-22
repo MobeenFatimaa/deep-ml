@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**792** solved · 771 problems · 5 labs · 16 math · 0 intuition
+**793** solved · 772 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -441,6 +441,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [SAE Scaling Laws: Compute-Optimal Features and Steps](https://www.deep-ml.com/problems/2829) | medium | 2026-12-04 | [solution](problems/2829-sae-scaling-laws-compute-optimal-features-and-steps) |
 | [Sampling a World Model Frame by Frame: 30 Euler Steps with Classifier-Free Guidance at Scale 2](https://www.deep-ml.com/problems/2928) | medium | 2026-12-17 | [solution](problems/2928-sampling-a-world-model-frame-by-frame-30-euler-steps-with-classifier-free-guidance-at-scale-2) |
 | [Sampling-Bias Correction for In-Batch Negatives: Streaming Item Frequencies and the logQ Correction](https://www.deep-ml.com/problems/1607) | medium | 2026-10-17 | [solution](problems/1607-sampling-bias-correction-for-in-batch-negatives-streaming-item-frequencies-and-the-logq-correction) |
+| [Scale Groups Under a Transpose: 1 x b Rows, b x 1 Columns and b x b Tiles in Block-Scaled FP4](https://www.deep-ml.com/problems/2907) | medium | 2026-12-22 | [solution](problems/2907-scale-groups-under-a-transpose-1-x-b-rows-b-x-1-columns-and-b-x-b-tiles-in-block-scaled-fp4) |
 | [SGD with Momentum Step](https://www.deep-ml.com/problems/1235) | medium | 2026-10-01 | [solution](problems/1235-sgd-with-momentum-step) |
 | [Silhouette Score for Clustering Evaluation](https://www.deep-ml.com/problems/254) | medium | 2026-12-05 | [solution](problems/0254-silhouette-score-for-clustering-evaluation) |
 | [Simple Convolutional 2D Layer](https://www.deep-ml.com/problems/41) | medium | 2026-10-08 | [solution](problems/0041-simple-convolutional-2d-layer) |
