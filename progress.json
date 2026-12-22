@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T07:48:44.382Z",
+  "generated_at": "2026-12-22T07:49:25.848Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10342,6 +10342,19 @@
       "last_pushed_at": "2026-12-22T07:48:44.755Z",
       "language": "python",
       "lines": 135
+    },
+    "problem:2885": {
+      "kind": "problem",
+      "id": "2885",
+      "title": "Activation Recomputation: Memory Kept, FLOPs Repeated, and MFU Against HFU",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2885",
+      "path": "problems/2885-activation-recomputation-memory-kept-flops-repeated-and-mfu-against-hfu",
+      "first_solved_at": "2026-12-22T07:49:26.502Z",
+      "last_pushed_at": "2026-12-22T07:49:26.502Z",
+      "language": "python",
+      "lines": 84
     }
   }
 }

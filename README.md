@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**798** solved · 777 problems · 5 labs · 16 math · 0 intuition
+**799** solved · 778 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -185,6 +185,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [2D Translation Matrix Implementation](https://www.deep-ml.com/problems/55) | medium | 2026-10-16 | [solution](problems/0055-2d-translation-matrix-implementation) |
 | [33 Plan Times over 10 Seconds, Finer Near the Present: Build the Grid and Measure Where It Is Accurate](https://www.deep-ml.com/problems/2923) | medium | 2026-12-21 | [solution](problems/2923-33-plan-times-over-10-seconds-finer-near-the-present-build-the-grid-and-measure-where-it-is-accurate) |
 | [Ablation: Pixel vs. Token Input for Latent Action Model](https://www.deep-ml.com/problems/719) | medium | 2026-10-12 | [solution](problems/0719-ablation-pixel-vs-token-input-for-latent-action-model) |
+| [Activation Recomputation: Memory Kept, FLOPs Repeated, and MFU Against HFU](https://www.deep-ml.com/problems/2885) | medium | 2026-12-22 | [solution](problems/2885-activation-recomputation-memory-kept-flops-repeated-and-mfu-against-hfu) |
 | [Adadelta Optimizer](https://www.deep-ml.com/problems/149) | medium | 2026-11-01 | [solution](problems/0149-adadelta-optimizer) |
 | [Adam Optimizer](https://www.deep-ml.com/problems/87) | medium | 2026-11-10 | [solution](problems/0087-adam-optimizer) |
 | [Algebraic Simplification with Canonical Forms](https://www.deep-ml.com/problems/1511) | medium | 2026-11-07 | [solution](problems/1511-algebraic-simplification-with-canonical-forms) |
