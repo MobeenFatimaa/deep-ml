@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T07:45:18.502Z",
+  "generated_at": "2026-12-22T07:45:56.022Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10290,6 +10290,19 @@
       "last_pushed_at": "2026-12-22T07:45:19.425Z",
       "language": "python",
       "lines": 100
+    },
+    "problem:2909": {
+      "kind": "problem",
+      "id": "2909",
+      "title": "The 50% Time Horizon: A Logistic Fit in Log Task Length With a Bootstrap Interval",
+      "difficulty": "hard",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/2909",
+      "path": "problems/2909-the-50-time-horizon-a-logistic-fit-in-log-task-length-with-a-bootstrap-interval",
+      "first_solved_at": "2026-12-22T07:45:56.957Z",
+      "last_pushed_at": "2026-12-22T07:45:56.957Z",
+      "language": "python",
+      "lines": 83
     }
   }
 }

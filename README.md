@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**794** solved · 773 problems · 5 labs · 16 math · 0 intuition
+**795** solved · 774 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -745,6 +745,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [TDNN for Variable-Length Sequences](https://www.deep-ml.com/problems/624) | hard | 2026-10-26 | [solution](problems/0624-tdnn-for-variable-length-sequences) |
 | [Temporal Abstraction with Options](https://www.deep-ml.com/problems/587) | hard | 2026-10-25 | [solution](problems/0587-temporal-abstraction-with-options) |
 | [Tensor Puzzle: Bucketize Values into Bins](https://www.deep-ml.com/problems/1288) | hard | 2026-11-02 | [solution](problems/1288-tensor-puzzle-bucketize-values-into-bins) |
+| [The 50% Time Horizon: A Logistic Fit in Log Task Length With a Bootstrap Interval](https://www.deep-ml.com/problems/2909) | hard | 2026-12-22 | [solution](problems/2909-the-50-time-horizon-a-logistic-fit-in-log-task-length-with-a-bootstrap-interval) |
 | [The Loop Message and Its Gate: A Looped Forward Pass That Starts Out Equal to the Non-Looping Model](https://www.deep-ml.com/problems/2902) | hard | 2026-12-14 | [solution](problems/2902-the-loop-message-and-its-gate-a-looped-forward-pass-that-starts-out-equal-to-the-non-looping-model) |
 | [The NextLat Training Objective](https://www.deep-ml.com/problems/1375) | hard | 2026-10-30 | [solution](problems/1375-the-nextlat-training-objective) |
 | [The Slingshot in One Dimension: A Margin Trained with AdamW](https://www.deep-ml.com/problems/1669) | hard | 2026-11-16 | [solution](problems/1669-the-slingshot-in-one-dimension-a-margin-trained-with-adamw) |
