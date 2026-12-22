@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**796** solved · 775 problems · 5 labs · 16 math · 0 intuition
+**797** solved · 776 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -294,6 +294,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Gaussian Naive Bayes Classifier](https://www.deep-ml.com/problems/261) | medium | 2026-12-05 | [solution](problems/0261-gaussian-naive-bayes-classifier) |
 | [Generate Random Subsets of a Dataset](https://www.deep-ml.com/problems/33) | medium | 2026-10-03 | [solution](problems/0033-generate-random-subsets-of-a-dataset) |
 | [Go Move Resolution with Captures](https://www.deep-ml.com/problems/981) | medium | 2026-10-01 | [solution](problems/0981-go-move-resolution-with-captures) |
+| [Gradient Accumulation on Data-Parallel Replicas: Synchronize After Every Micro-Batch or Once per Step](https://www.deep-ml.com/problems/2883) | medium | 2026-12-22 | [solution](problems/2883-gradient-accumulation-on-data-parallel-replicas-synchronize-after-every-micro-batch-or-once-per-step) |
 | [Gradient Bandit Action Selection](https://www.deep-ml.com/problems/163) | medium | 2026-11-10 | [solution](problems/0163-gradient-bandit-action-selection) |
 | [Gradient Clipping by Global Norm](https://www.deep-ml.com/problems/197) | medium | 2026-11-14 | [solution](problems/0197-gradient-clipping-by-global-norm) |
 | [Gridworld Policy Evaluation](https://www.deep-ml.com/problems/142) | medium | 2026-11-01 | [solution](problems/0142-gridworld-policy-evaluation) |
