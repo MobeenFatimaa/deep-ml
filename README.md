@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**790** solved · 769 problems · 5 labs · 16 math · 0 intuition
+**791** solved · 770 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -210,6 +210,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Boxed Answer Extraction for Math Benchmarks](https://www.deep-ml.com/problems/318) | medium | 2026-12-15 | [solution](problems/0318-boxed-answer-extraction-for-math-benchmarks) |
 | [BPE Encode Text Using Merge Table](https://www.deep-ml.com/problems/950) | medium | 2026-11-29 | [solution](problems/0950-bpe-encode-text-using-merge-table) |
 | [Bradley-Terry Model for Pairwise Rankings](https://www.deep-ml.com/problems/322) | medium | 2026-12-16 | [solution](problems/0322-bradley-terry-model-for-pairwise-rankings) |
+| [Branching Generation From a Base Model: Seeded Continuations, Exact Entropy in Bits and a Loom Tree](https://www.deep-ml.com/problems/2905) | medium | 2026-12-22 | [solution](problems/2905-branching-generation-from-a-base-model-seeded-continuations-exact-entropy-in-bits-and-a-loom-tree) |
 | [Budget-Constrained RL Loss](https://www.deep-ml.com/problems/228) | medium | 2026-11-20 | [solution](problems/0228-budget-constrained-rl-loss) |
 | [Build a Simple ETL Pipeline (MLOps)](https://www.deep-ml.com/problems/187) | medium | 2026-10-01 | [solution](problems/0187-build-a-simple-etl-pipeline-mlops) |
 | [Build AlphaZero Training Targets from Self-Play](https://www.deep-ml.com/problems/979) | medium | 2026-10-01 | [solution](problems/0979-build-alphazero-training-targets-from-self-play) |

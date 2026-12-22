@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T14:37:40.640Z",
+  "generated_at": "2026-12-22T07:42:39.686Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10238,6 +10238,19 @@
       "last_pushed_at": "2026-12-21T14:37:40.297Z",
       "language": "python",
       "lines": 66
+    },
+    "problem:2905": {
+      "kind": "problem",
+      "id": "2905",
+      "title": "Branching Generation From a Base Model: Seeded Continuations, Exact Entropy in Bits and a Loom Tree",
+      "difficulty": "medium",
+      "category": "LLM",
+      "url": "https://www.deep-ml.com/problems/2905",
+      "path": "problems/2905-branching-generation-from-a-base-model-seeded-continuations-exact-entropy-in-bits-and-a-loom-tree",
+      "first_solved_at": "2026-12-22T07:42:40.053Z",
+      "last_pushed_at": "2026-12-22T07:42:40.053Z",
+      "language": "python",
+      "lines": 122
     }
   }
 }
