@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T07:49:25.848Z",
+  "generated_at": "2026-12-22T07:50:22.324Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10355,6 +10355,19 @@
       "last_pushed_at": "2026-12-22T07:49:26.502Z",
       "language": "python",
       "lines": 84
+    },
+    "problem:2886": {
+      "kind": "problem",
+      "id": "2886",
+      "title": "Tensor-Parallel Self-Attention: Splitting the Heads Across Ranks",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2886",
+      "path": "problems/2886-tensor-parallel-self-attention-splitting-the-heads-across-ranks",
+      "first_solved_at": "2026-12-22T07:50:23.031Z",
+      "last_pushed_at": "2026-12-22T07:50:23.031Z",
+      "language": "python",
+      "lines": 104
     }
   }
 }
