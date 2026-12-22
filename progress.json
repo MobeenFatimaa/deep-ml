@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T07:48:02.741Z",
+  "generated_at": "2026-12-22T07:48:44.382Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10329,6 +10329,19 @@
       "last_pushed_at": "2026-12-22T07:48:03.688Z",
       "language": "python",
       "lines": 81
+    },
+    "problem:2884": {
+      "kind": "problem",
+      "id": "2884",
+      "title": "One ZeRO-1 and ZeRO-2 Training Step: Reduce-Scatter the Gradients, Adam on One Shard, All-Gather the Parameters",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2884",
+      "path": "problems/2884-one-zero-1-and-zero-2-training-step-reduce-scatter-the-gradients-adam-on-one-shard-all-gather-the-parameters",
+      "first_solved_at": "2026-12-22T07:48:44.755Z",
+      "last_pushed_at": "2026-12-22T07:48:44.755Z",
+      "language": "python",
+      "lines": 135
     }
   }
 }
