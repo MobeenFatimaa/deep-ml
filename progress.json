@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T07:42:39.686Z",
+  "generated_at": "2026-12-22T07:43:44.663Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10251,6 +10251,19 @@
       "last_pushed_at": "2026-12-22T07:42:40.053Z",
       "language": "python",
       "lines": 122
+    },
+    "problem:2906": {
+      "kind": "problem",
+      "id": "2906",
+      "title": "NVFP4 Block Quantization: FP4 Values, an E4M3 Scale per 16 Values and an Outer Scale",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2906",
+      "path": "problems/2906-nvfp4-block-quantization-fp4-values-an-e4m3-scale-per-16-values-and-an-outer-scale",
+      "first_solved_at": "2026-12-22T07:43:43.285Z",
+      "last_pushed_at": "2026-12-22T07:43:43.285Z",
+      "language": "python",
+      "lines": 118
     }
   }
 }
