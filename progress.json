@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T07:45:56.022Z",
+  "generated_at": "2026-12-22T07:47:04.353Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10303,6 +10303,19 @@
       "last_pushed_at": "2026-12-22T07:45:56.957Z",
       "language": "python",
       "lines": 83
+    },
+    "problem:2910": {
+      "kind": "problem",
+      "id": "2910",
+      "title": "Shorter but Still Readable: Length and Legibility Measures for Reasoning Traces",
+      "difficulty": "easy",
+      "category": "LLM",
+      "url": "https://www.deep-ml.com/problems/2910",
+      "path": "problems/2910-shorter-but-still-readable-length-and-legibility-measures-for-reasoning-traces",
+      "first_solved_at": "2026-12-22T07:47:05.237Z",
+      "last_pushed_at": "2026-12-22T07:47:05.237Z",
+      "language": "python",
+      "lines": 107
     }
   }
 }

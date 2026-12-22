@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**795** solved · 774 problems · 5 labs · 16 math · 0 intuition
+**796** solved · 775 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -157,6 +157,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Scoring Closed-Loop Drives: Pass Rate, Lateral MAE, Resets per Segment and the Reset-Adjusted Lateral Error](https://www.deep-ml.com/problems/2933) | easy | 2026-12-20 | [solution](problems/2933-scoring-closed-loop-drives-pass-rate-lateral-mae-resets-per-segment-and-the-reset-adjusted-lateral-error) |
 | [Select specific columns](https://www.deep-ml.com/problems/1102) | easy | 2026-10-15 | [solution](problems/1102-select-specific-columns) |
 | [Shift and Scale Array to Target Range](https://www.deep-ml.com/problems/141) | easy | 2026-11-02 | [solution](problems/0141-shift-and-scale-array-to-target-range) |
+| [Shorter but Still Readable: Length and Legibility Measures for Reasoning Traces](https://www.deep-ml.com/problems/2910) | easy | 2026-12-22 | [solution](problems/2910-shorter-but-still-readable-length-and-legibility-measures-for-reasoning-traces) |
 | [Sigmoid Activation Function Understanding](https://www.deep-ml.com/problems/22) | easy | 2026-09-13 | [solution](problems/0022-sigmoid-activation-function-understanding) |
 | [Simple Word Tokenizer Encode and Decode](https://www.deep-ml.com/problems/942) | easy | 2026-11-29 | [solution](problems/0942-simple-word-tokenizer-encode-and-decode) |
 | [Single Linear Neuron Forward](https://www.deep-ml.com/problems/1224) | easy | 2026-09-15 | [solution](problems/1224-single-linear-neuron-forward) |
