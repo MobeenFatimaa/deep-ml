@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:48:19.725Z",
+  "generated_at": "2026-12-23T13:49:12.087Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10420,6 +10420,19 @@
       "last_pushed_at": "2026-12-23T13:48:19.478Z",
       "language": "python",
       "lines": 77
+    },
+    "problem:3023": {
+      "kind": "problem",
+      "id": "3023",
+      "title": "Resumable Iterator and a Chain of Iterators",
+      "difficulty": "medium",
+      "category": "Software Engineering",
+      "url": "https://www.deep-ml.com/problems/3023",
+      "path": "problems/3023-resumable-iterator-and-a-chain-of-iterators",
+      "first_solved_at": "2026-12-23T13:49:11.854Z",
+      "last_pushed_at": "2026-12-23T13:49:11.854Z",
+      "language": "python",
+      "lines": 65
     }
   }
 }
