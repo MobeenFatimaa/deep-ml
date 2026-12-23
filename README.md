@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**802** solved · 781 problems · 5 labs · 16 math · 0 intuition
+**803** solved · 782 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -456,6 +456,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Sobel Edge Detection](https://www.deep-ml.com/problems/241) | medium | 2026-12-02 | [solution](problems/0241-sobel-edge-detection) |
 | [Solve Linear Equations using Jacobi Method](https://www.deep-ml.com/problems/11) | medium | 2026-09-25 | [solution](problems/0011-solve-linear-equations-using-jacobi-method) |
 | [Solve System of Linear Equations Using Cramer's Rule](https://www.deep-ml.com/problems/119) | medium | 2026-11-01 | [solution](problems/0119-solve-system-of-linear-equations-using-cramer-s-rule) |
+| [Sort with Worker Threads: Split, Sort the Chunks in Parallel, k-Way Merge](https://www.deep-ml.com/problems/3021) | medium | 2026-12-23 | [solution](problems/3021-sort-with-worker-threads-split-sort-the-chunks-in-parallel-k-way-merge) |
 | [Sparse MoE Top-K Routing](https://www.deep-ml.com/problems/229) | medium | 2026-11-18 | [solution](problems/0229-sparse-moe-top-k-routing) |
 | [Taylor Polynomials Around Any Point and the Radius of Convergence of ln(x)](https://www.deep-ml.com/problems/2856) | medium | 2026-12-04 | [solution](problems/2856-taylor-polynomials-around-any-point-and-the-radius-of-convergence-of-ln-x) |
 | [Temperature Decay Scheduler](https://www.deep-ml.com/problems/231) | medium | 2026-11-30 | [solution](problems/0231-temperature-decay-scheduler) |

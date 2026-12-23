@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:40:54.360Z",
+  "generated_at": "2026-12-23T13:47:19.949Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10394,6 +10394,19 @@
       "last_pushed_at": "2026-12-23T13:40:54.379Z",
       "language": "python",
       "lines": 58
+    },
+    "problem:3021": {
+      "kind": "problem",
+      "id": "3021",
+      "title": "Sort with Worker Threads: Split, Sort the Chunks in Parallel, k-Way Merge",
+      "difficulty": "medium",
+      "category": "Software Engineering",
+      "url": "https://www.deep-ml.com/problems/3021",
+      "path": "problems/3021-sort-with-worker-threads-split-sort-the-chunks-in-parallel-k-way-merge",
+      "first_solved_at": "2026-12-23T13:47:19.722Z",
+      "last_pushed_at": "2026-12-23T13:47:19.722Z",
+      "language": "python",
+      "lines": 68
     }
   }
 }
