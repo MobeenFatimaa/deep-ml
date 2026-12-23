@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:40:00.357Z",
+  "generated_at": "2026-12-23T13:40:54.360Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10381,6 +10381,19 @@
       "last_pushed_at": "2026-12-23T13:40:00.279Z",
       "language": "python",
       "lines": 82
+    },
+    "problem:3019": {
+      "kind": "problem",
+      "id": "3019",
+      "title": "Search a Row-and-Column Sorted Matrix: Locate, Count and k-th Smallest",
+      "difficulty": "medium",
+      "category": "Algorithms",
+      "url": "https://www.deep-ml.com/problems/3019",
+      "path": "problems/3019-search-a-row-and-column-sorted-matrix-locate-count-and-k-th-smallest",
+      "first_solved_at": "2026-12-23T13:40:54.379Z",
+      "last_pushed_at": "2026-12-23T13:40:54.379Z",
+      "language": "python",
+      "lines": 58
     }
   }
 }
