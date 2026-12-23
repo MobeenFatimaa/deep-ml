@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T07:50:22.324Z",
+  "generated_at": "2026-12-23T13:40:00.357Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10368,6 +10368,19 @@
       "last_pushed_at": "2026-12-22T07:50:23.031Z",
       "language": "python",
       "lines": 104
+    },
+    "problem:3018": {
+      "kind": "problem",
+      "id": "3018",
+      "title": "Palindrome Follow-Ups: First Mismatch, k Deletions and a Streaming Check",
+      "difficulty": "medium",
+      "category": "Algorithms",
+      "url": "https://www.deep-ml.com/problems/3018",
+      "path": "problems/3018-palindrome-follow-ups-first-mismatch-k-deletions-and-a-streaming-check",
+      "first_solved_at": "2026-12-23T13:40:00.279Z",
+      "last_pushed_at": "2026-12-23T13:40:00.279Z",
+      "language": "python",
+      "lines": 82
     }
   }
 }
