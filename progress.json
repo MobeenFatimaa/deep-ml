@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:49:12.087Z",
+  "generated_at": "2026-12-23T13:50:43.660Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10433,6 +10433,19 @@
       "last_pushed_at": "2026-12-23T13:49:11.854Z",
       "language": "python",
       "lines": 65
+    },
+    "problem:3024": {
+      "kind": "problem",
+      "id": "3024",
+      "title": "Task Manager with Sub-Tasks and Status Roll-Up",
+      "difficulty": "medium",
+      "category": "Data Structures",
+      "url": "https://www.deep-ml.com/problems/3024",
+      "path": "problems/3024-task-manager-with-sub-tasks-and-status-roll-up",
+      "first_solved_at": "2026-12-23T13:50:43.388Z",
+      "last_pushed_at": "2026-12-23T13:50:43.388Z",
+      "language": "python",
+      "lines": 205
     }
   }
 }
