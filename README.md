@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**814** solved · 793 problems · 5 labs · 16 math · 0 intuition
+**815** solved · 794 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -785,6 +785,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Training a Rectified Flow Diffusion Model](https://www.deep-ml.com/problems/500) | hard | 2026-10-13 | [solution](problems/0500-training-a-rectified-flow-diffusion-model) |
 | [TransE: Knowledge Graph Embeddings with a Margin Loss](https://www.deep-ml.com/problems/1486) | hard | 2026-11-28 | [solution](problems/1486-transe-knowledge-graph-embeddings-with-a-margin-loss) |
 | [Transformer Policy for Behavioral Cloning from Latent Actions](https://www.deep-ml.com/problems/727) | hard | 2026-10-23 | [solution](problems/0727-transformer-policy-for-behavioral-cloning-from-latent-actions) |
+| [Translation Between Two Causal Models and a Pulled-Back Intervention](https://www.deep-ml.com/problems/3007) | hard | 2026-12-24 | [solution](problems/3007-translation-between-two-causal-models-and-a-pulled-back-intervention) |
 | [Tree Speculative Verification](https://www.deep-ml.com/problems/1304) | hard | 2026-11-03 | [solution](problems/1304-tree-speculative-verification) |
 | [Triton: Associative Scan for a Linear Recurrence](https://www.deep-ml.com/problems/1661) | hard | 2026-12-09 | [solution](problems/1661-triton-associative-scan-for-a-linear-recurrence) |
 | [Triton: Block Matrix Multiplication](https://www.deep-ml.com/problems/975) | hard | 2026-11-02 | [solution](problems/0975-triton-block-matrix-multiplication) |

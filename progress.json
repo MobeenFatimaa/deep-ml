@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:11:59.559Z",
+  "generated_at": "2026-12-24T14:13:08.899Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10550,6 +10550,19 @@
       "last_pushed_at": "2026-12-24T14:11:58.675Z",
       "language": "python",
       "lines": 144
+    },
+    "problem:3007": {
+      "kind": "problem",
+      "id": "3007",
+      "title": "Translation Between Two Causal Models and a Pulled-Back Intervention",
+      "difficulty": "hard",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/3007",
+      "path": "problems/3007-translation-between-two-causal-models-and-a-pulled-back-intervention",
+      "first_solved_at": "2026-12-24T14:13:08.020Z",
+      "last_pushed_at": "2026-12-24T14:13:08.020Z",
+      "language": "python",
+      "lines": 146
     }
   }
 }
