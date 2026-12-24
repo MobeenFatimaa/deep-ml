@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:08:06.758Z",
+  "generated_at": "2026-12-24T14:10:02.082Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10511,6 +10511,19 @@
       "last_pushed_at": "2026-12-24T14:08:05.902Z",
       "language": "python",
       "lines": 86
+    },
+    "problem:3004": {
+      "kind": "problem",
+      "id": "3004",
+      "title": "Interchange Intervention Accuracy of an Alignment",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/3004",
+      "path": "problems/3004-interchange-intervention-accuracy-of-an-alignment",
+      "first_solved_at": "2026-12-24T14:10:00.913Z",
+      "last_pushed_at": "2026-12-24T14:10:00.913Z",
+      "language": "python",
+      "lines": 119
     }
   }
 }

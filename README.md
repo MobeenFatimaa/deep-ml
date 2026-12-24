@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**811** solved · 790 problems · 5 labs · 16 math · 0 intuition
+**812** solved · 791 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -620,6 +620,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Implementing PagedAttention: Block-wise Attention Computation](https://www.deep-ml.com/problems/492) | hard | 2026-10-10 | [solution](problems/0492-implementing-pagedattention-block-wise-attention-computation) |
 | [Inclusive Prefix Scan](https://www.deep-ml.com/problems/1313) | hard | 2026-12-09 | [solution](problems/1313-inclusive-prefix-scan) |
 | [INT4 Pack/Unpack and Weight-Only W4A16 Matmul](https://www.deep-ml.com/problems/1256) | hard | 2026-10-16 | [solution](problems/1256-int4-pack-unpack-and-weight-only-w4a16-matmul) |
+| [Interchange Intervention Accuracy of an Alignment](https://www.deep-ml.com/problems/3004) | hard | 2026-12-24 | [solution](problems/3004-interchange-intervention-accuracy-of-an-alignment) |
 | [Interest and Emphasis in n-step Semi-gradient TD](https://www.deep-ml.com/problems/1693) | hard | 2026-11-03 | [solution](problems/1693-interest-and-emphasis-in-n-step-semi-gradient-td) |
 | [Intra-Option Q-Learning for Temporal Abstraction](https://www.deep-ml.com/problems/652) | hard | 2026-10-27 | [solution](problems/0652-intra-option-q-learning-for-temporal-abstraction) |
 | [IoU and Mean Average Precision for Object Detection](https://www.deep-ml.com/problems/1395) | hard | 2026-11-02 | [solution](problems/1395-iou-and-mean-average-precision-for-object-detection) |
