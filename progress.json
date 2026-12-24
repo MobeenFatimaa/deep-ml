@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:06:33.845Z",
+  "generated_at": "2026-12-24T14:07:23.675Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10485,6 +10485,19 @@
       "last_pushed_at": "2026-12-24T14:06:32.464Z",
       "language": "python",
       "lines": 50
+    },
+    "problem:3002": {
+      "kind": "problem",
+      "id": "3002",
+      "title": "Multi-Source Interchange Interventions: Compose an Answer From Two Runs",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/3002",
+      "path": "problems/3002-multi-source-interchange-interventions-compose-an-answer-from-two-runs",
+      "first_solved_at": "2026-12-24T14:07:22.750Z",
+      "last_pushed_at": "2026-12-24T14:07:22.750Z",
+      "language": "python",
+      "lines": 97
     }
   }
 }
