@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:13:08.899Z",
+  "generated_at": "2026-12-24T14:13:59.557Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10563,6 +10563,19 @@
       "last_pushed_at": "2026-12-24T14:13:08.020Z",
       "language": "python",
       "lines": 146
+    },
+    "problem:3008": {
+      "kind": "problem",
+      "id": "3008",
+      "title": "Interchange Intervention in a Rotated Subspace: The Forward Pass of Distributed Alignment Search",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/3008",
+      "path": "problems/3008-interchange-intervention-in-a-rotated-subspace-the-forward-pass-of-distributed-alignment-search",
+      "first_solved_at": "2026-12-24T14:13:58.673Z",
+      "last_pushed_at": "2026-12-24T14:13:58.673Z",
+      "language": "python",
+      "lines": 83
     }
   }
 }
