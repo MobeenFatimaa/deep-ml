@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:05:46.595Z",
+  "generated_at": "2026-12-24T14:06:33.845Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10472,6 +10472,19 @@
       "last_pushed_at": "2026-12-24T14:05:45.458Z",
       "language": "python",
       "lines": 117
+    },
+    "problem:3017": {
+      "kind": "problem",
+      "id": "3017",
+      "title": "A Set with Constant-Time Insert, Remove and Uniform Random Pick",
+      "difficulty": "medium",
+      "category": "Data Structures",
+      "url": "https://www.deep-ml.com/problems/3017",
+      "path": "problems/3017-a-set-with-constant-time-insert-remove-and-uniform-random-pick",
+      "first_solved_at": "2026-12-24T14:06:32.464Z",
+      "last_pushed_at": "2026-12-24T14:06:32.464Z",
+      "language": "python",
+      "lines": 50
     }
   }
 }

@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**808** solved · 787 problems · 5 labs · 16 math · 0 intuition
+**809** solved · 788 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -184,6 +184,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Vector Norms (L1/L2/L-inf) and the Frobenius Norm](https://www.deep-ml.com/problems/328) | easy | 2026-12-16 | [solution](problems/0328-vector-norms-l1-l2-l-inf-and-the-frobenius-norm) |
 | [2D Translation Matrix Implementation](https://www.deep-ml.com/problems/55) | medium | 2026-10-16 | [solution](problems/0055-2d-translation-matrix-implementation) |
 | [33 Plan Times over 10 Seconds, Finer Near the Present: Build the Grid and Measure Where It Is Accurate](https://www.deep-ml.com/problems/2923) | medium | 2026-12-21 | [solution](problems/2923-33-plan-times-over-10-seconds-finer-near-the-present-build-the-grid-and-measure-where-it-is-accurate) |
+| [A Set with Constant-Time Insert, Remove and Uniform Random Pick](https://www.deep-ml.com/problems/3017) | medium | 2026-12-24 | [solution](problems/3017-a-set-with-constant-time-insert-remove-and-uniform-random-pick) |
 | [Ablation: Pixel vs. Token Input for Latent Action Model](https://www.deep-ml.com/problems/719) | medium | 2026-10-12 | [solution](problems/0719-ablation-pixel-vs-token-input-for-latent-action-model) |
 | [Activation Recomputation: Memory Kept, FLOPs Repeated, and MFU Against HFU](https://www.deep-ml.com/problems/2885) | medium | 2026-12-22 | [solution](problems/2885-activation-recomputation-memory-kept-flops-repeated-and-mfu-against-hfu) |
 | [Adadelta Optimizer](https://www.deep-ml.com/problems/149) | medium | 2026-11-01 | [solution](problems/0149-adadelta-optimizer) |
