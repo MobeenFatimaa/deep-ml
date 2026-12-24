@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:10:53.674Z",
+  "generated_at": "2026-12-24T14:11:59.559Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10537,6 +10537,19 @@
       "last_pushed_at": "2026-12-24T14:10:52.595Z",
       "language": "python",
       "lines": 113
+    },
+    "problem:3006": {
+      "kind": "problem",
+      "id": "3006",
+      "title": "Confounded and Isolated Counterfactual Pairs",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/3006",
+      "path": "problems/3006-confounded-and-isolated-counterfactual-pairs",
+      "first_solved_at": "2026-12-24T14:11:58.675Z",
+      "last_pushed_at": "2026-12-24T14:11:58.675Z",
+      "language": "python",
+      "lines": 144
     }
   }
 }
