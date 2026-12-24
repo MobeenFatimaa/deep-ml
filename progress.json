@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:50:43.660Z",
+  "generated_at": "2026-12-24T14:04:55.236Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10446,6 +10446,19 @@
       "last_pushed_at": "2026-12-23T13:50:43.388Z",
       "language": "python",
       "lines": 205
+    },
+    "problem:3025": {
+      "kind": "problem",
+      "id": "3025",
+      "title": "Compound Rate Limiter with Payload-Aware Cost",
+      "difficulty": "medium",
+      "category": "Data Structures",
+      "url": "https://www.deep-ml.com/problems/3025",
+      "path": "problems/3025-compound-rate-limiter-with-payload-aware-cost",
+      "first_solved_at": "2026-12-24T14:04:53.888Z",
+      "last_pushed_at": "2026-12-24T14:04:53.888Z",
+      "language": "python",
+      "lines": 63
     }
   }
 }
