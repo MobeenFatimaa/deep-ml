@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:04:55.236Z",
+  "generated_at": "2026-12-24T14:05:46.595Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10459,6 +10459,19 @@
       "last_pushed_at": "2026-12-24T14:04:53.888Z",
       "language": "python",
       "lines": 63
+    },
+    "problem:3026": {
+      "kind": "problem",
+      "id": "3026",
+      "title": "Room User-Hours and a Live Top-K of Rooms",
+      "difficulty": "medium",
+      "category": "Data Structures",
+      "url": "https://www.deep-ml.com/problems/3026",
+      "path": "problems/3026-room-user-hours-and-a-live-top-k-of-rooms",
+      "first_solved_at": "2026-12-24T14:05:45.458Z",
+      "last_pushed_at": "2026-12-24T14:05:45.458Z",
+      "language": "python",
+      "lines": 117
     }
   }
 }

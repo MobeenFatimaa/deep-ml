@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**807** solved · 786 problems · 5 labs · 16 math · 0 intuition
+**808** solved · 787 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -444,6 +444,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Resumable Iterator and a Chain of Iterators](https://www.deep-ml.com/problems/3023) | medium | 2026-12-23 | [solution](problems/3023-resumable-iterator-and-a-chain-of-iterators) |
 | [Robot Simulation on an Infinite Grid with Obstacles](https://www.deep-ml.com/problems/1142) | medium | 2026-09-24 | [solution](problems/1142-robot-simulation-on-an-infinite-grid-with-obstacles) |
 | [Robust Line Fitting: Least Absolute Deviations by LP and Huber by IRLS](https://www.deep-ml.com/problems/1818) | medium | 2026-11-08 | [solution](problems/1818-robust-line-fitting-least-absolute-deviations-by-lp-and-huber-by-irls) |
+| [Room User-Hours and a Live Top-K of Rooms](https://www.deep-ml.com/problems/3026) | medium | 2026-12-24 | [solution](problems/3026-room-user-hours-and-a-live-top-k-of-rooms) |
 | [Row-wise FP8 Quantization with Clamped Scale Factors](https://www.deep-ml.com/problems/779) | medium | 2026-10-16 | [solution](problems/0779-row-wise-fp8-quantization-with-clamped-scale-factors) |
 | [Rubric-Based LLM Judge Evaluation](https://www.deep-ml.com/problems/317) | medium | 2026-12-15 | [solution](problems/0317-rubric-based-llm-judge-evaluation) |
 | [SAE Scaling Laws: Compute-Optimal Features and Steps](https://www.deep-ml.com/problems/2829) | medium | 2026-12-04 | [solution](problems/2829-sae-scaling-laws-compute-optimal-features-and-steps) |
