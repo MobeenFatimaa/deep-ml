@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:10:02.082Z",
+  "generated_at": "2026-12-24T14:10:53.674Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10524,6 +10524,19 @@
       "last_pushed_at": "2026-12-24T14:10:00.913Z",
       "language": "python",
       "lines": 119
+    },
+    "problem:3005": {
+      "kind": "problem",
+      "id": "3005",
+      "title": "Diagnose a Counterfactual Dataset Before Patching",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/3005",
+      "path": "problems/3005-diagnose-a-counterfactual-dataset-before-patching",
+      "first_solved_at": "2026-12-24T14:10:52.595Z",
+      "last_pushed_at": "2026-12-24T14:10:52.595Z",
+      "language": "python",
+      "lines": 113
     }
   }
 }
