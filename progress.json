@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:07:23.675Z",
+  "generated_at": "2026-12-24T14:08:06.758Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10498,6 +10498,19 @@
       "last_pushed_at": "2026-12-24T14:07:22.750Z",
       "language": "python",
       "lines": 97
+    },
+    "problem:3003": {
+      "kind": "problem",
+      "id": "3003",
+      "title": "Run an Algorithm as a Causal Model with Hard Interventions",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/3003",
+      "path": "problems/3003-run-an-algorithm-as-a-causal-model-with-hard-interventions",
+      "first_solved_at": "2026-12-24T14:08:05.902Z",
+      "last_pushed_at": "2026-12-24T14:08:05.902Z",
+      "language": "python",
+      "lines": 86
     }
   }
 }
