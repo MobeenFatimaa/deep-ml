@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**816** solved · 795 problems · 5 labs · 16 math · 0 intuition
+**817** solved · 796 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -231,6 +231,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Calculate Performance Metrics for a Classification Model](https://www.deep-ml.com/problems/77) | medium | 2026-10-04 | [solution](problems/0077-calculate-performance-metrics-for-a-classification-model) |
 | [Calculate Statistical Power for Experiment Design](https://www.deep-ml.com/problems/296) | medium | 2026-12-07 | [solution](problems/0296-calculate-statistical-power-for-experiment-design) |
 | [Calinski-Harabasz Index for Clustering Evaluation](https://www.deep-ml.com/problems/258) | medium | 2026-12-03 | [solution](problems/0258-calinski-harabasz-index-for-clustering-evaluation) |
+| [Cause and Isolate Scores: Why Patching a Whole Vector Does Not Locate One Attribute](https://www.deep-ml.com/problems/3009) | medium | 2026-12-25 | [solution](problems/3009-cause-and-isolate-scores-why-patching-a-whole-vector-does-not-locate-one-attribute) |
 | [Central Limit Theorem Simulation](https://www.deep-ml.com/problems/182) | medium | 2026-11-12 | [solution](problems/0182-central-limit-theorem-simulation) |
 | [Chain Rule for Composite Functions](https://www.deep-ml.com/problems/214) | medium | 2026-11-18 | [solution](problems/0214-chain-rule-for-composite-functions) |
 | [Check if Matrix is Positive Definite](https://www.deep-ml.com/problems/332) | medium | 2026-12-18 | [solution](problems/0332-check-if-matrix-is-positive-definite) |

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:13:59.557Z",
+  "generated_at": "2026-12-25T11:12:43.289Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10576,6 +10576,19 @@
       "last_pushed_at": "2026-12-24T14:13:58.673Z",
       "language": "python",
       "lines": 83
+    },
+    "problem:3009": {
+      "kind": "problem",
+      "id": "3009",
+      "title": "Cause and Isolate Scores: Why Patching a Whole Vector Does Not Locate One Attribute",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/3009",
+      "path": "problems/3009-cause-and-isolate-scores-why-patching-a-whole-vector-does-not-locate-one-attribute",
+      "first_solved_at": "2026-12-25T11:12:42.436Z",
+      "last_pushed_at": "2026-12-25T11:12:42.436Z",
+      "language": "python",
+      "lines": 97
     }
   }
 }
