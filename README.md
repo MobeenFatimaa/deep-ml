@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**818** solved · 797 problems · 5 labs · 16 math · 0 intuition
+**819** solved · 798 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -271,6 +271,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Domain Expert Model Fusion](https://www.deep-ml.com/problems/348) | medium | 2026-12-19 | [solution](problems/0348-domain-expert-model-fusion) |
 | [Dr. GRPO: Complete Objective Function](https://www.deep-ml.com/problems/210) | medium | 2026-11-14 | [solution](problems/0210-dr-grpo-complete-objective-function) |
 | [Dropout Layer](https://www.deep-ml.com/problems/151) | medium | 2026-11-01 | [solution](problems/0151-dropout-layer) |
+| [Dynamic Batching Decode Loop: Slots, a Waiting Queue and Stop Conditions](https://www.deep-ml.com/problems/3011) | medium | 2026-12-25 | [solution](problems/3011-dynamic-batching-decode-loop-slots-a-waiting-queue-and-stop-conditions) |
 | [Efficiently Find Duplicates in a Large Dataset](https://www.deep-ml.com/problems/1089) | medium | 2026-09-26 | [solution](problems/1089-efficiently-find-duplicates-in-a-large-dataset) |
 | [Elastic Net Regression via Gradient Descent](https://www.deep-ml.com/problems/139) | medium | 2026-11-01 | [solution](problems/0139-elastic-net-regression-via-gradient-descent) |
 | [Elo Rating System for Model Comparison](https://www.deep-ml.com/problems/315) | medium | 2026-12-15 | [solution](problems/0315-elo-rating-system-for-model-comparison) |
