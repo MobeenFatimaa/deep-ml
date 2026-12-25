@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T11:18:32.079Z",
+  "generated_at": "2026-12-25T11:19:42.622Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10641,6 +10641,19 @@
       "last_pushed_at": "2026-12-25T11:18:31.580Z",
       "language": "python",
       "lines": 54
+    },
+    "problem:3013": {
+      "kind": "problem",
+      "id": "3013",
+      "title": "Trie Tokenizer: Greedy Longest Match with a Character Fallback",
+      "difficulty": "medium",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/3013",
+      "path": "problems/3013-trie-tokenizer-greedy-longest-match-with-a-character-fallback",
+      "first_solved_at": "2026-12-25T11:19:42.131Z",
+      "last_pushed_at": "2026-12-25T11:19:42.131Z",
+      "language": "python",
+      "lines": 80
     }
   }
 }
