@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**817** solved · 796 problems · 5 labs · 16 math · 0 intuition
+**818** solved · 797 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -560,6 +560,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Deterministic MoE Backward with Buffer Isolation](https://www.deep-ml.com/problems/749) | hard | 2026-10-29 | [solution](problems/0749-deterministic-moe-backward-with-buffer-isolation) |
 | [Deterministic Policy Gradient](https://www.deep-ml.com/problems/589) | hard | 2026-10-25 | [solution](problems/0589-deterministic-policy-gradient) |
 | [Deterministic Sparse Attention Backward KV Accumulation](https://www.deep-ml.com/problems/748) | hard | 2026-10-28 | [solution](problems/0748-deterministic-sparse-attention-backward-kv-accumulation) |
+| [Differential Binary Masking: Masked Interchange, Loss and the Gradient for the Mask Logits](https://www.deep-ml.com/problems/3010) | hard | 2026-12-25 | [solution](problems/3010-differential-binary-masking-masked-interchange-loss-and-the-gradient-for-the-mask-logits) |
 | [Differential Sarsa Algorithm](https://www.deep-ml.com/problems/541) | hard | 2026-10-18 | [solution](problems/0541-differential-sarsa-algorithm) |
 | [Disaggregated Prefill-Decode Serving Simulator](https://www.deep-ml.com/problems/440) | hard | 2026-10-13 | [solution](problems/0440-disaggregated-prefill-decode-serving-simulator) |
 | [Discounting-Aware Importance Sampling](https://www.deep-ml.com/problems/1687) | hard | 2026-11-03 | [solution](problems/1687-discounting-aware-importance-sampling) |
