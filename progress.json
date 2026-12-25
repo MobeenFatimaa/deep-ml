@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T11:16:15.467Z",
+  "generated_at": "2026-12-25T11:18:32.079Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10628,6 +10628,19 @@
       "last_pushed_at": "2026-12-25T11:16:14.943Z",
       "language": "python",
       "lines": 43
+    },
+    "problem:3012": {
+      "kind": "problem",
+      "id": "3012",
+      "title": "Speculative Edits: Greedy Decoding with the Original Text as the Draft",
+      "difficulty": "hard",
+      "category": "Inference",
+      "url": "https://www.deep-ml.com/problems/3012",
+      "path": "problems/3012-speculative-edits-greedy-decoding-with-the-original-text-as-the-draft",
+      "first_solved_at": "2026-12-25T11:18:31.580Z",
+      "last_pushed_at": "2026-12-25T11:18:31.580Z",
+      "language": "python",
+      "lines": 54
     }
   }
 }

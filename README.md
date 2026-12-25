@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**820** solved · 799 problems · 5 labs · 16 math · 0 intuition
+**821** solved · 800 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -754,6 +754,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Sparse Distributed Memory](https://www.deep-ml.com/problems/646) | hard | 2026-10-28 | [solution](problems/0646-sparse-distributed-memory) |
 | [Spatial vs. Spatiotemporal Video Tokenizer Ablation](https://www.deep-ml.com/problems/718) | hard | 2026-10-29 | [solution](problems/0718-spatial-vs-spatiotemporal-video-tokenizer-ablation) |
 | [Speculative Decoding End-to-End Simulation](https://www.deep-ml.com/problems/410) | hard | 2026-10-12 | [solution](problems/0410-speculative-decoding-end-to-end-simulation) |
+| [Speculative Edits: Greedy Decoding with the Original Text as the Draft](https://www.deep-ml.com/problems/3012) | hard | 2026-12-25 | [solution](problems/3012-speculative-edits-greedy-decoding-with-the-original-text-as-the-draft) |
 | [Stable Diffusion 3: One MM-DiT Block With Separate Text and Image Weights and Joint Attention](https://www.deep-ml.com/problems/2841) | hard | 2026-11-28 | [solution](problems/2841-stable-diffusion-3-one-mm-dit-block-with-separate-text-and-image-weights-and-joint-attention) |
 | [Step an H-Net One Byte at a Time](https://www.deep-ml.com/problems/1922) | hard | 2026-11-10 | [solution](problems/1922-step-an-h-net-one-byte-at-a-time) |
 | [Stream Compaction](https://www.deep-ml.com/problems/1316) | hard | 2026-12-09 | [solution](problems/1316-stream-compaction) |
