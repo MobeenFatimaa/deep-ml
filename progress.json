@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T13:56:05.429Z",
+  "generated_at": "2026-12-26T13:56:48.423Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10693,6 +10693,19 @@
       "last_pushed_at": "2026-12-26T13:56:04.546Z",
       "language": "python",
       "lines": 44
+    },
+    "problem:367": {
+      "kind": "problem",
+      "id": "367",
+      "title": "Implement Isolation Forest for Anomaly Detection",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/367",
+      "path": "problems/0367-implement-isolation-forest-for-anomaly-detection",
+      "first_solved_at": "2026-12-26T13:56:47.786Z",
+      "last_pushed_at": "2026-12-26T13:56:47.786Z",
+      "language": "python",
+      "lines": 85
     }
   }
 }
