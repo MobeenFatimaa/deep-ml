@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T13:52:10.803Z",
+  "generated_at": "2026-12-26T13:56:05.429Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10680,6 +10680,19 @@
       "last_pushed_at": "2026-12-26T13:52:10.061Z",
       "language": "python",
       "lines": 41
+    },
+    "problem:366": {
+      "kind": "problem",
+      "id": "366",
+      "title": "Implement Gaussian Mixture Model (GMM) M-step",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/366",
+      "path": "problems/0366-implement-gaussian-mixture-model-gmm-m-step",
+      "first_solved_at": "2026-12-26T13:56:04.546Z",
+      "last_pushed_at": "2026-12-26T13:56:04.546Z",
+      "language": "python",
+      "lines": 44
     }
   }
 }
