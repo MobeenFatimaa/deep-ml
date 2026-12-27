@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**828** solved · 807 problems · 5 labs · 16 math · 0 intuition
+**829** solved · 808 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -332,6 +332,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Implement Grid Search](https://www.deep-ml.com/problems/288) | medium | 2026-12-06 | [solution](problems/0288-implement-grid-search) |
 | [Implement Group Normalization](https://www.deep-ml.com/problems/126) | medium | 2026-11-01 | [solution](problems/0126-implement-group-normalization) |
 | [Implement GRU Cell](https://www.deep-ml.com/problems/287) | medium | 2026-12-06 | [solution](problems/0287-implement-gru-cell) |
+| [Implement He Weight Initialization for Neural Networks](https://www.deep-ml.com/problems/370) | medium | 2026-12-27 | [solution](problems/0370-implement-he-weight-initialization-for-neural-networks) |
 | [Implement Hierarchical Clustering (Agglomerative)](https://www.deep-ml.com/problems/364) | medium | 2026-12-26 | [solution](problems/0364-implement-hierarchical-clustering-agglomerative) |
 | [Implement INT8 Quantization](https://www.deep-ml.com/problems/294) | medium | 2026-09-22 | [solution](problems/0294-implement-int8-quantization) |
 | [Implement Isolation Forest for Anomaly Detection](https://www.deep-ml.com/problems/367) | medium | 2026-12-26 | [solution](problems/0367-implement-isolation-forest-for-anomaly-detection) |

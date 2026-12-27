@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T14:52:37.223Z",
+  "generated_at": "2026-12-27T14:54:37.961Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10730,6 +10730,19 @@
       "path": "problems/0369-implement-xavier-glorot-weight-initialization",
       "first_solved_at": "2026-12-27T14:52:36.262Z",
       "last_pushed_at": "2026-12-27T14:52:36.262Z",
+      "language": "python",
+      "lines": 35
+    },
+    "problem:370": {
+      "kind": "problem",
+      "id": "370",
+      "title": "Implement He Weight Initialization for Neural Networks",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/370",
+      "path": "problems/0370-implement-he-weight-initialization-for-neural-networks",
+      "first_solved_at": "2026-12-27T14:54:36.846Z",
+      "last_pushed_at": "2026-12-27T14:54:36.846Z",
       "language": "python",
       "lines": 35
     }
