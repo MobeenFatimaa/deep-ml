@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T13:57:36.187Z",
+  "generated_at": "2026-12-27T14:52:37.223Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10719,6 +10719,19 @@
       "last_pushed_at": "2026-12-26T13:57:35.608Z",
       "language": "python",
       "lines": 26
+    },
+    "problem:369": {
+      "kind": "problem",
+      "id": "369",
+      "title": "Implement Xavier/Glorot Weight Initialization",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/369",
+      "path": "problems/0369-implement-xavier-glorot-weight-initialization",
+      "first_solved_at": "2026-12-27T14:52:36.262Z",
+      "last_pushed_at": "2026-12-27T14:52:36.262Z",
+      "language": "python",
+      "lines": 35
     }
   }
 }
