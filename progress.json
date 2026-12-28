@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T16:52:47.392Z",
+  "generated_at": "2026-12-28T16:54:00.720Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10849,6 +10849,19 @@
       "last_pushed_at": "2026-12-28T16:52:47.217Z",
       "language": "python",
       "lines": 37
+    },
+    "problem:381": {
+      "kind": "problem",
+      "id": "381",
+      "title": "Rotary Positional Embeddings (RoPE)",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/381",
+      "path": "problems/0381-rotary-positional-embeddings-rope",
+      "first_solved_at": "2026-12-28T16:54:00.337Z",
+      "last_pushed_at": "2026-12-28T16:54:00.337Z",
+      "language": "python",
+      "lines": 48
     }
   }
 }
