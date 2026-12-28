@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T16:54:00.720Z",
+  "generated_at": "2026-12-28T16:54:59.811Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10862,6 +10862,19 @@
       "last_pushed_at": "2026-12-28T16:54:00.337Z",
       "language": "python",
       "lines": 48
+    },
+    "problem:382": {
+      "kind": "problem",
+      "id": "382",
+      "title": "Direct Preference Optimization (DPO) Loss",
+      "difficulty": "medium",
+      "category": "LLM",
+      "url": "https://www.deep-ml.com/problems/382",
+      "path": "problems/0382-direct-preference-optimization-dpo-loss",
+      "first_solved_at": "2026-12-28T16:54:59.606Z",
+      "last_pushed_at": "2026-12-28T16:54:59.606Z",
+      "language": "python",
+      "lines": 44
     }
   }
 }

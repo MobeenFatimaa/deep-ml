@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**838** solved · 817 problems · 5 labs · 16 math · 0 intuition
+**839** solved · 818 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -272,6 +272,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Detect a Cycle in a Linked List and a Graph](https://www.deep-ml.com/problems/1087) | medium | 2026-09-24 | [solution](problems/1087-detect-a-cycle-in-a-linked-list-and-a-graph) |
 | [Diagnose a Counterfactual Dataset Before Patching](https://www.deep-ml.com/problems/3005) | medium | 2026-12-24 | [solution](problems/3005-diagnose-a-counterfactual-dataset-before-patching) |
 | [Diffusion Reconstruction Loss](https://www.deep-ml.com/problems/302) | medium | 2026-12-07 | [solution](problems/0302-diffusion-reconstruction-loss) |
+| [Direct Preference Optimization (DPO) Loss](https://www.deep-ml.com/problems/382) | medium | 2026-12-28 | [solution](problems/0382-direct-preference-optimization-dpo-loss) |
 | [Distance Correlation for Measuring Metadata Dependence](https://www.deep-ml.com/problems/359) | medium | 2026-12-19 | [solution](problems/0359-distance-correlation-for-measuring-metadata-dependence) |
 | [Distillation With a Pull Back to the Start: Gradient Steps on a Distillation Loss Plus the Squared Weight Change](https://www.deep-ml.com/problems/2932) | medium | 2026-12-17 | [solution](problems/2932-distillation-with-a-pull-back-to-the-start-gradient-steps-on-a-distillation-loss-plus-the-squared-weight-change) |
 | [Divide Dataset Based on Feature Threshold](https://www.deep-ml.com/problems/31) | medium | 2026-10-08 | [solution](problems/0031-divide-dataset-based-on-feature-threshold) |
