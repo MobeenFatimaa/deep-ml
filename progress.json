@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T16:50:09.509Z",
+  "generated_at": "2026-12-28T16:51:17.469Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10810,6 +10810,19 @@
       "last_pushed_at": "2026-12-28T16:50:09.052Z",
       "language": "python",
       "lines": 59
+    },
+    "problem:377": {
+      "kind": "problem",
+      "id": "377",
+      "title": "Linear Learning Rate Decay",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/377",
+      "path": "problems/0377-linear-learning-rate-decay",
+      "first_solved_at": "2026-12-28T16:51:17.207Z",
+      "last_pushed_at": "2026-12-28T16:51:17.207Z",
+      "language": "python",
+      "lines": 20
     }
   }
 }
