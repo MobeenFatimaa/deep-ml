@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**843** solved · 822 problems · 5 labs · 16 math · 0 intuition
+**844** solved · 823 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -500,6 +500,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [The InfoNCE Critic Loss of Contrastive RL](https://www.deep-ml.com/problems/2776) | medium | 2026-12-05 | [solution](problems/2776-the-infonce-critic-loss-of-contrastive-rl) |
 | [The Pattern Weaver's Code](https://www.deep-ml.com/problems/89) | medium | 2026-10-05 | [solution](problems/0089-the-pattern-weaver-s-code) |
 | [The PPO-ptx Objective: Per-Token KL Penalty, Reward on the Last Token, and the Pretraining Term](https://www.deep-ml.com/problems/2655) | medium | 2026-11-30 | [solution](problems/2655-the-ppo-ptx-objective-per-token-kl-penalty-reward-on-the-last-token-and-the-pretraining-term) |
+| [The Price of a Wrong Model: Evaluate a Plan from a Learned MDP in the True One](https://www.deep-ml.com/problems/2989) | medium | 2026-12-29 | [solution](problems/2989-the-price-of-a-wrong-model-evaluate-a-plan-from-a-learned-mdp-in-the-true-one) |
 | [The Smoothness Loss of openpilot 1.0: Lateral Jerk, Longitudinal Jerk and the Rate of Change of Curvature](https://www.deep-ml.com/problems/2930) | medium | 2026-12-17 | [solution](problems/2930-the-smoothness-loss-of-openpilot-1-0-lateral-jerk-longitudinal-jerk-and-the-rate-of-change-of-curvature) |
 | [The Unvision Reconstruction Loss: 25 MSE Plus 10 Perceptual Distance, Averaged Over Two Camera Views](https://www.deep-ml.com/problems/2926) | medium | 2026-12-17 | [solution](problems/2926-the-unvision-reconstruction-loss-25-mse-plus-10-perceptual-distance-averaged-over-two-camera-views) |
 | [Thread Coarsening in a Tiled Matrix Multiply: Count Loads, Shared-Memory Reads and Barriers, Then Emulate the Kernel](https://www.deep-ml.com/problems/2897) | medium | 2026-12-10 | [solution](problems/2897-thread-coarsening-in-a-tiled-matrix-multiply-count-loads-shared-memory-reads-and-barriers-then-emulate-the-kernel) |

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:12:02.005Z",
+  "generated_at": "2026-12-29T13:15:55.728Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10927,6 +10927,19 @@
       "last_pushed_at": "2026-12-29T13:12:02.164Z",
       "language": "python",
       "lines": 93
+    },
+    "problem:2989": {
+      "kind": "problem",
+      "id": "2989",
+      "title": "The Price of a Wrong Model: Evaluate a Plan from a Learned MDP in the True One",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/2989",
+      "path": "problems/2989-the-price-of-a-wrong-model-evaluate-a-plan-from-a-learned-mdp-in-the-true-one",
+      "first_solved_at": "2026-12-29T13:15:56.149Z",
+      "last_pushed_at": "2026-12-29T13:15:56.149Z",
+      "language": "python",
+      "lines": 76
     }
   }
 }
