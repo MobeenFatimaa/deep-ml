@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T16:54:59.811Z",
+  "generated_at": "2026-12-29T13:09:18.477Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10875,6 +10875,19 @@
       "last_pushed_at": "2026-12-28T16:54:59.606Z",
       "language": "python",
       "lines": 44
+    },
+    "problem:3015": {
+      "kind": "problem",
+      "id": "3015",
+      "title": "Rank Answers with an Async Pairwise Judge under a Concurrency Limit",
+      "difficulty": "medium",
+      "category": "LLM",
+      "url": "https://www.deep-ml.com/problems/3015",
+      "path": "problems/3015-rank-answers-with-an-async-pairwise-judge-under-a-concurrency-limit",
+      "first_solved_at": "2026-12-29T13:09:18.886Z",
+      "last_pushed_at": "2026-12-29T13:09:18.886Z",
+      "language": "python",
+      "lines": 72
     }
   }
 }
