@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**840** solved · 819 problems · 5 labs · 16 math · 0 intuition
+**841** solved · 820 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -597,6 +597,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Factor Analysis by EM](https://www.deep-ml.com/problems/1881) | hard | 2026-11-08 | [solution](problems/1881-factor-analysis-by-em) |
 | [FCFS Scheduling With All-or-Nothing Preemption](https://www.deep-ml.com/problems/2036) | hard | 2026-11-10 | [solution](problems/2036-fcfs-scheduling-with-all-or-nothing-preemption) |
 | [Feature Attribution Against Feature Ablation for a Logit Difference](https://www.deep-ml.com/problems/2835) | hard | 2026-11-28 | [solution](problems/2835-feature-attribution-against-feature-ablation-for-a-logit-difference) |
+| [Find the Faulty Nodes with Group Tests in Parallel Rounds](https://www.deep-ml.com/problems/3016) | hard | 2026-12-29 | [solution](problems/3016-find-the-faulty-nodes-with-group-tests-in-parallel-rounds) |
 | [First-Visit Monte Carlo Control with Exploring Starts](https://www.deep-ml.com/problems/470) | hard | 2026-10-13 | [solution](problems/0470-first-visit-monte-carlo-control-with-exploring-starts) |
 | [Fit Gaussian, Laplace and Student-t to Data with Outliers](https://www.deep-ml.com/problems/1720) | hard | 2026-11-11 | [solution](problems/1720-fit-gaussian-laplace-and-student-t-to-data-with-outliers) |
 | [Flash Attention v1 - Forward Pass](https://www.deep-ml.com/problems/208) | hard | 2026-10-09 | [solution](problems/0208-flash-attention-v1-forward-pass) |

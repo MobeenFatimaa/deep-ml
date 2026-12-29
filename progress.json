@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:09:18.477Z",
+  "generated_at": "2026-12-29T13:10:10.587Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10888,6 +10888,19 @@
       "last_pushed_at": "2026-12-29T13:09:18.886Z",
       "language": "python",
       "lines": 72
+    },
+    "problem:3016": {
+      "kind": "problem",
+      "id": "3016",
+      "title": "Find the Faulty Nodes with Group Tests in Parallel Rounds",
+      "difficulty": "hard",
+      "category": "Algorithms",
+      "url": "https://www.deep-ml.com/problems/3016",
+      "path": "problems/3016-find-the-faulty-nodes-with-group-tests-in-parallel-rounds",
+      "first_solved_at": "2026-12-29T13:10:11.011Z",
+      "last_pushed_at": "2026-12-29T13:10:11.011Z",
+      "language": "python",
+      "lines": 69
     }
   }
 }
