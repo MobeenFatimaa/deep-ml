@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**842** solved · 821 problems · 5 labs · 16 math · 0 intuition
+**843** solved · 822 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -399,6 +399,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [LCM-Aligned Heterogeneous KV Cache Block Layout](https://www.deep-ml.com/problems/752) | medium | 2026-09-30 | [solution](problems/0752-lcm-aligned-heterogeneous-kv-cache-block-layout) |
 | [Leakage Propagation: Monte Carlo and TD Fits Across a Wall](https://www.deep-ml.com/problems/2987) | medium | 2026-12-29 | [solution](problems/2987-leakage-propagation-monte-carlo-and-td-fits-across-a-wall) |
 | [Linear Evaluation Without a [cls] Token: Average-Pooled Patches, Last Layer or Last Four, Two Heads](https://www.deep-ml.com/problems/2921) | medium | 2026-12-21 | [solution](problems/2921-linear-evaluation-without-a-cls-token-average-pooled-patches-last-layer-or-last-four-two-heads) |
+| [Linear Expectation Model: Fit Next Features and Reward by Least Squares](https://www.deep-ml.com/problems/2988) | medium | 2026-12-29 | [solution](problems/2988-linear-expectation-model-fit-next-features-and-reward-by-least-squares) |
 | [Linear Regression - Power Grid Optimization](https://www.deep-ml.com/problems/92) | medium | 2026-10-04 | [solution](problems/0092-linear-regression-power-grid-optimization) |
 | [Log-Probability Ratio for Token Sequences](https://www.deep-ml.com/problems/489) | medium | 2026-11-02 | [solution](problems/0489-log-probability-ratio-for-token-sequences) |
 | [Loop the Middle of a Layer Stack: Prelude Once, Shared-Weight Middle Passes, Coda Once](https://www.deep-ml.com/problems/2900) | medium | 2026-12-14 | [solution](problems/2900-loop-the-middle-of-a-layer-stack-prelude-once-shared-weight-middle-passes-coda-once) |
