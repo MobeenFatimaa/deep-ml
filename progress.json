@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:10:10.587Z",
+  "generated_at": "2026-12-29T13:11:05.027Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10901,6 +10901,19 @@
       "last_pushed_at": "2026-12-29T13:10:11.011Z",
       "language": "python",
       "lines": 69
+    },
+    "problem:2987": {
+      "kind": "problem",
+      "id": "2987",
+      "title": "Leakage Propagation: Monte Carlo and TD Fits Across a Wall",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/2987",
+      "path": "problems/2987-leakage-propagation-monte-carlo-and-td-fits-across-a-wall",
+      "first_solved_at": "2026-12-29T13:11:04.598Z",
+      "last_pushed_at": "2026-12-29T13:11:04.598Z",
+      "language": "python",
+      "lines": 91
     }
   }
 }
