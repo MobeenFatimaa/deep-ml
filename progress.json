@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T10:55:53.053Z",
+  "generated_at": "2026-12-30T10:56:37.852Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10992,6 +10992,19 @@
       "last_pushed_at": "2026-12-30T10:55:52.419Z",
       "language": "python",
       "lines": 43
+    },
+    "problem:386": {
+      "kind": "problem",
+      "id": "386",
+      "title": "Spectral Normalization",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/386",
+      "path": "problems/0386-spectral-normalization",
+      "first_solved_at": "2026-12-30T10:56:37.324Z",
+      "last_pushed_at": "2026-12-30T10:56:37.324Z",
+      "language": "python",
+      "lines": 55
     }
   }
 }
