@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T10:57:41.936Z",
+  "generated_at": "2026-12-30T10:58:30.963Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -11018,6 +11018,19 @@
       "last_pushed_at": "2026-12-30T10:57:41.507Z",
       "language": "python",
       "lines": 41
+    },
+    "problem:388": {
+      "kind": "problem",
+      "id": "388",
+      "title": "Sliding Window Attention",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/388",
+      "path": "problems/0388-sliding-window-attention",
+      "first_solved_at": "2026-12-30T10:58:30.261Z",
+      "last_pushed_at": "2026-12-30T10:58:30.261Z",
+      "language": "python",
+      "lines": 52
     }
   }
 }
