@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T11:18:10.830Z",
+  "generated_at": "2026-12-30T11:20:22.741Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -11055,6 +11055,19 @@
       "path": "problems/0390-implement-multiquery-attention-mqa",
       "first_solved_at": "2026-12-30T11:18:10.395Z",
       "last_pushed_at": "2026-12-30T11:18:10.395Z",
+      "language": "python",
+      "lines": 71
+    },
+    "problem:391": {
+      "kind": "problem",
+      "id": "391",
+      "title": "Implement Grouped Query Attention (GQA)",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/391",
+      "path": "problems/0391-implement-grouped-query-attention-gqa",
+      "first_solved_at": "2026-12-30T11:20:22.039Z",
+      "last_pushed_at": "2026-12-30T11:20:22.039Z",
       "language": "python",
       "lines": 71
     }
