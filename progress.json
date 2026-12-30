@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T10:29:00.692Z",
+  "generated_at": "2026-12-30T10:49:27.345Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -10966,6 +10966,19 @@
       "last_pushed_at": "2026-12-30T10:29:00.267Z",
       "language": "python",
       "lines": 46
+    },
+    "problem:384": {
+      "kind": "problem",
+      "id": "384",
+      "title": "Contrastive Loss (InfoNCE / SimCLR-style)",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/384",
+      "path": "problems/0384-contrastive-loss-infonce-simclr-style",
+      "first_solved_at": "2026-12-30T10:49:26.594Z",
+      "last_pushed_at": "2026-12-30T10:49:26.594Z",
+      "language": "python",
+      "lines": 48
     }
   }
 }
