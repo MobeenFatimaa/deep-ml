@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**849** solved · 828 problems · 5 labs · 16 math · 0 intuition
+**850** solved · 829 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -517,6 +517,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Transfer Weights from Linear-Style to Parameter-Style Self-Attention](https://www.deep-ml.com/problems/964) | medium | 2026-10-17 | [solution](problems/0964-transfer-weights-from-linear-style-to-parameter-style-self-attention) |
 | [Tree and Graph Coding Drills](https://www.deep-ml.com/problems/1090) | medium | 2026-09-26 | [solution](problems/1090-tree-and-graph-coding-drills) |
 | [Trie Tokenizer: Greedy Longest Match with a Character Fallback](https://www.deep-ml.com/problems/3013) | medium | 2026-12-25 | [solution](problems/3013-trie-tokenizer-greedy-longest-match-with-a-character-fallback) |
+| [Triplet Margin Loss](https://www.deep-ml.com/problems/387) | medium | 2026-12-30 | [solution](problems/0387-triplet-margin-loss) |
 | [Tromp-Taylor Go Score](https://www.deep-ml.com/problems/982) | medium | 2026-10-01 | [solution](problems/0982-tromp-taylor-go-score) |
 | [Two-Layer MLP Forward Pass](https://www.deep-ml.com/problems/1225) | medium | 2026-09-15 | [solution](problems/1225-two-layer-mlp-forward-pass) |
 | [Warmup + Cosine Decay Schedule](https://www.deep-ml.com/problems/196) | medium | 2026-12-02 | [solution](problems/0196-warmup-cosine-decay-schedule) |

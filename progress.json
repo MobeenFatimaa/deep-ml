@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T10:56:37.852Z",
+  "generated_at": "2026-12-30T10:57:41.936Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -11005,6 +11005,19 @@
       "last_pushed_at": "2026-12-30T10:56:37.324Z",
       "language": "python",
       "lines": 55
+    },
+    "problem:387": {
+      "kind": "problem",
+      "id": "387",
+      "title": "Triplet Margin Loss",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/387",
+      "path": "problems/0387-triplet-margin-loss",
+      "first_solved_at": "2026-12-30T10:57:41.507Z",
+      "last_pushed_at": "2026-12-30T10:57:41.507Z",
+      "language": "python",
+      "lines": 41
     }
   }
 }
