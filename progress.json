@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T10:58:30.963Z",
+  "generated_at": "2026-12-30T10:59:35.052Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -11031,6 +11031,19 @@
       "last_pushed_at": "2026-12-30T10:58:30.261Z",
       "language": "python",
       "lines": 52
+    },
+    "problem:389": {
+      "kind": "problem",
+      "id": "389",
+      "title": "Mixture of Experts Load Balancing Loss",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/389",
+      "path": "problems/0389-mixture-of-experts-load-balancing-loss",
+      "first_solved_at": "2026-12-30T10:59:34.363Z",
+      "last_pushed_at": "2026-12-30T10:59:34.363Z",
+      "language": "python",
+      "lines": 42
     }
   }
 }

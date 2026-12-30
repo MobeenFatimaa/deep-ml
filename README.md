@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**851** solved · 830 problems · 5 labs · 16 math · 0 intuition
+**852** solved · 831 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -421,6 +421,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Minimax Algorithm for Tic-Tac-Toe](https://www.deep-ml.com/problems/171) | medium | 2026-11-13 | [solution](problems/0171-minimax-algorithm-for-tic-tac-toe) |
 | [Mining Math Pages From Common Crawl: Top-Scored Pages, Math Domains and New Seed Pages](https://www.deep-ml.com/problems/2811) | medium | 2026-12-01 | [solution](problems/2811-mining-math-pages-from-common-crawl-top-scored-pages-math-domains-and-new-seed-pages) |
 | [Mixed Precision Training](https://www.deep-ml.com/problems/160) | medium | 2026-11-13 | [solution](problems/0160-mixed-precision-training) |
+| [Mixture of Experts Load Balancing Loss](https://www.deep-ml.com/problems/389) | medium | 2026-12-30 | [solution](problems/0389-mixture-of-experts-load-balancing-loss) |
 | [MMLU Letter-Matching Evaluation](https://www.deep-ml.com/problems/326) | medium | 2026-12-16 | [solution](problems/0326-mmlu-letter-matching-evaluation) |
 | [MMLU Log-Probability Scoring](https://www.deep-ml.com/problems/316) | medium | 2026-11-12 | [solution](problems/0316-mmlu-log-probability-scoring) |
 | [Month-over-Month Percentage Change with LAG](https://www.deep-ml.com/problems/1115) | medium | 2026-10-09 | [solution](problems/1115-month-over-month-percentage-change-with-lag) |
