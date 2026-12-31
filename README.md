@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**854** solved · 833 problems · 5 labs · 16 math · 0 intuition
+**855** solved · 834 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -500,6 +500,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Spectral Normalization](https://www.deep-ml.com/problems/386) | medium | 2026-12-30 | [solution](problems/0386-spectral-normalization) |
 | [Task Manager with Sub-Tasks and Status Roll-Up](https://www.deep-ml.com/problems/3024) | medium | 2026-12-23 | [solution](problems/3024-task-manager-with-sub-tasks-and-status-roll-up) |
 | [Taylor Polynomials Around Any Point and the Radius of Convergence of ln(x)](https://www.deep-ml.com/problems/2856) | medium | 2026-12-04 | [solution](problems/2856-taylor-polynomials-around-any-point-and-the-radius-of-convergence-of-ln-x) |
+| [TD Search: Sarsa on Episodes Simulated from the Current State](https://www.deep-ml.com/problems/2990) | medium | 2026-12-31 | [solution](problems/2990-td-search-sarsa-on-episodes-simulated-from-the-current-state) |
 | [Temperature Decay Scheduler](https://www.deep-ml.com/problems/231) | medium | 2026-11-30 | [solution](problems/0231-temperature-decay-scheduler) |
 | [Temperature Sampling](https://www.deep-ml.com/problems/378) | medium | 2026-12-28 | [solution](problems/0378-temperature-sampling) |
 | [Tensor-Parallel Self-Attention: Splitting the Heads Across Ranks](https://www.deep-ml.com/problems/2886) | medium | 2026-12-22 | [solution](problems/2886-tensor-parallel-self-attention-splitting-the-heads-across-ranks) |

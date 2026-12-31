@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T11:20:22.741Z",
+  "generated_at": "2026-12-31T10:04:07.042Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -11070,6 +11070,19 @@
       "last_pushed_at": "2026-12-30T11:20:22.039Z",
       "language": "python",
       "lines": 71
+    },
+    "problem:2990": {
+      "kind": "problem",
+      "id": "2990",
+      "title": "TD Search: Sarsa on Episodes Simulated from the Current State",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/2990",
+      "path": "problems/2990-td-search-sarsa-on-episodes-simulated-from-the-current-state",
+      "first_solved_at": "2026-12-31T10:04:05.605Z",
+      "last_pushed_at": "2026-12-31T10:04:05.605Z",
+      "language": "python",
+      "lines": 126
     }
   }
 }
