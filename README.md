@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**855** solved · 834 problems · 5 labs · 16 math · 0 intuition
+**856** solved · 835 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -471,6 +471,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Rasterized, Block and Random Masking: Three Baselines of the I-JEPA Masking Ablation](https://www.deep-ml.com/problems/2915) | medium | 2026-12-20 | [solution](problems/2915-rasterized-block-and-random-masking-three-baselines-of-the-i-jepa-masking-ablation) |
 | [Re-Quantize Under a New Block Scale: Stochastic Rounding on the Non-Uniform FP4 Grid](https://www.deep-ml.com/problems/2911) | medium | 2026-12-14 | [solution](problems/2911-re-quantize-under-a-new-block-scale-stochastic-rounding-on-the-non-uniform-fp4-grid) |
 | [Reconstruction Error from PCA](https://www.deep-ml.com/problems/353) | medium | 2026-12-19 | [solution](problems/0353-reconstruction-error-from-pca) |
+| [Regret Curves of Greedy, Fixed and Decaying Epsilon-Greedy](https://www.deep-ml.com/problems/2991) | medium | 2026-12-31 | [solution](problems/2991-regret-curves-of-greedy-fixed-and-decaying-epsilon-greedy) |
 | [Reshape Data with pivot_table and melt](https://www.deep-ml.com/problems/1132) | medium | 2026-09-28 | [solution](problems/1132-reshape-data-with-pivot-table-and-melt) |
 | [Resource Dilation Factor for Scheduling](https://www.deep-ml.com/problems/623) | medium | 2026-10-04 | [solution](problems/0623-resource-dilation-factor-for-scheduling) |
 | [Resumable Iterator and a Chain of Iterators](https://www.deep-ml.com/problems/3023) | medium | 2026-12-23 | [solution](problems/3023-resumable-iterator-and-a-chain-of-iterators) |

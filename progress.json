@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:04:07.042Z",
+  "generated_at": "2026-12-31T10:05:06.264Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -11083,6 +11083,19 @@
       "last_pushed_at": "2026-12-31T10:04:05.605Z",
       "language": "python",
       "lines": 126
+    },
+    "problem:2991": {
+      "kind": "problem",
+      "id": "2991",
+      "title": "Regret Curves of Greedy, Fixed and Decaying Epsilon-Greedy",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/2991",
+      "path": "problems/2991-regret-curves-of-greedy-fixed-and-decaying-epsilon-greedy",
+      "first_solved_at": "2026-12-31T10:05:05.189Z",
+      "last_pushed_at": "2026-12-31T10:05:05.189Z",
+      "language": "python",
+      "lines": 132
     }
   }
 }
