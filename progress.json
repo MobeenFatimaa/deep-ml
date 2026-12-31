@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:06:20.315Z",
+  "generated_at": "2026-12-31T10:09:19.414Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -11109,6 +11109,19 @@
       "last_pushed_at": "2026-12-31T10:06:19.724Z",
       "language": "python",
       "lines": 176
+    },
+    "problem:2993": {
+      "kind": "problem",
+      "id": "2993",
+      "title": "R-max: Optimistic Model-Based Exploration on a Chain",
+      "difficulty": "hard",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/2993",
+      "path": "problems/2993-r-max-optimistic-model-based-exploration-on-a-chain",
+      "first_solved_at": "2026-12-31T10:09:18.469Z",
+      "last_pushed_at": "2026-12-31T10:09:18.469Z",
+      "language": "python",
+      "lines": 185
     }
   }
 }
