@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**858** solved · 837 problems · 5 labs · 16 math · 0 intuition
+**859** solved · 838 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -773,6 +773,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Rotate, Then Quantize: A Random Hadamard Transform Before Block-Scaled 8-Bit Fixed Point (S2F6)](https://www.deep-ml.com/problems/2912) | hard | 2026-12-14 | [solution](problems/2912-rotate-then-quantize-a-random-hadamard-transform-before-block-scaled-8-bit-fixed-point-s2f6) |
 | [Sarsa(lambda) Algorithm with Eligibility Traces](https://www.deep-ml.com/problems/521) | hard | 2026-10-14 | [solution](problems/0521-sarsa-lambda-algorithm-with-eligibility-traces) |
 | [Score an Answer in Bits per Byte: Canonical vs Marginal](https://www.deep-ml.com/problems/1933) | hard | 2026-11-10 | [solution](problems/1933-score-an-answer-in-bits-per-byte-canonical-vs-marginal) |
+| [Search-Bootstrapped Value Targets: TD-Root, TD-Leaf and TreeStrap](https://www.deep-ml.com/problems/2994) | hard | 2026-12-31 | [solution](problems/2994-search-bootstrapped-value-targets-td-root-td-leaf-and-treestrap) |
 | [Segment a String with a Trie: Count the Splits and the Fewest Words](https://www.deep-ml.com/problems/2096) | hard | 2026-11-15 | [solution](problems/2096-segment-a-string-with-a-trie-count-the-splits-and-the-fewest-words) |
 | [Segmented Reduction](https://www.deep-ml.com/problems/1317) | hard | 2026-12-09 | [solution](problems/1317-segmented-reduction) |
 | [Semi-Gradient TD(lambda) with Eligibility Traces and Linear Function Approximation](https://www.deep-ml.com/problems/531) | hard | 2026-10-14 | [solution](problems/0531-semi-gradient-td-lambda-with-eligibility-traces-and-linear-function-approximation) |

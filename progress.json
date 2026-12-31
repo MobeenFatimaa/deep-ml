@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:09:19.414Z",
+  "generated_at": "2026-12-31T10:12:57.033Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -11122,6 +11122,19 @@
       "last_pushed_at": "2026-12-31T10:09:18.469Z",
       "language": "python",
       "lines": 185
+    },
+    "problem:2994": {
+      "kind": "problem",
+      "id": "2994",
+      "title": "Search-Bootstrapped Value Targets: TD-Root, TD-Leaf and TreeStrap",
+      "difficulty": "hard",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/2994",
+      "path": "problems/2994-search-bootstrapped-value-targets-td-root-td-leaf-and-treestrap",
+      "first_solved_at": "2026-12-31T10:12:56.172Z",
+      "last_pushed_at": "2026-12-31T10:12:56.172Z",
+      "language": "python",
+      "lines": 208
     }
   }
 }
