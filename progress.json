@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:12:57.033Z",
+  "generated_at": "2026-12-31T10:14:09.791Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -11135,6 +11135,19 @@
       "last_pushed_at": "2026-12-31T10:12:56.172Z",
       "language": "python",
       "lines": 208
+    },
+    "problem:2995": {
+      "kind": "problem",
+      "id": "2995",
+      "title": "Fictitious Play and Smoothed Self-Play on a Zero-Sum Matrix Game",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/2995",
+      "path": "problems/2995-fictitious-play-and-smoothed-self-play-on-a-zero-sum-matrix-game",
+      "first_solved_at": "2026-12-31T10:14:09.195Z",
+      "last_pushed_at": "2026-12-31T10:14:09.195Z",
+      "language": "python",
+      "lines": 182
     }
   }
 }
