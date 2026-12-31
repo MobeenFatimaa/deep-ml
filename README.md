@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**856** solved · 835 problems · 5 labs · 16 math · 0 intuition
+**857** solved · 836 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -203,6 +203,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [ARC-AGI at Test Time: Augment, Undo and Vote](https://www.deep-ml.com/problems/2810) | medium | 2026-12-01 | [solution](problems/2810-arc-agi-at-test-time-augment-undo-and-vote) |
 | [Asymmetric Uniform Quantization with Zero-Point](https://www.deep-ml.com/problems/1254) | medium | 2026-09-23 | [solution](problems/1254-asymmetric-uniform-quantization-with-zero-point) |
 | [Attention Residuals over Blocks: Feed Each Block a Learned Softmax Mix of Earlier Outputs](https://www.deep-ml.com/problems/2901) | medium | 2026-12-14 | [solution](problems/2901-attention-residuals-over-blocks-feed-each-block-a-learned-softmax-mix-of-earlier-outputs) |
+| [Bayes-Optimal Two-Armed Bernoulli Bandit by Dynamic Programming](https://www.deep-ml.com/problems/2992) | medium | 2026-12-31 | [solution](problems/2992-bayes-optimal-two-armed-bernoulli-bandit-by-dynamic-programming) |
 | [Bayesian Inference for Beta-Binomial Model](https://www.deep-ml.com/problems/213) | medium | 2026-11-20 | [solution](problems/0213-bayesian-inference-for-beta-binomial-model) |
 | [Beam Search Decoding](https://www.deep-ml.com/problems/385) | medium | 2026-12-30 | [solution](problems/0385-beam-search-decoding) |
 | [Bellman Expectation Equation for Action-Value Function](https://www.deep-ml.com/problems/465) | medium | 2026-10-31 | [solution](problems/0465-bellman-expectation-equation-for-action-value-function) |

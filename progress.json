@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:05:06.264Z",
+  "generated_at": "2026-12-31T10:06:20.315Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -11096,6 +11096,19 @@
       "last_pushed_at": "2026-12-31T10:05:05.189Z",
       "language": "python",
       "lines": 132
+    },
+    "problem:2992": {
+      "kind": "problem",
+      "id": "2992",
+      "title": "Bayes-Optimal Two-Armed Bernoulli Bandit by Dynamic Programming",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/2992",
+      "path": "problems/2992-bayes-optimal-two-armed-bernoulli-bandit-by-dynamic-programming",
+      "first_solved_at": "2026-12-31T10:06:19.724Z",
+      "last_pushed_at": "2026-12-31T10:06:19.724Z",
+      "language": "python",
+      "lines": 176
     }
   }
 }
