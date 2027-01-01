@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:09:13.467Z",
+  "generated_at": "2027-01-01T06:10:50.440Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -11174,6 +11174,19 @@
       "last_pushed_at": "2027-01-01T06:09:11.223Z",
       "language": "python",
       "lines": 31
+    },
+    "problem:3043": {
+      "kind": "problem",
+      "id": "3043",
+      "title": "NumPy Basics: Count and Group with unique and bincount",
+      "difficulty": "medium",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/3043",
+      "path": "problems/3043-numpy-basics-count-and-group-with-unique-and-bincount",
+      "first_solved_at": "2027-01-01T06:10:50.242Z",
+      "last_pushed_at": "2027-01-01T06:10:50.242Z",
+      "language": "python",
+      "lines": 34
     }
   }
 }
