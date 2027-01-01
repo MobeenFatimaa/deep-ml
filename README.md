@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**867** solved · 846 problems · 5 labs · 16 math · 0 intuition
+**868** solved · 847 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -445,6 +445,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [NumPy Basics: Distances Between Every Pair of Points](https://www.deep-ml.com/problems/3041) | medium | 2027-01-01 | [solution](problems/3041-numpy-basics-distances-between-every-pair-of-points) |
 | [NumPy Basics: Matrix Products and Linear Systems](https://www.deep-ml.com/problems/3044) | medium | 2027-01-01 | [solution](problems/3044-numpy-basics-matrix-products-and-linear-systems) |
 | [NumPy Basics: Moving Averages with Cumulative Sums](https://www.deep-ml.com/problems/3039) | medium | 2027-01-01 | [solution](problems/3039-numpy-basics-moving-averages-with-cumulative-sums) |
+| [NumPy Basics: Normalize Rows and Columns with keepdims](https://www.deep-ml.com/problems/3038) | medium | 2027-01-01 | [solution](problems/3038-numpy-basics-normalize-rows-and-columns-with-keepdims) |
 | [NumPy Basics: Reproducible Random Numbers](https://www.deep-ml.com/problems/3045) | medium | 2027-01-01 | [solution](problems/3045-numpy-basics-reproducible-random-numbers) |
 | [NumPy Basics: Sort, Rank and Take the Top k with argsort](https://www.deep-ml.com/problems/3042) | medium | 2027-01-01 | [solution](problems/3042-numpy-basics-sort-rank-and-take-the-top-k-with-argsort) |
 | [NumPy Basics: Work Out the Broadcast Shape](https://www.deep-ml.com/problems/3040) | medium | 2027-01-01 | [solution](problems/3040-numpy-basics-work-out-the-broadcast-shape) |

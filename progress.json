@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:17:58.341Z",
+  "generated_at": "2027-01-01T06:18:34.787Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -11239,6 +11239,19 @@
       "last_pushed_at": "2027-01-01T06:17:58.231Z",
       "language": "python",
       "lines": 21
+    },
+    "problem:3038": {
+      "kind": "problem",
+      "id": "3038",
+      "title": "NumPy Basics: Normalize Rows and Columns with keepdims",
+      "difficulty": "medium",
+      "category": "Data Structures",
+      "url": "https://www.deep-ml.com/problems/3038",
+      "path": "problems/3038-numpy-basics-normalize-rows-and-columns-with-keepdims",
+      "first_solved_at": "2027-01-01T06:18:34.420Z",
+      "last_pushed_at": "2027-01-01T06:18:34.420Z",
+      "language": "python",
+      "lines": 28
     }
   }
 }
