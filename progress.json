@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:14:09.791Z",
+  "generated_at": "2027-01-01T06:07:39.463Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -11148,6 +11148,19 @@
       "last_pushed_at": "2026-12-31T10:14:09.195Z",
       "language": "python",
       "lines": 182
+    },
+    "problem:3045": {
+      "kind": "problem",
+      "id": "3045",
+      "title": "NumPy Basics: Reproducible Random Numbers",
+      "difficulty": "medium",
+      "category": "Probability",
+      "url": "https://www.deep-ml.com/problems/3045",
+      "path": "problems/3045-numpy-basics-reproducible-random-numbers",
+      "first_solved_at": "2027-01-01T06:07:39.138Z",
+      "last_pushed_at": "2027-01-01T06:07:39.138Z",
+      "language": "python",
+      "lines": 38
     }
   }
 }
