@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**864** solved · 843 problems · 5 labs · 16 math · 0 intuition
+**865** solved · 844 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -442,6 +442,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Numerical Gradient Checking](https://www.deep-ml.com/problems/313) | medium | 2026-09-18 | [solution](problems/0313-numerical-gradient-checking) |
 | [Numerically Stable Softmax](https://www.deep-ml.com/problems/1227) | medium | 2026-09-16 | [solution](problems/1227-numerically-stable-softmax) |
 | [NumPy Basics: Count and Group with unique and bincount](https://www.deep-ml.com/problems/3043) | medium | 2027-01-01 | [solution](problems/3043-numpy-basics-count-and-group-with-unique-and-bincount) |
+| [NumPy Basics: Distances Between Every Pair of Points](https://www.deep-ml.com/problems/3041) | medium | 2027-01-01 | [solution](problems/3041-numpy-basics-distances-between-every-pair-of-points) |
 | [NumPy Basics: Matrix Products and Linear Systems](https://www.deep-ml.com/problems/3044) | medium | 2027-01-01 | [solution](problems/3044-numpy-basics-matrix-products-and-linear-systems) |
 | [NumPy Basics: Reproducible Random Numbers](https://www.deep-ml.com/problems/3045) | medium | 2027-01-01 | [solution](problems/3045-numpy-basics-reproducible-random-numbers) |
 | [NumPy Basics: Sort, Rank and Take the Top k with argsort](https://www.deep-ml.com/problems/3042) | medium | 2027-01-01 | [solution](problems/3042-numpy-basics-sort-rank-and-take-the-top-k-with-argsort) |

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:15:05.160Z",
+  "generated_at": "2027-01-01T06:16:24.940Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -11200,6 +11200,19 @@
       "last_pushed_at": "2027-01-01T06:15:04.939Z",
       "language": "python",
       "lines": 28
+    },
+    "problem:3041": {
+      "kind": "problem",
+      "id": "3041",
+      "title": "NumPy Basics: Distances Between Every Pair of Points",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/3041",
+      "path": "problems/3041-numpy-basics-distances-between-every-pair-of-points",
+      "first_solved_at": "2027-01-01T06:16:24.772Z",
+      "last_pushed_at": "2027-01-01T06:16:24.772Z",
+      "language": "python",
+      "lines": 20
     }
   }
 }
