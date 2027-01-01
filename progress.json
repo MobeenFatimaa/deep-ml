@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:16:24.940Z",
+  "generated_at": "2027-01-01T06:17:17.883Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -11213,6 +11213,19 @@
       "last_pushed_at": "2027-01-01T06:16:24.772Z",
       "language": "python",
       "lines": 20
+    },
+    "problem:3040": {
+      "kind": "problem",
+      "id": "3040",
+      "title": "NumPy Basics: Work Out the Broadcast Shape",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/3040",
+      "path": "problems/3040-numpy-basics-work-out-the-broadcast-shape",
+      "first_solved_at": "2027-01-01T06:17:17.765Z",
+      "last_pushed_at": "2027-01-01T06:17:17.765Z",
+      "language": "python",
+      "lines": 35
     }
   }
 }
