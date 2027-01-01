@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:17:17.883Z",
+  "generated_at": "2027-01-01T06:17:58.341Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -11226,6 +11226,19 @@
       "last_pushed_at": "2027-01-01T06:17:17.765Z",
       "language": "python",
       "lines": 35
+    },
+    "problem:3039": {
+      "kind": "problem",
+      "id": "3039",
+      "title": "NumPy Basics: Moving Averages with Cumulative Sums",
+      "difficulty": "medium",
+      "category": "Data Structures",
+      "url": "https://www.deep-ml.com/problems/3039",
+      "path": "problems/3039-numpy-basics-moving-averages-with-cumulative-sums",
+      "first_solved_at": "2027-01-01T06:17:58.231Z",
+      "last_pushed_at": "2027-01-01T06:17:58.231Z",
+      "language": "python",
+      "lines": 21
     }
   }
 }
