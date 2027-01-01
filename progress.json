@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:07:39.463Z",
+  "generated_at": "2027-01-01T06:09:13.467Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -11161,6 +11161,19 @@
       "last_pushed_at": "2027-01-01T06:07:39.138Z",
       "language": "python",
       "lines": 38
+    },
+    "problem:3044": {
+      "kind": "problem",
+      "id": "3044",
+      "title": "NumPy Basics: Matrix Products and Linear Systems",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/3044",
+      "path": "problems/3044-numpy-basics-matrix-products-and-linear-systems",
+      "first_solved_at": "2027-01-01T06:09:11.223Z",
+      "last_pushed_at": "2027-01-01T06:09:11.223Z",
+      "language": "python",
+      "lines": 31
     }
   }
 }
