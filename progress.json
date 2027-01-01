@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:10:50.440Z",
+  "generated_at": "2027-01-01T06:15:05.160Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -11187,6 +11187,19 @@
       "last_pushed_at": "2027-01-01T06:10:50.242Z",
       "language": "python",
       "lines": 34
+    },
+    "problem:3042": {
+      "kind": "problem",
+      "id": "3042",
+      "title": "NumPy Basics: Sort, Rank and Take the Top k with argsort",
+      "difficulty": "medium",
+      "category": "Data Structures",
+      "url": "https://www.deep-ml.com/problems/3042",
+      "path": "problems/3042-numpy-basics-sort-rank-and-take-the-top-k-with-argsort",
+      "first_solved_at": "2027-01-01T06:15:04.939Z",
+      "last_pushed_at": "2027-01-01T06:15:04.939Z",
+      "language": "python",
+      "lines": 28
     }
   }
 }

@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**863** solved · 842 problems · 5 labs · 16 math · 0 intuition
+**864** solved · 843 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -444,6 +444,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [NumPy Basics: Count and Group with unique and bincount](https://www.deep-ml.com/problems/3043) | medium | 2027-01-01 | [solution](problems/3043-numpy-basics-count-and-group-with-unique-and-bincount) |
 | [NumPy Basics: Matrix Products and Linear Systems](https://www.deep-ml.com/problems/3044) | medium | 2027-01-01 | [solution](problems/3044-numpy-basics-matrix-products-and-linear-systems) |
 | [NumPy Basics: Reproducible Random Numbers](https://www.deep-ml.com/problems/3045) | medium | 2027-01-01 | [solution](problems/3045-numpy-basics-reproducible-random-numbers) |
+| [NumPy Basics: Sort, Rank and Take the Top k with argsort](https://www.deep-ml.com/problems/3042) | medium | 2027-01-01 | [solution](problems/3042-numpy-basics-sort-rank-and-take-the-top-k-with-argsort) |
 | [Optical Flow EPE with Masks (OmniWorld-style metric)](https://www.deep-ml.com/problems/185) | medium | 2026-10-06 | [solution](problems/0185-optical-flow-epe-with-masks-omniworld-style-metric) |
 | [Optimal String Alignment Distance](https://www.deep-ml.com/problems/51) | medium | 2026-09-29 | [solution](problems/0051-optimal-string-alignment-distance) |
 | [Order-n Polynomial Basis for Value Prediction](https://www.deep-ml.com/problems/1690) | medium | 2026-11-16 | [solution](problems/1690-order-n-polynomial-basis-for-value-prediction) |
