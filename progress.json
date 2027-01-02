@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:18:34.787Z",
+  "generated_at": "2027-01-02T11:31:07.904Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -11252,6 +11252,19 @@
       "last_pushed_at": "2027-01-01T06:18:34.420Z",
       "language": "python",
       "lines": 28
+    },
+    "problem:3105": {
+      "kind": "problem",
+      "id": "3105",
+      "title": "Turn-Taking Events: Pauses, Gaps and Overlaps in a Two-Channel Call",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/3105",
+      "path": "problems/3105-turn-taking-events-pauses-gaps-and-overlaps-in-a-two-channel-call",
+      "first_solved_at": "2027-01-02T11:31:06.748Z",
+      "last_pushed_at": "2027-01-02T11:31:06.748Z",
+      "language": "python",
+      "lines": 97
     }
   }
 }

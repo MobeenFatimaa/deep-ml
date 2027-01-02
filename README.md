@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**868** solved · 847 problems · 5 labs · 16 math · 0 intuition
+**869** solved · 848 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -535,6 +535,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Trie Tokenizer: Greedy Longest Match with a Character Fallback](https://www.deep-ml.com/problems/3013) | medium | 2026-12-25 | [solution](problems/3013-trie-tokenizer-greedy-longest-match-with-a-character-fallback) |
 | [Triplet Margin Loss](https://www.deep-ml.com/problems/387) | medium | 2026-12-30 | [solution](problems/0387-triplet-margin-loss) |
 | [Tromp-Taylor Go Score](https://www.deep-ml.com/problems/982) | medium | 2026-10-01 | [solution](problems/0982-tromp-taylor-go-score) |
+| [Turn-Taking Events: Pauses, Gaps and Overlaps in a Two-Channel Call](https://www.deep-ml.com/problems/3105) | medium | 2027-01-02 | [solution](problems/3105-turn-taking-events-pauses-gaps-and-overlaps-in-a-two-channel-call) |
 | [Two-Layer MLP Forward Pass](https://www.deep-ml.com/problems/1225) | medium | 2026-09-15 | [solution](problems/1225-two-layer-mlp-forward-pass) |
 | [Warmup + Cosine Decay Schedule](https://www.deep-ml.com/problems/196) | medium | 2026-12-02 | [solution](problems/0196-warmup-cosine-decay-schedule) |
 | [Why Column-Wise Aggregation Fails: The Co-Occurrence Task from KumoRFM-2](https://www.deep-ml.com/problems/2867) | medium | 2026-12-10 | [solution](problems/2867-why-column-wise-aggregation-fails-the-co-occurrence-task-from-kumorfm-2) |
