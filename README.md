@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**872** solved · 851 problems · 5 labs · 16 math · 0 intuition
+**873** solved · 852 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -521,6 +521,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [The GRPO Objective: Clipped Ratios, a Group of Outputs and the KL Term in the Loss](https://www.deep-ml.com/problems/2813) | medium | 2026-12-01 | [solution](problems/2813-the-grpo-objective-clipped-ratios-a-group-of-outputs-and-the-kl-term-in-the-loss) |
 | [The I-JEPA Predictor: Context Tokens In, Positional Mask Tokens In, One Pass per Target Block](https://www.deep-ml.com/problems/2917) | medium | 2026-12-21 | [solution](problems/2917-the-i-jepa-predictor-context-tokens-in-positional-mask-tokens-in-one-pass-per-target-block) |
 | [The InfoNCE Critic Loss of Contrastive RL](https://www.deep-ml.com/problems/2776) | medium | 2026-12-05 | [solution](problems/2776-the-infonce-critic-loss-of-contrastive-rl) |
+| [The Multi-Codebook Loss: Balance What Is Said and How It Sounds](https://www.deep-ml.com/problems/3100) | medium | 2027-01-02 | [solution](problems/3100-the-multi-codebook-loss-balance-what-is-said-and-how-it-sounds) |
 | [The Pattern Weaver's Code](https://www.deep-ml.com/problems/89) | medium | 2026-10-05 | [solution](problems/0089-the-pattern-weaver-s-code) |
 | [The PPO-ptx Objective: Per-Token KL Penalty, Reward on the Last Token, and the Pretraining Term](https://www.deep-ml.com/problems/2655) | medium | 2026-11-30 | [solution](problems/2655-the-ppo-ptx-objective-per-token-kl-penalty-reward-on-the-last-token-and-the-pretraining-term) |
 | [The Price of a Wrong Model: Evaluate a Plan from a Learned MDP in the True One](https://www.deep-ml.com/problems/2989) | medium | 2026-12-29 | [solution](problems/2989-the-price-of-a-wrong-model-evaluate-a-plan-from-a-learned-mdp-in-the-true-one) |

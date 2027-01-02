@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T11:46:33.204Z",
+  "generated_at": "2027-01-02T11:47:23.959Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -11304,6 +11304,19 @@
       "last_pushed_at": "2027-01-02T11:46:32.237Z",
       "language": "python",
       "lines": 41
+    },
+    "problem:3100": {
+      "kind": "problem",
+      "id": "3100",
+      "title": "The Multi-Codebook Loss: Balance What Is Said and How It Sounds",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/3100",
+      "path": "problems/3100-the-multi-codebook-loss-balance-what-is-said-and-how-it-sounds",
+      "first_solved_at": "2027-01-02T11:47:22.862Z",
+      "last_pushed_at": "2027-01-02T11:47:22.862Z",
+      "language": "python",
+      "lines": 67
     }
   }
 }
