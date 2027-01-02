@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**871** solved · 850 problems · 5 labs · 16 math · 0 intuition
+**872** solved · 851 problems · 5 labs · 16 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -70,6 +70,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Derivatives of Activation Functions](https://www.deep-ml.com/problems/217) | easy | 2026-09-14 | [solution](problems/0217-derivatives-of-activation-functions) |
 | [Descriptive Statistics Calculator](https://www.deep-ml.com/problems/78) | easy | 2026-10-20 | [solution](problems/0078-descriptive-statistics-calculator) |
 | [Detect Overfitting or Underfitting](https://www.deep-ml.com/problems/86) | easy | 2026-11-04 | [solution](problems/0086-detect-overfitting-or-underfitting) |
+| [Does a Voice-Only Model Know Grammar? Score Spoken Minimal Pairs](https://www.deep-ml.com/problems/3101) | easy | 2027-01-02 | [solution](problems/3101-does-a-voice-only-model-know-grammar-score-spoken-minimal-pairs) |
 | [Dot Product Calculator](https://www.deep-ml.com/problems/83) | easy | 2026-10-31 | [solution](problems/0083-dot-product-calculator) |
 | [Dynamic Tanh: Normalization-Free Transformer Activation](https://www.deep-ml.com/problems/128) | easy | 2026-12-11 | [solution](problems/0128-dynamic-tanh-normalization-free-transformer-activation) |
 | [Early Stopping Based on Validation Loss Plateau](https://www.deep-ml.com/problems/199) | easy | 2026-12-13 | [solution](problems/0199-early-stopping-based-on-validation-loss-plateau) |

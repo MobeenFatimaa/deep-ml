@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T11:36:41.955Z",
+  "generated_at": "2027-01-02T11:46:33.204Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -11291,6 +11291,19 @@
       "last_pushed_at": "2027-01-02T11:36:40.706Z",
       "language": "python",
       "lines": 38
+    },
+    "problem:3101": {
+      "kind": "problem",
+      "id": "3101",
+      "title": "Does a Voice-Only Model Know Grammar? Score Spoken Minimal Pairs",
+      "difficulty": "easy",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/3101",
+      "path": "problems/3101-does-a-voice-only-model-know-grammar-score-spoken-minimal-pairs",
+      "first_solved_at": "2027-01-02T11:46:32.237Z",
+      "last_pushed_at": "2027-01-02T11:46:32.237Z",
+      "language": "python",
+      "lines": 41
     }
   }
 }
