@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T11:32:52.168Z",
+  "generated_at": "2027-01-02T11:36:41.955Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -11278,6 +11278,19 @@
       "last_pushed_at": "2027-01-02T11:32:51.201Z",
       "language": "python",
       "lines": 53
+    },
+    "problem:3102": {
+      "kind": "problem",
+      "id": "3102",
+      "title": "Scaling a Model Trained Only on Speech: Spend Compute on Size or on Data?",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/3102",
+      "path": "problems/3102-scaling-a-model-trained-only-on-speech-spend-compute-on-size-or-on-data",
+      "first_solved_at": "2027-01-02T11:36:40.706Z",
+      "last_pushed_at": "2027-01-02T11:36:40.706Z",
+      "language": "python",
+      "lines": 38
     }
   }
 }
