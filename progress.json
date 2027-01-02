@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T11:31:07.904Z",
+  "generated_at": "2027-01-02T11:32:52.168Z",
   "items": {
     "problem:549": {
       "kind": "problem",
@@ -11265,6 +11265,19 @@
       "last_pushed_at": "2027-01-02T11:31:06.748Z",
       "language": "python",
       "lines": 97
+    },
+    "problem:3104": {
+      "kind": "problem",
+      "id": "3104",
+      "title": "Full Duplex: Model Both Sides of a Conversation at Once",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/3104",
+      "path": "problems/3104-full-duplex-model-both-sides-of-a-conversation-at-once",
+      "first_solved_at": "2027-01-02T11:32:51.201Z",
+      "last_pushed_at": "2027-01-02T11:32:51.201Z",
+      "language": "python",
+      "lines": 53
     }
   }
 }
